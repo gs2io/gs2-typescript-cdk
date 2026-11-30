@@ -3,6 +3,7 @@ import TransactionSettingV2 from "../TransactionSettingV2";
 import NotificationSetting from "../../../core/model/NotificationSetting";
 import ScriptSetting from "../../../core/model/ScriptSetting";
 import LogSetting from "../../../core/model/LogSetting";
+import { NamespaceEnableCollaborateChat } from "../enums/NamespaceEnableCollaborateChat";
 export interface NamespaceOptions {
     description?: string | null;
     /** @deprecated */
@@ -22,5 +23,7 @@ export interface NamespaceOptions {
     leaveGuildScript?: ScriptSetting | null;
     changeRoleScript?: ScriptSetting | null;
     deleteGuildScript?: ScriptSetting | null;
+    enableCollaborateChat?: NamespaceEnableCollaborateChat | null;
+    collaborateChatNamespaceId?: string | null;
     logSetting?: LogSetting | null;
 }

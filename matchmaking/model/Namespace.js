@@ -22,7 +22,7 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t, _u, _v, _w;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t, _u, _v, _w, _x, _y;
         super("Matchmaking_Namespace_" + name);
         this.description = null;
         /** @deprecated */
@@ -40,6 +40,8 @@ class Namespace extends model_1.CdkResource {
         this.enableCollaborateSeasonRating = null;
         this.collaborateSeasonRatingNamespaceId = null;
         this.collaborateSeasonRatingTtl = null;
+        this.enableCollaborateChat = null;
+        this.collaborateChatNamespaceId = null;
         this.changeRatingScript = null;
         this.joinNotification = null;
         this.leaveNotification = null;
@@ -63,12 +65,14 @@ class Namespace extends model_1.CdkResource {
         this.enableCollaborateSeasonRating = (_o = options === null || options === void 0 ? void 0 : options.enableCollaborateSeasonRating) !== null && _o !== void 0 ? _o : null;
         this.collaborateSeasonRatingNamespaceId = (_p = options === null || options === void 0 ? void 0 : options.collaborateSeasonRatingNamespaceId) !== null && _p !== void 0 ? _p : null;
         this.collaborateSeasonRatingTtl = (_q = options === null || options === void 0 ? void 0 : options.collaborateSeasonRatingTtl) !== null && _q !== void 0 ? _q : null;
-        this.changeRatingScript = (_r = options === null || options === void 0 ? void 0 : options.changeRatingScript) !== null && _r !== void 0 ? _r : null;
-        this.joinNotification = (_s = options === null || options === void 0 ? void 0 : options.joinNotification) !== null && _s !== void 0 ? _s : null;
-        this.leaveNotification = (_t = options === null || options === void 0 ? void 0 : options.leaveNotification) !== null && _t !== void 0 ? _t : null;
-        this.completeNotification = (_u = options === null || options === void 0 ? void 0 : options.completeNotification) !== null && _u !== void 0 ? _u : null;
-        this.changeRatingNotification = (_v = options === null || options === void 0 ? void 0 : options.changeRatingNotification) !== null && _v !== void 0 ? _v : null;
-        this.logSetting = (_w = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _w !== void 0 ? _w : null;
+        this.enableCollaborateChat = (_r = options === null || options === void 0 ? void 0 : options.enableCollaborateChat) !== null && _r !== void 0 ? _r : null;
+        this.collaborateChatNamespaceId = (_s = options === null || options === void 0 ? void 0 : options.collaborateChatNamespaceId) !== null && _s !== void 0 ? _s : null;
+        this.changeRatingScript = (_t = options === null || options === void 0 ? void 0 : options.changeRatingScript) !== null && _t !== void 0 ? _t : null;
+        this.joinNotification = (_u = options === null || options === void 0 ? void 0 : options.joinNotification) !== null && _u !== void 0 ? _u : null;
+        this.leaveNotification = (_v = options === null || options === void 0 ? void 0 : options.leaveNotification) !== null && _v !== void 0 ? _v : null;
+        this.completeNotification = (_w = options === null || options === void 0 ? void 0 : options.completeNotification) !== null && _w !== void 0 ? _w : null;
+        this.changeRatingNotification = (_x = options === null || options === void 0 ? void 0 : options.changeRatingNotification) !== null && _x !== void 0 ? _x : null;
+        this.logSetting = (_y = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _y !== void 0 ? _y : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -127,6 +131,12 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.collaborateSeasonRatingTtl != null) {
             properties["CollaborateSeasonRatingTtl"] = this.collaborateSeasonRatingTtl;
+        }
+        if (this.enableCollaborateChat != null) {
+            properties["EnableCollaborateChat"] = this.enableCollaborateChat;
+        }
+        if (this.collaborateChatNamespaceId != null) {
+            properties["CollaborateChatNamespaceId"] = this.collaborateChatNamespaceId;
         }
         if (this.changeRatingScript != null) {
             properties["ChangeRatingScript"] = (_c = this.changeRatingScript) === null || _c === void 0 ? void 0 : _c.properties();

@@ -24,6 +24,8 @@ export default class Namespace extends CdkResource {
     private readonly leaveGuildScript;
     private readonly changeRoleScript;
     private readonly deleteGuildScript;
+    private readonly enableCollaborateChat;
+    private readonly collaborateChatNamespaceId;
     private readonly logSetting;
     constructor(stack: Stack, name: string, options?: NamespaceOptions | null);
     alternateKeys(): string;

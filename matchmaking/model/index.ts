@@ -19,6 +19,7 @@ import { NamespaceEnableDisconnectDetection } from "./enums/NamespaceEnableDisco
 import { NamespaceCreateGatheringTriggerType } from "./enums/NamespaceCreateGatheringTriggerType";
 import { NamespaceCompleteMatchmakingTriggerType } from "./enums/NamespaceCompleteMatchmakingTriggerType";
 import { NamespaceEnableCollaborateSeasonRating } from "./enums/NamespaceEnableCollaborateSeasonRating";
+import { NamespaceEnableCollaborateChat } from "./enums/NamespaceEnableCollaborateChat";
 import { NamespaceEnableDisconnectDetectionIsDisableOptions } from "./options/NamespaceEnableDisconnectDetectionIsDisableOptions"
 import { NamespaceEnableDisconnectDetectionIsEnableOptions } from "./options/NamespaceEnableDisconnectDetectionIsEnableOptions"
 import { NamespaceCreateGatheringTriggerTypeIsNoneOptions } from "./options/NamespaceCreateGatheringTriggerTypeIsNoneOptions"
@@ -29,6 +30,8 @@ import { NamespaceCompleteMatchmakingTriggerTypeIsGs2RealtimeOptions } from "./o
 import { NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions } from "./options/NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions"
 import { NamespaceEnableCollaborateSeasonRatingIsEnableOptions } from "./options/NamespaceEnableCollaborateSeasonRatingIsEnableOptions"
 import { NamespaceEnableCollaborateSeasonRatingIsDisableOptions } from "./options/NamespaceEnableCollaborateSeasonRatingIsDisableOptions"
+import { NamespaceEnableCollaborateChatIsEnableOptions } from "./options/NamespaceEnableCollaborateChatIsEnableOptions"
+import { NamespaceEnableCollaborateChatIsDisableOptions } from "./options/NamespaceEnableCollaborateChatIsDisableOptions"
 import RatingModel from "./RatingModel";
 import { RatingModelOptions } from "./options/RatingModelOptions";
 import SeasonModel from "./SeasonModel";
@@ -60,6 +63,7 @@ export {
     NamespaceCreateGatheringTriggerType,
     NamespaceCompleteMatchmakingTriggerType,
     NamespaceEnableCollaborateSeasonRating,
+    NamespaceEnableCollaborateChat,
     NamespaceEnableDisconnectDetectionIsDisableOptions,
     NamespaceEnableDisconnectDetectionIsEnableOptions,
     NamespaceCreateGatheringTriggerTypeIsNoneOptions,
@@ -70,6 +74,8 @@ export {
     NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions,
     NamespaceEnableCollaborateSeasonRatingIsEnableOptions,
     NamespaceEnableCollaborateSeasonRatingIsDisableOptions,
+    NamespaceEnableCollaborateChatIsEnableOptions,
+    NamespaceEnableCollaborateChatIsDisableOptions,
     RatingModel,
     RatingModelOptions,
     SeasonModel,

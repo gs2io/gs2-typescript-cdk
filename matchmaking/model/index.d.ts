@@ -4,6 +4,7 @@ import { NamespaceEnableDisconnectDetection } from "./enums/NamespaceEnableDisco
 import { NamespaceCreateGatheringTriggerType } from "./enums/NamespaceCreateGatheringTriggerType";
 import { NamespaceCompleteMatchmakingTriggerType } from "./enums/NamespaceCompleteMatchmakingTriggerType";
 import { NamespaceEnableCollaborateSeasonRating } from "./enums/NamespaceEnableCollaborateSeasonRating";
+import { NamespaceEnableCollaborateChat } from "./enums/NamespaceEnableCollaborateChat";
 import { NamespaceEnableDisconnectDetectionIsDisableOptions } from "./options/NamespaceEnableDisconnectDetectionIsDisableOptions";
 import { NamespaceEnableDisconnectDetectionIsEnableOptions } from "./options/NamespaceEnableDisconnectDetectionIsEnableOptions";
 import { NamespaceCreateGatheringTriggerTypeIsNoneOptions } from "./options/NamespaceCreateGatheringTriggerTypeIsNoneOptions";
@@ -14,6 +15,8 @@ import { NamespaceCompleteMatchmakingTriggerTypeIsGs2RealtimeOptions } from "./o
 import { NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions } from "./options/NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions";
 import { NamespaceEnableCollaborateSeasonRatingIsEnableOptions } from "./options/NamespaceEnableCollaborateSeasonRatingIsEnableOptions";
 import { NamespaceEnableCollaborateSeasonRatingIsDisableOptions } from "./options/NamespaceEnableCollaborateSeasonRatingIsDisableOptions";
+import { NamespaceEnableCollaborateChatIsEnableOptions } from "./options/NamespaceEnableCollaborateChatIsEnableOptions";
+import { NamespaceEnableCollaborateChatIsDisableOptions } from "./options/NamespaceEnableCollaborateChatIsDisableOptions";
 import RatingModel from "./RatingModel";
 import { RatingModelOptions } from "./options/RatingModelOptions";
 import SeasonModel from "./SeasonModel";
@@ -37,4 +40,4 @@ import { SignedBallotOptions } from "./options/SignedBallotOptions";
 import TimeSpan from "./TimeSpan";
 import { TimeSpanOptions } from "./options/TimeSpanOptions";
 import CurrentMasterData from "./CurrentMasterData";
-export { Namespace, NamespaceOptions, NamespaceEnableDisconnectDetection, NamespaceCreateGatheringTriggerType, NamespaceCompleteMatchmakingTriggerType, NamespaceEnableCollaborateSeasonRating, NamespaceEnableDisconnectDetectionIsDisableOptions, NamespaceEnableDisconnectDetectionIsEnableOptions, NamespaceCreateGatheringTriggerTypeIsNoneOptions, NamespaceCreateGatheringTriggerTypeIsGs2RealtimeOptions, NamespaceCreateGatheringTriggerTypeIsGs2ScriptOptions, NamespaceCompleteMatchmakingTriggerTypeIsNoneOptions, NamespaceCompleteMatchmakingTriggerTypeIsGs2RealtimeOptions, NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions, NamespaceEnableCollaborateSeasonRatingIsEnableOptions, NamespaceEnableCollaborateSeasonRatingIsDisableOptions, RatingModel, RatingModelOptions, SeasonModel, SeasonModelOptions, MobileNotificationMessage, MobileNotificationMessageOptions, TransactionSettingV2, TransactionSettingV2Options, AttributeRange, AttributeRangeOptions, CapacityOfRole, CapacityOfRoleOptions, Attribute, AttributeOptions, Player, PlayerOptions, GameResult, GameResultOptions, SignedBallot, SignedBallotOptions, TimeSpan, TimeSpanOptions, CurrentMasterData, };
+export { Namespace, NamespaceOptions, NamespaceEnableDisconnectDetection, NamespaceCreateGatheringTriggerType, NamespaceCompleteMatchmakingTriggerType, NamespaceEnableCollaborateSeasonRating, NamespaceEnableCollaborateChat, NamespaceEnableDisconnectDetectionIsDisableOptions, NamespaceEnableDisconnectDetectionIsEnableOptions, NamespaceCreateGatheringTriggerTypeIsNoneOptions, NamespaceCreateGatheringTriggerTypeIsGs2RealtimeOptions, NamespaceCreateGatheringTriggerTypeIsGs2ScriptOptions, NamespaceCompleteMatchmakingTriggerTypeIsNoneOptions, NamespaceCompleteMatchmakingTriggerTypeIsGs2RealtimeOptions, NamespaceCompleteMatchmakingTriggerTypeIsGs2ScriptOptions, NamespaceEnableCollaborateSeasonRatingIsEnableOptions, NamespaceEnableCollaborateSeasonRatingIsDisableOptions, NamespaceEnableCollaborateChatIsEnableOptions, NamespaceEnableCollaborateChatIsDisableOptions, RatingModel, RatingModelOptions, SeasonModel, SeasonModelOptions, MobileNotificationMessage, MobileNotificationMessageOptions, TransactionSettingV2, TransactionSettingV2Options, AttributeRange, AttributeRangeOptions, CapacityOfRole, CapacityOfRoleOptions, Attribute, AttributeOptions, Player, PlayerOptions, GameResult, GameResultOptions, SignedBallot, SignedBallotOptions, TimeSpan, TimeSpanOptions, CurrentMasterData, };

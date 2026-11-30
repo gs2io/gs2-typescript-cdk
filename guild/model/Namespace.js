@@ -22,7 +22,7 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t, _u, _v;
         super("Guild_Namespace_" + name);
         this.description = null;
         /** @deprecated */
@@ -42,6 +42,8 @@ class Namespace extends model_1.CdkResource {
         this.leaveGuildScript = null;
         this.changeRoleScript = null;
         this.deleteGuildScript = null;
+        this.enableCollaborateChat = null;
+        this.collaborateChatNamespaceId = null;
         this.logSetting = null;
         this.stack = stack;
         this.name = name;
@@ -62,7 +64,9 @@ class Namespace extends model_1.CdkResource {
         this.leaveGuildScript = (_q = options === null || options === void 0 ? void 0 : options.leaveGuildScript) !== null && _q !== void 0 ? _q : null;
         this.changeRoleScript = (_r = options === null || options === void 0 ? void 0 : options.changeRoleScript) !== null && _r !== void 0 ? _r : null;
         this.deleteGuildScript = (_s = options === null || options === void 0 ? void 0 : options.deleteGuildScript) !== null && _s !== void 0 ? _s : null;
-        this.logSetting = (_t = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _t !== void 0 ? _t : null;
+        this.enableCollaborateChat = (_t = options === null || options === void 0 ? void 0 : options.enableCollaborateChat) !== null && _t !== void 0 ? _t : null;
+        this.collaborateChatNamespaceId = (_u = options === null || options === void 0 ? void 0 : options.collaborateChatNamespaceId) !== null && _u !== void 0 ? _u : null;
+        this.logSetting = (_v = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _v !== void 0 ? _v : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -127,6 +131,12 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.deleteGuildScript != null) {
             properties["DeleteGuildScript"] = (_q = this.deleteGuildScript) === null || _q === void 0 ? void 0 : _q.properties();
+        }
+        if (this.enableCollaborateChat != null) {
+            properties["EnableCollaborateChat"] = this.enableCollaborateChat;
+        }
+        if (this.collaborateChatNamespaceId != null) {
+            properties["CollaborateChatNamespaceId"] = this.collaborateChatNamespaceId;
         }
         if (this.logSetting != null) {
             properties["LogSetting"] = (_r = this.logSetting) === null || _r === void 0 ? void 0 : _r.properties();

@@ -30,6 +30,7 @@ import { NamespaceEnableDisconnectDetection } from "./enums/NamespaceEnableDisco
 import { NamespaceCreateGatheringTriggerType } from "./enums/NamespaceCreateGatheringTriggerType";
 import { NamespaceCompleteMatchmakingTriggerType } from "./enums/NamespaceCompleteMatchmakingTriggerType";
 import { NamespaceEnableCollaborateSeasonRating } from "./enums/NamespaceEnableCollaborateSeasonRating";
+import { NamespaceEnableCollaborateChat } from "./enums/NamespaceEnableCollaborateChat";
 
 import { NamespaceOptions } from "./options/NamespaceOptions";
 
@@ -52,6 +53,8 @@ export default class Namespace extends CdkResource {
     private readonly enableCollaborateSeasonRating: NamespaceEnableCollaborateSeasonRating|null = null;
     private readonly collaborateSeasonRatingNamespaceId: string|null = null;
     private readonly collaborateSeasonRatingTtl: number|null = null;
+    private readonly enableCollaborateChat: NamespaceEnableCollaborateChat|null = null;
+    private readonly collaborateChatNamespaceId: string|null = null;
     private readonly changeRatingScript: ScriptSetting|null = null;
     private readonly joinNotification: NotificationSetting|null = null;
     private readonly leaveNotification: NotificationSetting|null = null;
@@ -85,6 +88,8 @@ export default class Namespace extends CdkResource {
         this.enableCollaborateSeasonRating = options?.enableCollaborateSeasonRating ?? null;
         this.collaborateSeasonRatingNamespaceId = options?.collaborateSeasonRatingNamespaceId ?? null;
         this.collaborateSeasonRatingTtl = options?.collaborateSeasonRatingTtl ?? null;
+        this.enableCollaborateChat = options?.enableCollaborateChat ?? null;
+        this.collaborateChatNamespaceId = options?.collaborateChatNamespaceId ?? null;
         this.changeRatingScript = options?.changeRatingScript ?? null;
         this.joinNotification = options?.joinNotification ?? null;
         this.leaveNotification = options?.leaveNotification ?? null;
@@ -160,6 +165,12 @@ export default class Namespace extends CdkResource {
         }
         if (this.collaborateSeasonRatingTtl != null) {
             properties["CollaborateSeasonRatingTtl"] = this.collaborateSeasonRatingTtl;
+        }
+        if (this.enableCollaborateChat != null) {
+            properties["EnableCollaborateChat"] = this.enableCollaborateChat;
+        }
+        if (this.collaborateChatNamespaceId != null) {
+            properties["CollaborateChatNamespaceId"] = this.collaborateChatNamespaceId;
         }
         if (this.changeRatingScript != null) {
             properties["ChangeRatingScript"] = this.changeRatingScript?.properties(

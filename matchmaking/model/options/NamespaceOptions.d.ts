@@ -7,6 +7,7 @@ import { NamespaceEnableDisconnectDetection } from "../enums/NamespaceEnableDisc
 import { NamespaceCreateGatheringTriggerType } from "../enums/NamespaceCreateGatheringTriggerType";
 import { NamespaceCompleteMatchmakingTriggerType } from "../enums/NamespaceCompleteMatchmakingTriggerType";
 import { NamespaceEnableCollaborateSeasonRating } from "../enums/NamespaceEnableCollaborateSeasonRating";
+import { NamespaceEnableCollaborateChat } from "../enums/NamespaceEnableCollaborateChat";
 export interface NamespaceOptions {
     description?: string | null;
     /** @deprecated */
@@ -24,6 +25,8 @@ export interface NamespaceOptions {
     enableCollaborateSeasonRating?: NamespaceEnableCollaborateSeasonRating | null;
     collaborateSeasonRatingNamespaceId?: string | null;
     collaborateSeasonRatingTtl?: number | null;
+    enableCollaborateChat?: NamespaceEnableCollaborateChat | null;
+    collaborateChatNamespaceId?: string | null;
     changeRatingScript?: ScriptSetting | null;
     joinNotification?: NotificationSetting | null;
     leaveNotification?: NotificationSetting | null;

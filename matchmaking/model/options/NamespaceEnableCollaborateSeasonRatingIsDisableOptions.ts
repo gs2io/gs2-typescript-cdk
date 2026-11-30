@@ -23,6 +23,7 @@ import { NamespaceEnableDisconnectDetection } from "../enums/NamespaceEnableDisc
 import { NamespaceCreateGatheringTriggerType } from "../enums/NamespaceCreateGatheringTriggerType";
 import { NamespaceCompleteMatchmakingTriggerType } from "../enums/NamespaceCompleteMatchmakingTriggerType";
 import { NamespaceEnableCollaborateSeasonRating } from "../enums/NamespaceEnableCollaborateSeasonRating";
+import { NamespaceEnableCollaborateChat } from "../enums/NamespaceEnableCollaborateChat";
 
 export interface NamespaceEnableCollaborateSeasonRatingIsDisableOptions {
     description?: string|null;

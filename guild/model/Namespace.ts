@@ -25,6 +25,7 @@ import LogSetting from "../../core/model/LogSetting";
 import NamespaceRef from "../ref/NamespaceRef";
 import CurrentMasterData from "./CurrentMasterData";
 import GuildModel from "./GuildModel";
+import { NamespaceEnableCollaborateChat } from "./enums/NamespaceEnableCollaborateChat";
 
 import { NamespaceOptions } from "./options/NamespaceOptions";
 
@@ -49,6 +50,8 @@ export default class Namespace extends CdkResource {
     private readonly leaveGuildScript: ScriptSetting|null = null;
     private readonly changeRoleScript: ScriptSetting|null = null;
     private readonly deleteGuildScript: ScriptSetting|null = null;
+    private readonly enableCollaborateChat: NamespaceEnableCollaborateChat|null = null;
+    private readonly collaborateChatNamespaceId: string|null = null;
     private readonly logSetting: LogSetting|null = null;
 
     public constructor(
@@ -79,6 +82,8 @@ export default class Namespace extends CdkResource {
         this.leaveGuildScript = options?.leaveGuildScript ?? null;
         this.changeRoleScript = options?.changeRoleScript ?? null;
         this.deleteGuildScript = options?.deleteGuildScript ?? null;
+        this.enableCollaborateChat = options?.enableCollaborateChat ?? null;
+        this.collaborateChatNamespaceId = options?.collaborateChatNamespaceId ?? null;
         this.logSetting = options?.logSetting ?? null;
         stack.addResource(
             this,
@@ -168,6 +173,12 @@ export default class Namespace extends CdkResource {
         if (this.deleteGuildScript != null) {
             properties["DeleteGuildScript"] = this.deleteGuildScript?.properties(
             );
+        }
+        if (this.enableCollaborateChat != null) {
+            properties["EnableCollaborateChat"] = this.enableCollaborateChat;
+        }
+        if (this.collaborateChatNamespaceId != null) {
+            properties["CollaborateChatNamespaceId"] = this.collaborateChatNamespaceId;
         }
         if (this.logSetting != null) {
             properties["LogSetting"] = this.logSetting?.properties(

@@ -23,6 +23,8 @@ export default class Namespace extends CdkResource {
     private readonly enableCollaborateSeasonRating;
     private readonly collaborateSeasonRatingNamespaceId;
     private readonly collaborateSeasonRatingTtl;
+    private readonly enableCollaborateChat;
+    private readonly collaborateChatNamespaceId;
     private readonly changeRatingScript;
     private readonly joinNotification;
     private readonly leaveNotification;
