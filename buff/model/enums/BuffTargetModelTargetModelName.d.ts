@@ -2,6 +2,7 @@ export declare const BuffTargetModelTargetModelName: {
     readonly GS2_EXCHANGE_INCREMENTAL_RATE_MODEL: "Gs2Exchange:IncrementalRateModel";
     readonly GS2_EXCHANGE_RATE_MODEL: "Gs2Exchange:RateModel";
     readonly GS2_EXPERIENCE_EXPERIENCE_MODEL: "Gs2Experience:ExperienceModel";
+    readonly GS2_EXPERIENCE_LEVEL_SYNC: "Gs2Experience:LevelSync";
     readonly GS2_EXPERIENCE_STATUS: "Gs2Experience:Status";
     readonly GS2_FORMATION_MOLD: "Gs2Formation:Mold";
     readonly GS2_IDLE_CATEGORY_MODEL: "Gs2Idle:CategoryModel";

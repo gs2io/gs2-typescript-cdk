@@ -14,6 +14,7 @@
  * permissions and limitations under the License.
  */
 import RevertReceiveByUserId from "./RevertReceiveByUserId";
+import BatchRevertReceiveByUserId from "./BatchRevertReceiveByUserId";
 import IncreaseCounterByUserId from "./IncreaseCounterByUserId";
 import SetCounterByUserId from "./SetCounterByUserId";
 import ReceiveByUserId from "./ReceiveByUserId";
@@ -25,6 +26,7 @@ import VerifyCounterValueByUserId from "./VerifyCounterValueByUserId";
 
 export {
     RevertReceiveByUserId,
+    BatchRevertReceiveByUserId,
     IncreaseCounterByUserId,
     SetCounterByUserId,
     ReceiveByUserId,

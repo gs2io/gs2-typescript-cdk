@@ -5,8 +5,9 @@ export default class AcquireSimpleItemsByUserId extends AcquireAction {
     private readonly inventoryName;
     private readonly userId;
     private readonly acquireCounts;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, inventoryName: string, acquireCounts: AcquireCount[], timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, inventoryName: string, acquireCounts: AcquireCount[], ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

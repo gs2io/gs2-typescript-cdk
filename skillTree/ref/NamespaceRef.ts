@@ -17,7 +17,8 @@
 import {GetAttr, Join} from "../../core/func";
 import NodeModelRef from "./NodeModelRef";
 import MarkReleaseByUserId from "../stampSheet/MarkReleaseByUserId";
-import MarkRestrainByUserId from "../stampSheet/MarkRestrainByUserId";
+import { AcquireAction } from "../../core/model";
+import MarkResetByUserId from "../stampSheet/MarkResetByUserId";
 import VerifyStatusByUserId from "../stampSheet/VerifyStatusByUserId";
 import { StatusVerifyType } from "../stampSheet/enums/StatusVerifyType";
 
@@ -42,25 +43,25 @@ export default class NamespaceRef {
     public markRelease(
         propertyId: string,
         nodeModelNames: string[],
+        revertAcquireActions: AcquireAction[]|null = null,
         userId: string = "#{userId}",
     ): MarkReleaseByUserId {
         return new MarkReleaseByUserId(
             this.namespaceName,
             propertyId,
             nodeModelNames,
+            revertAcquireActions,
             userId,
         );
     }
 
-    public markRestrain(
+    public markReset(
         propertyId: string,
-        nodeModelNames: string[],
         userId: string = "#{userId}",
-    ): MarkRestrainByUserId {
-        return new MarkRestrainByUserId(
+    ): MarkResetByUserId {
+        return new MarkResetByUserId(
             this.namespaceName,
             propertyId,
-            nodeModelNames,
             userId,
         );
     }

@@ -38,6 +38,7 @@ export default class BigItemModelRef {
 
     public acquireBigItem(
         acquireCount: string,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireBigItemByUserId {
         return new AcquireBigItemByUserId(
@@ -45,6 +46,7 @@ export default class BigItemModelRef {
             this.inventoryName,
             this.itemName,
             acquireCount,
+            ignoreBuff,
             userId,
         );
     }
@@ -64,6 +66,7 @@ export default class BigItemModelRef {
 
     public consumeBigItem(
         consumeCount: string,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeBigItemByUserId {
         return new ConsumeBigItemByUserId(
@@ -71,6 +74,7 @@ export default class BigItemModelRef {
             this.inventoryName,
             this.itemName,
             consumeCount,
+            ignoreBuff,
             userId,
         );
     }

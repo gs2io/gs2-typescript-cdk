@@ -23,8 +23,11 @@ const SetExperienceByUserId_1 = tslib_1.__importDefault(require("../stampSheet/S
 const AddRankCapByUserId_1 = tslib_1.__importDefault(require("../stampSheet/AddRankCapByUserId"));
 const SetRankCapByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SetRankCapByUserId"));
 const MultiplyAcquireActionsByUserId_1 = tslib_1.__importDefault(require("../stampSheet/MultiplyAcquireActionsByUserId"));
+const AddLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("../stampSheet/AddLevelSyncCapacityByUserId"));
+const SetLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SetLevelSyncCapacityByUserId"));
 const SubExperienceByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SubExperienceByUserId"));
 const SubRankCapByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SubRankCapByUserId"));
+const SubLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SubLevelSyncCapacityByUserId"));
 const VerifyRankByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyRankByUserId"));
 const VerifyRankCapByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyRankCapByUserId"));
 class NamespaceRef {
@@ -34,8 +37,8 @@ class NamespaceRef {
     experienceModel(experienceName) {
         return new ExperienceModelRef_1.default(this.namespaceName, experienceName);
     }
-    addExperience(experienceName, propertyId, experienceValue = null, truncateExperienceWhenRankUp = null, userId = "#{userId}") {
-        return new AddExperienceByUserId_1.default(this.namespaceName, experienceName, propertyId, experienceValue, truncateExperienceWhenRankUp, userId);
+    addExperience(experienceName, propertyId, experienceValue = null, truncateExperienceWhenRankUp = null, ignoreBuff = null, userId = "#{userId}") {
+        return new AddExperienceByUserId_1.default(this.namespaceName, experienceName, propertyId, experienceValue, truncateExperienceWhenRankUp, ignoreBuff, userId);
     }
     setExperience(experienceName, propertyId, experienceValue = null, userId = "#{userId}") {
         return new SetExperienceByUserId_1.default(this.namespaceName, experienceName, propertyId, experienceValue, userId);
@@ -46,17 +49,26 @@ class NamespaceRef {
     setRankCap(experienceName, propertyId, rankCapValue, userId = "#{userId}") {
         return new SetRankCapByUserId_1.default(this.namespaceName, experienceName, propertyId, rankCapValue, userId);
     }
-    multiplyAcquireActions(experienceName, propertyId, rateName, acquireActions = null, baseRate = null, userId = "#{userId}") {
-        return new MultiplyAcquireActionsByUserId_1.default(this.namespaceName, experienceName, propertyId, rateName, acquireActions, baseRate, userId);
+    multiplyAcquireActions(experienceName, propertyId, rateName, acquireActions = null, baseRate = null, useEffectiveRank = null, userId = "#{userId}") {
+        return new MultiplyAcquireActionsByUserId_1.default(this.namespaceName, experienceName, propertyId, rateName, acquireActions, baseRate, useEffectiveRank, userId);
     }
-    subExperience(experienceName, propertyId, experienceValue = null, userId = "#{userId}") {
-        return new SubExperienceByUserId_1.default(this.namespaceName, experienceName, propertyId, experienceValue, userId);
+    addLevelSyncCapacity(experienceName, capacity, userId = "#{userId}") {
+        return new AddLevelSyncCapacityByUserId_1.default(this.namespaceName, experienceName, capacity, userId);
+    }
+    setLevelSyncCapacity(experienceName, capacity, userId = "#{userId}") {
+        return new SetLevelSyncCapacityByUserId_1.default(this.namespaceName, experienceName, capacity, userId);
+    }
+    subExperience(experienceName, propertyId, experienceValue = null, ignoreBuff = null, userId = "#{userId}") {
+        return new SubExperienceByUserId_1.default(this.namespaceName, experienceName, propertyId, experienceValue, ignoreBuff, userId);
     }
     subRankCap(experienceName, propertyId, rankCapValue, userId = "#{userId}") {
         return new SubRankCapByUserId_1.default(this.namespaceName, experienceName, propertyId, rankCapValue, userId);
     }
-    verifyRank(experienceName, verifyType, propertyId, rankValue = null, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
-        return new VerifyRankByUserId_1.default(this.namespaceName, experienceName, verifyType, propertyId, rankValue, multiplyValueSpecifyingQuantity, userId);
+    subLevelSyncCapacity(experienceName, capacity, userId = "#{userId}") {
+        return new SubLevelSyncCapacityByUserId_1.default(this.namespaceName, experienceName, capacity, userId);
+    }
+    verifyRank(experienceName, verifyType, propertyId, rankValue = null, multiplyValueSpecifyingQuantity = null, useEffectiveRank = null, userId = "#{userId}") {
+        return new VerifyRankByUserId_1.default(this.namespaceName, experienceName, verifyType, propertyId, rankValue, multiplyValueSpecifyingQuantity, useEffectiveRank, userId);
     }
     verifyRankCap(experienceName, verifyType, propertyId, rankCapValue, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifyRankCapByUserId_1.default(this.namespaceName, experienceName, verifyType, propertyId, rankCapValue, multiplyValueSpecifyingQuantity, userId);

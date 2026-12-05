@@ -14,8 +14,10 @@
  * permissions and limitations under the License.
  */
 import SlotModel from "../SlotModel";
+import { PropertyFormModelEnableUniquePropertyId } from "../enums/PropertyFormModelEnableUniquePropertyId";
 
 export interface PropertyFormModelOptions {
     metadata?: string|null;
+    uniquePropertyIdRegex?: string|null;
 }
 

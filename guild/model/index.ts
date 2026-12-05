@@ -17,6 +17,9 @@
  */
 import Namespace from "./Namespace";
 import { NamespaceOptions } from "./options/NamespaceOptions";
+import { NamespaceEnableCollaborateChat } from "./enums/NamespaceEnableCollaborateChat";
+import { NamespaceEnableCollaborateChatIsEnableOptions } from "./options/NamespaceEnableCollaborateChatIsEnableOptions"
+import { NamespaceEnableCollaborateChatIsDisableOptions } from "./options/NamespaceEnableCollaborateChatIsDisableOptions"
 import GuildModel from "./GuildModel";
 import { GuildModelOptions } from "./options/GuildModelOptions";
 import Inbox from "./Inbox";
@@ -35,6 +38,9 @@ import CurrentMasterData from "./CurrentMasterData";
 export {
     Namespace,
     NamespaceOptions,
+    NamespaceEnableCollaborateChat,
+    NamespaceEnableCollaborateChatIsEnableOptions,
+    NamespaceEnableCollaborateChatIsDisableOptions,
     GuildModel,
     GuildModelOptions,
     Inbox,

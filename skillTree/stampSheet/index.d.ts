@@ -1,4 +1,4 @@
 import MarkReleaseByUserId from "./MarkReleaseByUserId";
-import MarkRestrainByUserId from "./MarkRestrainByUserId";
+import MarkResetByUserId from "./MarkResetByUserId";
 import VerifyStatusByUserId from "./VerifyStatusByUserId";
-export { MarkReleaseByUserId, MarkRestrainByUserId, VerifyStatusByUserId, };
+export { MarkReleaseByUserId, MarkResetByUserId, VerifyStatusByUserId, };

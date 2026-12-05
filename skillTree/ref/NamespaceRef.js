@@ -19,7 +19,7 @@ const tslib_1 = require("tslib");
 const func_1 = require("../../core/func");
 const NodeModelRef_1 = tslib_1.__importDefault(require("./NodeModelRef"));
 const MarkReleaseByUserId_1 = tslib_1.__importDefault(require("../stampSheet/MarkReleaseByUserId"));
-const MarkRestrainByUserId_1 = tslib_1.__importDefault(require("../stampSheet/MarkRestrainByUserId"));
+const MarkResetByUserId_1 = tslib_1.__importDefault(require("../stampSheet/MarkResetByUserId"));
 const VerifyStatusByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyStatusByUserId"));
 class NamespaceRef {
     constructor(namespaceName) {
@@ -28,11 +28,11 @@ class NamespaceRef {
     nodeModel(nodeModelName) {
         return new NodeModelRef_1.default(this.namespaceName, nodeModelName);
     }
-    markRelease(propertyId, nodeModelNames, userId = "#{userId}") {
-        return new MarkReleaseByUserId_1.default(this.namespaceName, propertyId, nodeModelNames, userId);
+    markRelease(propertyId, nodeModelNames, revertAcquireActions = null, userId = "#{userId}") {
+        return new MarkReleaseByUserId_1.default(this.namespaceName, propertyId, nodeModelNames, revertAcquireActions, userId);
     }
-    markRestrain(propertyId, nodeModelNames, userId = "#{userId}") {
-        return new MarkRestrainByUserId_1.default(this.namespaceName, propertyId, nodeModelNames, userId);
+    markReset(propertyId, userId = "#{userId}") {
+        return new MarkResetByUserId_1.default(this.namespaceName, propertyId, userId);
     }
     verifyStatus(propertyId, nodeModelName, verifyType, userId = "#{userId}") {
         return new VerifyStatusByUserId_1.default(this.namespaceName, propertyId, nodeModelName, verifyType, userId);

@@ -22,6 +22,7 @@ export default class AcquireSimpleItemsByUserId extends AcquireAction {
     private readonly inventoryName: string;
     private readonly userId: string;
     private readonly acquireCounts: AcquireCount[];
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -29,6 +30,7 @@ export default class AcquireSimpleItemsByUserId extends AcquireAction {
         namespaceName: string,
         inventoryName: string,
         acquireCounts: AcquireCount[],
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -37,6 +39,7 @@ export default class AcquireSimpleItemsByUserId extends AcquireAction {
         this.namespaceName = namespaceName;
         this.inventoryName = inventoryName;
         this.acquireCounts = acquireCounts;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -57,6 +60,9 @@ export default class AcquireSimpleItemsByUserId extends AcquireAction {
         if (this.acquireCounts != null) {
             properties["acquireCounts"] = this.acquireCounts.map(v => v.properties(
                 ));
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

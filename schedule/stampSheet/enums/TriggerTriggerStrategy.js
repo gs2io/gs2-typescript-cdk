@@ -23,5 +23,6 @@ exports.TriggerTriggerStrategy = {
     REPEAT_CYCLE_END: "repeatCycleEnd",
     REPEAT_CYCLE_NEXT_START: "repeatCycleNextStart",
     ABSOLUTE_END: "absoluteEnd",
+    ABSOLUTE_TIME: "absoluteTime",
 };
 //# sourceMappingURL=TriggerTriggerStrategy.js.map

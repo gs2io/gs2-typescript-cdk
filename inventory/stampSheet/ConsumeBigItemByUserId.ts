@@ -22,6 +22,7 @@ export default class ConsumeBigItemByUserId extends ConsumeAction {
     private readonly userId: string;
     private readonly itemName: string;
     private readonly consumeCount: string;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -30,6 +31,7 @@ export default class ConsumeBigItemByUserId extends ConsumeAction {
         inventoryName: string,
         itemName: string,
         consumeCount: string,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -39,6 +41,7 @@ export default class ConsumeBigItemByUserId extends ConsumeAction {
         this.inventoryName = inventoryName;
         this.itemName = itemName;
         this.consumeCount = consumeCount;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -61,6 +64,9 @@ export default class ConsumeBigItemByUserId extends ConsumeAction {
         }
         if (this.consumeCount != null) {
             properties["consumeCount"] = this.consumeCount;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

@@ -15,20 +15,60 @@
  */
 import SlotModel from "./SlotModel";
 import { FormModelOptions } from "./options/FormModelOptions";
+import { FormModelEnableUniquePropertyIdIsEnableOptions } from "./options/FormModelEnableUniquePropertyIdIsEnableOptions";
+import { FormModelEnableUniquePropertyIdIsDisableOptions } from "./options/FormModelEnableUniquePropertyIdIsDisableOptions";
+import { FormModelEnableUniquePropertyId } from "./enums/FormModelEnableUniquePropertyId";
 
 export default class FormModel {
     private readonly name: string;
     private readonly slots: SlotModel[];
+    private readonly enableUniquePropertyId: FormModelEnableUniquePropertyId;
     private readonly metadata: string|null = null;
+    private readonly uniquePropertyIdRegex: string|null = null;
 
     public constructor(
         name: string,
         slots: SlotModel[],
+        enableUniquePropertyId: FormModelEnableUniquePropertyId,
         options: FormModelOptions|null = null,
     ) {
         this.name = name;
         this.slots = slots;
+        this.enableUniquePropertyId = enableUniquePropertyId;
         this.metadata = options?.metadata ?? null;
+        this.uniquePropertyIdRegex = options?.uniquePropertyIdRegex ?? null;
+    }
+
+    public static enableUniquePropertyIdIsEnable(
+        name: string,
+        slots: SlotModel[],
+        options: FormModelEnableUniquePropertyIdIsEnableOptions|null = null,
+    ): FormModel {
+        return new FormModel(
+            name,
+            slots,
+            FormModelEnableUniquePropertyId.ENABLE,
+            {
+                metadata: options?.metadata,
+                uniquePropertyIdRegex: options?.uniquePropertyIdRegex,
+            },
+        );
+    }
+
+    public static enableUniquePropertyIdIsDisable(
+        name: string,
+        slots: SlotModel[],
+        options: FormModelEnableUniquePropertyIdIsDisableOptions|null = null,
+    ): FormModel {
+        return new FormModel(
+            name,
+            slots,
+            FormModelEnableUniquePropertyId.DISABLE,
+            {
+                metadata: options?.metadata,
+                uniquePropertyIdRegex: options?.uniquePropertyIdRegex,
+            },
+        );
     }
 
     public properties(
@@ -44,6 +84,12 @@ export default class FormModel {
         if (this.slots != null) {
             properties["slots"] = this.slots.map(v => v.properties(
                 ));
+        }
+        if (this.enableUniquePropertyId != null) {
+            properties["enableUniquePropertyId"] = this.enableUniquePropertyId;
+        }
+        if (this.uniquePropertyIdRegex != null) {
+            properties["uniquePropertyIdRegex"] = this.uniquePropertyIdRegex;
         }
 
         return properties;

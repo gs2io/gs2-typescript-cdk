@@ -24,6 +24,7 @@ export default class MultiplyAcquireActionsByUserId extends AcquireAction {
     private readonly rateName: string;
     private readonly acquireActions: AcquireAction[]|null = null;
     private readonly baseRate: number|null = null;
+    private readonly useEffectiveRank: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -34,6 +35,7 @@ export default class MultiplyAcquireActionsByUserId extends AcquireAction {
         rateName: string,
         acquireActions: AcquireAction[]|null = null,
         baseRate: number|null = null,
+        useEffectiveRank: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -45,6 +47,7 @@ export default class MultiplyAcquireActionsByUserId extends AcquireAction {
         this.rateName = rateName;
         this.acquireActions = acquireActions ?? null;
         this.baseRate = baseRate ?? null;
+        this.useEffectiveRank = useEffectiveRank ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -74,6 +77,9 @@ export default class MultiplyAcquireActionsByUserId extends AcquireAction {
         }
         if (this.baseRate != null) {
             properties["baseRate"] = this.baseRate;
+        }
+        if (this.useEffectiveRank != null) {
+            properties["useEffectiveRank"] = this.useEffectiveRank;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

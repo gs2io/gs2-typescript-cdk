@@ -37,8 +37,8 @@ class NamespaceRef {
     staminaModel(staminaName) {
         return new StaminaModelRef_1.default(this.namespaceName, staminaName);
     }
-    recoverStamina(staminaName, recoverValue, userId = "#{userId}") {
-        return new RecoverStaminaByUserId_1.default(this.namespaceName, staminaName, recoverValue, userId);
+    recoverStamina(staminaName, recoverValue, ignoreBuff = null, userId = "#{userId}") {
+        return new RecoverStaminaByUserId_1.default(this.namespaceName, staminaName, recoverValue, ignoreBuff, userId);
     }
     raiseMaxValue(staminaName, raiseValue, userId = "#{userId}") {
         return new RaiseMaxValueByUserId_1.default(this.namespaceName, staminaName, raiseValue, userId);
@@ -55,8 +55,8 @@ class NamespaceRef {
     decreaseMaxValue(staminaName, decreaseValue, userId = "#{userId}") {
         return new DecreaseMaxValueByUserId_1.default(this.namespaceName, staminaName, decreaseValue, userId);
     }
-    consumeStamina(staminaName, consumeValue, userId = "#{userId}") {
-        return new ConsumeStaminaByUserId_1.default(this.namespaceName, staminaName, consumeValue, userId);
+    consumeStamina(staminaName, consumeValue, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeStaminaByUserId_1.default(this.namespaceName, staminaName, consumeValue, ignoreBuff, userId);
     }
     verifyStaminaValue(staminaName, verifyType, value, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifyStaminaValueByUserId_1.default(this.namespaceName, staminaName, verifyType, value, multiplyValueSpecifyingQuantity, userId);

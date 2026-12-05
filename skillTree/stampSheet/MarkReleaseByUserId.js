@@ -17,12 +17,14 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class MarkReleaseByUserId extends model_1.AcquireAction {
-    constructor(namespaceName, propertyId, nodeModelNames, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, propertyId, nodeModelNames, revertAcquireActions = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
+        this.revertAcquireActions = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.propertyId = propertyId;
         this.nodeModelNames = nodeModelNames;
+        this.revertAcquireActions = revertAcquireActions !== null && revertAcquireActions !== void 0 ? revertAcquireActions : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -39,6 +41,9 @@ class MarkReleaseByUserId extends model_1.AcquireAction {
         }
         if (this.nodeModelNames != null) {
             properties["nodeModelNames"] = this.nodeModelNames;
+        }
+        if (this.revertAcquireActions != null) {
+            properties["revertAcquireActions"] = this.revertAcquireActions.map(v => v.properties());
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

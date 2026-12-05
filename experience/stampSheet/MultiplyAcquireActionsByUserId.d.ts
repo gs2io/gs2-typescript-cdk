@@ -7,8 +7,9 @@ export default class MultiplyAcquireActionsByUserId extends AcquireAction {
     private readonly rateName;
     private readonly acquireActions;
     private readonly baseRate;
+    private readonly useEffectiveRank;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, experienceName: string, propertyId: string, rateName: string, acquireActions?: AcquireAction[] | null, baseRate?: number | null, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, experienceName: string, propertyId: string, rateName: string, acquireActions?: AcquireAction[] | null, baseRate?: number | null, useEffectiveRank?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

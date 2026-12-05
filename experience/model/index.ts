@@ -24,6 +24,9 @@ import { AcquireActionRateOptions } from "./options/AcquireActionRateOptions";
 import { AcquireActionRateMode } from "./enums/AcquireActionRateMode";
 import { AcquireActionRateModeIsDoubleOptions } from "./options/AcquireActionRateModeIsDoubleOptions"
 import { AcquireActionRateModeIsBigOptions } from "./options/AcquireActionRateModeIsBigOptions"
+import LevelSyncSetting from "./LevelSyncSetting";
+import { LevelSyncSettingOptions } from "./options/LevelSyncSettingOptions";
+import { LevelSyncSettingExceedRankCap } from "./enums/LevelSyncSettingExceedRankCap";
 import VerifyActionResult from "./VerifyActionResult";
 import { VerifyActionResultOptions } from "./options/VerifyActionResultOptions";
 import ConsumeActionResult from "./ConsumeActionResult";
@@ -48,6 +51,9 @@ export {
     AcquireActionRateMode,
     AcquireActionRateModeIsDoubleOptions,
     AcquireActionRateModeIsBigOptions,
+    LevelSyncSetting,
+    LevelSyncSettingOptions,
+    LevelSyncSettingExceedRankCap,
     VerifyActionResult,
     VerifyActionResultOptions,
     ConsumeActionResult,

@@ -51,12 +51,14 @@ export default class NamespaceRef {
     public recoverStamina(
         staminaName: string,
         recoverValue: number,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): RecoverStaminaByUserId {
         return new RecoverStaminaByUserId(
             this.namespaceName,
             staminaName,
             recoverValue,
+            ignoreBuff,
             userId,
         );
     }
@@ -129,12 +131,14 @@ export default class NamespaceRef {
     public consumeStamina(
         staminaName: string,
         consumeValue: number,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeStaminaByUserId {
         return new ConsumeStaminaByUserId(
             this.namespaceName,
             staminaName,
             consumeValue,
+            ignoreBuff,
             userId,
         );
     }

@@ -69,6 +69,16 @@ import { TraceOptions } from "./options/TraceOptions";
 import MetricModel from "./MetricModel";
 import { MetricModelOptions } from "./options/MetricModelOptions";
 import { MetricModelType } from "./enums/MetricModelType";
+import ResourceFlowNode from "./ResourceFlowNode";
+import { ResourceFlowNodeOptions } from "./options/ResourceFlowNodeOptions";
+import { ResourceFlowNodeKind } from "./enums/ResourceFlowNodeKind";
+import ResourceFlowLink from "./ResourceFlowLink";
+import { ResourceFlowLinkOptions } from "./options/ResourceFlowLinkOptions";
+import ResourceFlowPivot from "./ResourceFlowPivot";
+import { ResourceFlowPivotOptions } from "./options/ResourceFlowPivotOptions";
+import { ResourceFlowPivotPivotType } from "./enums/ResourceFlowPivotPivotType";
+import ResourceFlowTrigger from "./ResourceFlowTrigger";
+import { ResourceFlowTriggerOptions } from "./options/ResourceFlowTriggerOptions";
 import InGameLogTag from "./InGameLogTag";
 import { InGameLogTagOptions } from "./options/InGameLogTagOptions";
 
@@ -129,6 +139,16 @@ export {
     MetricModel,
     MetricModelOptions,
     MetricModelType,
+    ResourceFlowNode,
+    ResourceFlowNodeOptions,
+    ResourceFlowNodeKind,
+    ResourceFlowLink,
+    ResourceFlowLinkOptions,
+    ResourceFlowPivot,
+    ResourceFlowPivotOptions,
+    ResourceFlowPivotPivotType,
+    ResourceFlowTrigger,
+    ResourceFlowTriggerOptions,
     InGameLogTag,
     InGameLogTagOptions,
 }

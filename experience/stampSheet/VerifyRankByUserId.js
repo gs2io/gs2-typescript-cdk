@@ -17,10 +17,11 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class VerifyRankByUserId extends model_1.VerifyAction {
-    constructor(namespaceName, experienceName, verifyType, propertyId, rankValue = null, multiplyValueSpecifyingQuantity = null, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, experienceName, verifyType, propertyId, rankValue = null, multiplyValueSpecifyingQuantity = null, useEffectiveRank = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
         this.rankValue = null;
         this.multiplyValueSpecifyingQuantity = null;
+        this.useEffectiveRank = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.experienceName = experienceName;
@@ -28,6 +29,7 @@ class VerifyRankByUserId extends model_1.VerifyAction {
         this.propertyId = propertyId;
         this.rankValue = rankValue !== null && rankValue !== void 0 ? rankValue : null;
         this.multiplyValueSpecifyingQuantity = multiplyValueSpecifyingQuantity !== null && multiplyValueSpecifyingQuantity !== void 0 ? multiplyValueSpecifyingQuantity : null;
+        this.useEffectiveRank = useEffectiveRank !== null && useEffectiveRank !== void 0 ? useEffectiveRank : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -53,6 +55,9 @@ class VerifyRankByUserId extends model_1.VerifyAction {
         }
         if (this.multiplyValueSpecifyingQuantity != null) {
             properties["multiplyValueSpecifyingQuantity"] = this.multiplyValueSpecifyingQuantity;
+        }
+        if (this.useEffectiveRank != null) {
+            properties["useEffectiveRank"] = this.useEffectiveRank;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

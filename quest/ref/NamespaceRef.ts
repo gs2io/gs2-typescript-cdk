@@ -18,6 +18,7 @@ import {GetAttr, Join} from "../../core/func";
 import QuestGroupModelRef from "./QuestGroupModelRef";
 import CreateProgressByUserId from "../stampSheet/CreateProgressByUserId";
 import { Config } from "../../core/model";
+import { AcquireAction } from "../../core/model";
 import DeleteProgressByUserId from "../stampSheet/DeleteProgressByUserId";
 import VerifyCompletedQuestListByUserId from "../stampSheet/VerifyCompletedQuestListByUserId";
 import { CompletedQuestListVerifyType } from "../stampSheet/enums/CompletedQuestListVerifyType";
@@ -44,6 +45,7 @@ export default class NamespaceRef {
         questModelId: string,
         force: boolean|null = null,
         config: Config[]|null = null,
+        revertAcquireActions: AcquireAction[]|null = null,
         userId: string = "#{userId}",
     ): CreateProgressByUserId {
         return new CreateProgressByUserId(
@@ -51,6 +53,7 @@ export default class NamespaceRef {
             questModelId,
             force,
             config,
+            revertAcquireActions,
             userId,
         );
     }

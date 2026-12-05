@@ -17,16 +17,18 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class AddExperienceByUserId extends model_1.AcquireAction {
-    constructor(namespaceName, experienceName, propertyId, experienceValue = null, truncateExperienceWhenRankUp = null, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, experienceName, propertyId, experienceValue = null, truncateExperienceWhenRankUp = null, ignoreBuff = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
         this.experienceValue = null;
         this.truncateExperienceWhenRankUp = null;
+        this.ignoreBuff = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.experienceName = experienceName;
         this.propertyId = propertyId;
         this.experienceValue = experienceValue !== null && experienceValue !== void 0 ? experienceValue : null;
         this.truncateExperienceWhenRankUp = truncateExperienceWhenRankUp !== null && truncateExperienceWhenRankUp !== void 0 ? truncateExperienceWhenRankUp : null;
+        this.ignoreBuff = ignoreBuff !== null && ignoreBuff !== void 0 ? ignoreBuff : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -49,6 +51,9 @@ class AddExperienceByUserId extends model_1.AcquireAction {
         }
         if (this.truncateExperienceWhenRankUp != null) {
             properties["truncateExperienceWhenRankUp"] = this.truncateExperienceWhenRankUp;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

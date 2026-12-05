@@ -45,6 +45,7 @@ export default class ItemModelRef {
         expiresAt: number|null = null,
         createNewItemSet: boolean|null = null,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireItemSetByUserId {
         return new AcquireItemSetByUserId(
@@ -55,6 +56,7 @@ export default class ItemModelRef {
             expiresAt,
             createNewItemSet,
             itemSetName,
+            ignoreBuff,
             userId,
         );
     }
@@ -107,6 +109,7 @@ export default class ItemModelRef {
     public consumeItemSet(
         consumeCount: number,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeItemSetByUserId {
         return new ConsumeItemSetByUserId(
@@ -115,6 +118,7 @@ export default class ItemModelRef {
             this.itemName,
             consumeCount,
             itemSetName,
+            ignoreBuff,
             userId,
         );
     }

@@ -18,8 +18,12 @@ import { NamespaceOptions } from "./options/NamespaceOptions";
 import RateModel from "./RateModel";
 import { RateModelOptions } from "./options/RateModelOptions";
 import { RateModelTimingType } from "./enums/RateModelTimingType";
+import { RateModelCancelMode } from "./enums/RateModelCancelMode";
 import { RateModelTimingTypeIsImmediateOptions } from "./options/RateModelTimingTypeIsImmediateOptions"
 import { RateModelTimingTypeIsAwaitOptions } from "./options/RateModelTimingTypeIsAwaitOptions"
+import { RateModelCancelModeIsDisabledOptions } from "./options/RateModelCancelModeIsDisabledOptions"
+import { RateModelCancelModeIsFixedOptions } from "./options/RateModelCancelModeIsFixedOptions"
+import { RateModelCancelModeIsRevertOptions } from "./options/RateModelCancelModeIsRevertOptions"
 import IncrementalRateModel from "./IncrementalRateModel";
 import { IncrementalRateModelOptions } from "./options/IncrementalRateModelOptions";
 import { IncrementalRateModelCalculateType } from "./enums/IncrementalRateModelCalculateType";
@@ -48,8 +52,12 @@ export {
     RateModel,
     RateModelOptions,
     RateModelTimingType,
+    RateModelCancelMode,
     RateModelTimingTypeIsImmediateOptions,
     RateModelTimingTypeIsAwaitOptions,
+    RateModelCancelModeIsDisabledOptions,
+    RateModelCancelModeIsFixedOptions,
+    RateModelCancelModeIsRevertOptions,
     IncrementalRateModel,
     IncrementalRateModelOptions,
     IncrementalRateModelCalculateType,

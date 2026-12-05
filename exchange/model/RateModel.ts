@@ -19,7 +19,11 @@ import { AcquireAction } from "../../core/model";
 import { RateModelOptions } from "./options/RateModelOptions";
 import { RateModelTimingTypeIsImmediateOptions } from "./options/RateModelTimingTypeIsImmediateOptions";
 import { RateModelTimingTypeIsAwaitOptions } from "./options/RateModelTimingTypeIsAwaitOptions";
+import { RateModelCancelModeIsDisabledOptions } from "./options/RateModelCancelModeIsDisabledOptions";
+import { RateModelCancelModeIsFixedOptions } from "./options/RateModelCancelModeIsFixedOptions";
+import { RateModelCancelModeIsRevertOptions } from "./options/RateModelCancelModeIsRevertOptions";
 import { RateModelTimingType } from "./enums/RateModelTimingType";
+import { RateModelCancelMode } from "./enums/RateModelCancelMode";
 
 export default class RateModel {
     private readonly name: string;
@@ -29,6 +33,8 @@ export default class RateModel {
     private readonly consumeActions: ConsumeAction[]|null = null;
     private readonly lockTime: number|null = null;
     private readonly acquireActions: AcquireAction[]|null = null;
+    private readonly cancelMode: RateModelCancelMode|null = null;
+    private readonly cancelAcquireActions: AcquireAction[]|null = null;
 
     public constructor(
         name: string,
@@ -42,6 +48,8 @@ export default class RateModel {
         this.consumeActions = options?.consumeActions ?? null;
         this.lockTime = options?.lockTime ?? null;
         this.acquireActions = options?.acquireActions ?? null;
+        this.cancelMode = options?.cancelMode ?? null;
+        this.cancelAcquireActions = options?.cancelAcquireActions ?? null;
     }
 
     public static timingTypeIsImmediate(
@@ -56,6 +64,7 @@ export default class RateModel {
                 verifyActions: options?.verifyActions,
                 consumeActions: options?.consumeActions,
                 acquireActions: options?.acquireActions,
+                cancelAcquireActions: options?.cancelAcquireActions,
             },
         );
     }
@@ -63,6 +72,7 @@ export default class RateModel {
     public static timingTypeIsAwait(
         name: string,
         lockTime: number,
+        cancelMode: RateModelCancelMode,
         options: RateModelTimingTypeIsAwaitOptions|null = null,
     ): RateModel {
         return new RateModel(
@@ -70,10 +80,66 @@ export default class RateModel {
             RateModelTimingType.AWAIT,
             {
                 lockTime: lockTime,
+                cancelMode: cancelMode,
                 metadata: options?.metadata,
                 verifyActions: options?.verifyActions,
                 consumeActions: options?.consumeActions,
                 acquireActions: options?.acquireActions,
+                cancelAcquireActions: options?.cancelAcquireActions,
+            },
+        );
+    }
+
+    public static cancelModeIsDisabled(
+        name: string,
+        timingType: RateModelTimingType,
+        options: RateModelCancelModeIsDisabledOptions|null = null,
+    ): RateModel {
+        return new RateModel(
+            name,
+            timingType,
+            {
+                metadata: options?.metadata,
+                verifyActions: options?.verifyActions,
+                consumeActions: options?.consumeActions,
+                acquireActions: options?.acquireActions,
+                cancelAcquireActions: options?.cancelAcquireActions,
+            },
+        );
+    }
+
+    public static cancelModeIsFixed(
+        name: string,
+        timingType: RateModelTimingType,
+        options: RateModelCancelModeIsFixedOptions|null = null,
+    ): RateModel {
+        return new RateModel(
+            name,
+            timingType,
+            {
+                metadata: options?.metadata,
+                verifyActions: options?.verifyActions,
+                consumeActions: options?.consumeActions,
+                acquireActions: options?.acquireActions,
+                cancelAcquireActions: options?.cancelAcquireActions,
+            },
+        );
+    }
+
+    public static cancelModeIsRevert(
+        name: string,
+        timingType: RateModelTimingType,
+        options: RateModelCancelModeIsRevertOptions|null = null,
+    ): RateModel {
+        return new RateModel(
+            name,
+            timingType,
+            {
+                metadata: options?.metadata,
+                verifyActions: options?.verifyActions,
+                consumeActions: options?.consumeActions,
+                acquireActions: options?.acquireActions,
+                cancelAcquireActions: options?.cancelAcquireActions,
             },
         );
     }
@@ -104,6 +170,13 @@ export default class RateModel {
         }
         if (this.acquireActions != null) {
             properties["acquireActions"] = this.acquireActions.map(v => v.properties(
+                ));
+        }
+        if (this.cancelMode != null) {
+            properties["cancelMode"] = this.cancelMode;
+        }
+        if (this.cancelAcquireActions != null) {
+            properties["cancelAcquireActions"] = this.cancelAcquireActions.map(v => v.properties(
                 ));
         }
 

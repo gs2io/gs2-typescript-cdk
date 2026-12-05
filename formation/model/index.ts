@@ -17,10 +17,16 @@ import Namespace from "./Namespace";
 import { NamespaceOptions } from "./options/NamespaceOptions";
 import FormModel from "./FormModel";
 import { FormModelOptions } from "./options/FormModelOptions";
+import { FormModelEnableUniquePropertyId } from "./enums/FormModelEnableUniquePropertyId";
+import { FormModelEnableUniquePropertyIdIsEnableOptions } from "./options/FormModelEnableUniquePropertyIdIsEnableOptions"
+import { FormModelEnableUniquePropertyIdIsDisableOptions } from "./options/FormModelEnableUniquePropertyIdIsDisableOptions"
 import MoldModel from "./MoldModel";
 import { MoldModelOptions } from "./options/MoldModelOptions";
 import PropertyFormModel from "./PropertyFormModel";
 import { PropertyFormModelOptions } from "./options/PropertyFormModelOptions";
+import { PropertyFormModelEnableUniquePropertyId } from "./enums/PropertyFormModelEnableUniquePropertyId";
+import { PropertyFormModelEnableUniquePropertyIdIsEnableOptions } from "./options/PropertyFormModelEnableUniquePropertyIdIsEnableOptions"
+import { PropertyFormModelEnableUniquePropertyIdIsDisableOptions } from "./options/PropertyFormModelEnableUniquePropertyIdIsDisableOptions"
 import Slot from "./Slot";
 import { SlotOptions } from "./options/SlotOptions";
 import SlotModel from "./SlotModel";
@@ -45,10 +51,16 @@ export {
     NamespaceOptions,
     FormModel,
     FormModelOptions,
+    FormModelEnableUniquePropertyId,
+    FormModelEnableUniquePropertyIdIsEnableOptions,
+    FormModelEnableUniquePropertyIdIsDisableOptions,
     MoldModel,
     MoldModelOptions,
     PropertyFormModel,
     PropertyFormModelOptions,
+    PropertyFormModelEnableUniquePropertyId,
+    PropertyFormModelEnableUniquePropertyIdIsEnableOptions,
+    PropertyFormModelEnableUniquePropertyIdIsDisableOptions,
     Slot,
     SlotOptions,
     SlotModel,

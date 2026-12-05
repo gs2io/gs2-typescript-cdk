@@ -19,11 +19,11 @@ export default class InventoryModelRef {
     itemModel(itemName: string): ItemModelRef;
     addCapacity(addCapacityValue: number, userId?: string): AddCapacityByUserId;
     setCapacity(newCapacityValue: number, userId?: string): SetCapacityByUserId;
-    acquireItemSet(itemName: string, acquireCount: number, expiresAt?: number | null, createNewItemSet?: boolean | null, itemSetName?: string | null, userId?: string): AcquireItemSetByUserId;
+    acquireItemSet(itemName: string, acquireCount: number, expiresAt?: number | null, createNewItemSet?: boolean | null, itemSetName?: string | null, ignoreBuff?: boolean | null, userId?: string): AcquireItemSetByUserId;
     acquireItemSetWithGrade(itemName: string, gradeModelId: string, gradeValue: number, userId?: string): AcquireItemSetWithGradeByUserId;
     addReferenceOf(itemName: string, referenceOf: string, itemSetName?: string | null, userId?: string): AddReferenceOfByUserId;
     deleteReferenceOf(itemName: string, referenceOf: string, itemSetName?: string | null, userId?: string): DeleteReferenceOfByUserId;
-    consumeItemSet(itemName: string, consumeCount: number, itemSetName?: string | null, userId?: string): ConsumeItemSetByUserId;
+    consumeItemSet(itemName: string, consumeCount: number, itemSetName?: string | null, ignoreBuff?: boolean | null, userId?: string): ConsumeItemSetByUserId;
     verifyInventoryCurrentMaxCapacity(verifyType: InventoryVerifyType, currentInventoryMaxCapacity: number, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyInventoryCurrentMaxCapacityByUserId;
     verifyItemSet(itemName: string, verifyType: ItemSetVerifyType, count: number, itemSetName?: string | null, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyItemSetByUserId;
     verifyReferenceOf(itemName: string, referenceOf: string, verifyType: ReferenceOfVerifyType, itemSetName?: string | null, userId?: string): VerifyReferenceOfByUserId;

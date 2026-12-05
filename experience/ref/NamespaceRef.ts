@@ -22,8 +22,11 @@ import AddRankCapByUserId from "../stampSheet/AddRankCapByUserId";
 import SetRankCapByUserId from "../stampSheet/SetRankCapByUserId";
 import MultiplyAcquireActionsByUserId from "../stampSheet/MultiplyAcquireActionsByUserId";
 import { AcquireAction } from "../../core/model";
+import AddLevelSyncCapacityByUserId from "../stampSheet/AddLevelSyncCapacityByUserId";
+import SetLevelSyncCapacityByUserId from "../stampSheet/SetLevelSyncCapacityByUserId";
 import SubExperienceByUserId from "../stampSheet/SubExperienceByUserId";
 import SubRankCapByUserId from "../stampSheet/SubRankCapByUserId";
+import SubLevelSyncCapacityByUserId from "../stampSheet/SubLevelSyncCapacityByUserId";
 import VerifyRankByUserId from "../stampSheet/VerifyRankByUserId";
 import { StatusVerifyType } from "../stampSheet/enums/StatusVerifyType";
 import VerifyRankCapByUserId from "../stampSheet/VerifyRankCapByUserId";
@@ -51,6 +54,7 @@ export default class NamespaceRef {
         propertyId: string,
         experienceValue: number|null = null,
         truncateExperienceWhenRankUp: boolean|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AddExperienceByUserId {
         return new AddExperienceByUserId(
@@ -59,6 +63,7 @@ export default class NamespaceRef {
             propertyId,
             experienceValue,
             truncateExperienceWhenRankUp,
+            ignoreBuff,
             userId,
         );
     }
@@ -114,6 +119,7 @@ export default class NamespaceRef {
         rateName: string,
         acquireActions: AcquireAction[]|null = null,
         baseRate: number|null = null,
+        useEffectiveRank: boolean|null = null,
         userId: string = "#{userId}",
     ): MultiplyAcquireActionsByUserId {
         return new MultiplyAcquireActionsByUserId(
@@ -123,6 +129,33 @@ export default class NamespaceRef {
             rateName,
             acquireActions,
             baseRate,
+            useEffectiveRank,
+            userId,
+        );
+    }
+
+    public addLevelSyncCapacity(
+        experienceName: string,
+        capacity: number,
+        userId: string = "#{userId}",
+    ): AddLevelSyncCapacityByUserId {
+        return new AddLevelSyncCapacityByUserId(
+            this.namespaceName,
+            experienceName,
+            capacity,
+            userId,
+        );
+    }
+
+    public setLevelSyncCapacity(
+        experienceName: string,
+        capacity: number,
+        userId: string = "#{userId}",
+    ): SetLevelSyncCapacityByUserId {
+        return new SetLevelSyncCapacityByUserId(
+            this.namespaceName,
+            experienceName,
+            capacity,
             userId,
         );
     }
@@ -131,6 +164,7 @@ export default class NamespaceRef {
         experienceName: string,
         propertyId: string,
         experienceValue: number|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): SubExperienceByUserId {
         return new SubExperienceByUserId(
@@ -138,6 +172,7 @@ export default class NamespaceRef {
             experienceName,
             propertyId,
             experienceValue,
+            ignoreBuff,
             userId,
         );
     }
@@ -157,12 +192,26 @@ export default class NamespaceRef {
         );
     }
 
+    public subLevelSyncCapacity(
+        experienceName: string,
+        capacity: number,
+        userId: string = "#{userId}",
+    ): SubLevelSyncCapacityByUserId {
+        return new SubLevelSyncCapacityByUserId(
+            this.namespaceName,
+            experienceName,
+            capacity,
+            userId,
+        );
+    }
+
     public verifyRank(
         experienceName: string,
         verifyType: StatusVerifyType,
         propertyId: string,
         rankValue: number|null = null,
         multiplyValueSpecifyingQuantity: boolean|null = null,
+        useEffectiveRank: boolean|null = null,
         userId: string = "#{userId}",
     ): VerifyRankByUserId {
         return new VerifyRankByUserId(
@@ -172,6 +221,7 @@ export default class NamespaceRef {
             propertyId,
             rankValue,
             multiplyValueSpecifyingQuantity,
+            useEffectiveRank,
             userId,
         );
     }

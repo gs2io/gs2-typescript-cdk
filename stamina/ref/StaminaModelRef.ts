@@ -43,12 +43,14 @@ export default class StaminaModelRef {
 
     public recoverStamina(
         recoverValue: number,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): RecoverStaminaByUserId {
         return new RecoverStaminaByUserId(
             this.namespaceName,
             this.staminaName,
             recoverValue,
+            ignoreBuff,
             userId,
         );
     }
@@ -115,12 +117,14 @@ export default class StaminaModelRef {
 
     public consumeStamina(
         consumeValue: number,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeStaminaByUserId {
         return new ConsumeStaminaByUserId(
             this.namespaceName,
             this.staminaName,
             consumeValue,
+            ignoreBuff,
             userId,
         );
     }

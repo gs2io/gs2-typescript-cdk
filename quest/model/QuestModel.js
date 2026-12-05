@@ -1,7 +1,8 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
+const QuestModelFailedAcquireActionsMode_1 = require("./enums/QuestModelFailedAcquireActionsMode");
 class QuestModel {
-    constructor(name, contents, options = null) {
+    constructor(name, contents, failedAcquireActionsMode, options = null) {
         var _a, _b, _c, _d, _e, _f, _g;
         this.metadata = null;
         this.challengePeriodEventId = null;
@@ -12,6 +13,7 @@ class QuestModel {
         this.premiseQuestNames = null;
         this.name = name;
         this.contents = contents;
+        this.failedAcquireActionsMode = failedAcquireActionsMode;
         this.metadata = (_a = options === null || options === void 0 ? void 0 : options.metadata) !== null && _a !== void 0 ? _a : null;
         this.challengePeriodEventId = (_b = options === null || options === void 0 ? void 0 : options.challengePeriodEventId) !== null && _b !== void 0 ? _b : null;
         this.firstCompleteAcquireActions = (_c = options === null || options === void 0 ? void 0 : options.firstCompleteAcquireActions) !== null && _c !== void 0 ? _c : null;
@@ -19,6 +21,28 @@ class QuestModel {
         this.consumeActions = (_e = options === null || options === void 0 ? void 0 : options.consumeActions) !== null && _e !== void 0 ? _e : null;
         this.failedAcquireActions = (_f = options === null || options === void 0 ? void 0 : options.failedAcquireActions) !== null && _f !== void 0 ? _f : null;
         this.premiseQuestNames = (_g = options === null || options === void 0 ? void 0 : options.premiseQuestNames) !== null && _g !== void 0 ? _g : null;
+    }
+    static failedAcquireActionsModeIsFixed(name, contents, options = null) {
+        return new QuestModel(name, contents, QuestModelFailedAcquireActionsMode_1.QuestModelFailedAcquireActionsMode.FIXED, {
+            metadata: options === null || options === void 0 ? void 0 : options.metadata,
+            challengePeriodEventId: options === null || options === void 0 ? void 0 : options.challengePeriodEventId,
+            firstCompleteAcquireActions: options === null || options === void 0 ? void 0 : options.firstCompleteAcquireActions,
+            verifyActions: options === null || options === void 0 ? void 0 : options.verifyActions,
+            consumeActions: options === null || options === void 0 ? void 0 : options.consumeActions,
+            failedAcquireActions: options === null || options === void 0 ? void 0 : options.failedAcquireActions,
+            premiseQuestNames: options === null || options === void 0 ? void 0 : options.premiseQuestNames,
+        });
+    }
+    static failedAcquireActionsModeIsRevert(name, contents, options = null) {
+        return new QuestModel(name, contents, QuestModelFailedAcquireActionsMode_1.QuestModelFailedAcquireActionsMode.REVERT, {
+            metadata: options === null || options === void 0 ? void 0 : options.metadata,
+            challengePeriodEventId: options === null || options === void 0 ? void 0 : options.challengePeriodEventId,
+            firstCompleteAcquireActions: options === null || options === void 0 ? void 0 : options.firstCompleteAcquireActions,
+            verifyActions: options === null || options === void 0 ? void 0 : options.verifyActions,
+            consumeActions: options === null || options === void 0 ? void 0 : options.consumeActions,
+            failedAcquireActions: options === null || options === void 0 ? void 0 : options.failedAcquireActions,
+            premiseQuestNames: options === null || options === void 0 ? void 0 : options.premiseQuestNames,
+        });
     }
     properties() {
         let properties = {};
@@ -42,6 +66,9 @@ class QuestModel {
         }
         if (this.consumeActions != null) {
             properties["consumeActions"] = this.consumeActions.map(v => v.properties());
+        }
+        if (this.failedAcquireActionsMode != null) {
+            properties["failedAcquireActionsMode"] = this.failedAcquireActionsMode;
         }
         if (this.failedAcquireActions != null) {
             properties["failedAcquireActions"] = this.failedAcquireActions.map(v => v.properties());

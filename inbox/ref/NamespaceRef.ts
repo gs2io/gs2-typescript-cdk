@@ -19,6 +19,7 @@ import GlobalMessageRef from "./GlobalMessageRef";
 import SendMessageByUserId from "../stampSheet/SendMessageByUserId";
 import { AcquireAction } from "../../core/model";
 import TimeSpan from "../model/TimeSpan";
+import CloseMessageByUserId from "../stampSheet/CloseMessageByUserId";
 import OpenMessageByUserId from "../stampSheet/OpenMessageByUserId";
 import DeleteMessageByUserId from "../stampSheet/DeleteMessageByUserId";
 
@@ -53,6 +54,17 @@ export default class NamespaceRef {
             readAcquireActions,
             expiresAt,
             expiresTimeSpan,
+            userId,
+        );
+    }
+
+    public closeMessage(
+        messageName: string|null = null,
+        userId: string = "#{userId}",
+    ): CloseMessageByUserId {
+        return new CloseMessageByUserId(
+            this.namespaceName,
+            messageName,
             userId,
         );
     }

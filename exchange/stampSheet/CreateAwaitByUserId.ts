@@ -23,6 +23,7 @@ export default class CreateAwaitByUserId extends AcquireAction {
     private readonly rateName: string;
     private readonly count: number|null = null;
     private readonly config: Config[]|null = null;
+    private readonly revertAcquireActions: AcquireAction[]|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -31,6 +32,7 @@ export default class CreateAwaitByUserId extends AcquireAction {
         rateName: string,
         count: number|null = null,
         config: Config[]|null = null,
+        revertAcquireActions: AcquireAction[]|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -40,6 +42,7 @@ export default class CreateAwaitByUserId extends AcquireAction {
         this.rateName = rateName;
         this.count = count ?? null;
         this.config = config ?? null;
+        this.revertAcquireActions = revertAcquireActions ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -62,6 +65,10 @@ export default class CreateAwaitByUserId extends AcquireAction {
         }
         if (this.config != null) {
             properties["config"] = this.config.map(v => v.properties(
+                ));
+        }
+        if (this.revertAcquireActions != null) {
+            properties["revertAcquireActions"] = this.revertAcquireActions.map(v => v.properties(
                 ));
         }
         if (this.timeOffsetToken != null) {

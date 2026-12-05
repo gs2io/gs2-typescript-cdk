@@ -14,11 +14,11 @@
  * permissions and limitations under the License.
  */
 import MarkReleaseByUserId from "./MarkReleaseByUserId";
-import MarkRestrainByUserId from "./MarkRestrainByUserId";
+import MarkResetByUserId from "./MarkResetByUserId";
 import VerifyStatusByUserId from "./VerifyStatusByUserId";
 
 export {
     MarkReleaseByUserId,
-    MarkRestrainByUserId,
+    MarkResetByUserId,
     VerifyStatusByUserId,
 }

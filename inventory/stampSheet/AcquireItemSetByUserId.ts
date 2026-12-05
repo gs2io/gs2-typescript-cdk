@@ -25,6 +25,7 @@ export default class AcquireItemSetByUserId extends AcquireAction {
     private readonly expiresAt: number|null = null;
     private readonly createNewItemSet: boolean|null = null;
     private readonly itemSetName: string|null = null;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -36,6 +37,7 @@ export default class AcquireItemSetByUserId extends AcquireAction {
         expiresAt: number|null = null,
         createNewItemSet: boolean|null = null,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -48,6 +50,7 @@ export default class AcquireItemSetByUserId extends AcquireAction {
         this.expiresAt = expiresAt ?? null;
         this.createNewItemSet = createNewItemSet ?? null;
         this.itemSetName = itemSetName ?? null;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -79,6 +82,9 @@ export default class AcquireItemSetByUserId extends AcquireAction {
         }
         if (this.itemSetName != null) {
             properties["itemSetName"] = this.itemSetName;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

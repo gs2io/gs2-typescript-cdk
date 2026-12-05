@@ -17,12 +17,14 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class ConsumeSimpleItemsByUserId extends model_1.ConsumeAction {
-    constructor(namespaceName, inventoryName, consumeCounts, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, inventoryName, consumeCounts, ignoreBuff = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
+        this.ignoreBuff = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.inventoryName = inventoryName;
         this.consumeCounts = consumeCounts;
+        this.ignoreBuff = ignoreBuff !== null && ignoreBuff !== void 0 ? ignoreBuff : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -39,6 +41,9 @@ class ConsumeSimpleItemsByUserId extends model_1.ConsumeAction {
         }
         if (this.consumeCounts != null) {
             properties["consumeCounts"] = this.consumeCounts.map(v => v.properties());
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

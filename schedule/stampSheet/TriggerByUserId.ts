@@ -24,6 +24,8 @@ export default class TriggerByUserId extends AcquireAction {
     private readonly triggerStrategy: TriggerTriggerStrategy;
     private readonly ttl: number|null = null;
     private readonly eventId: string|null = null;
+    private readonly triggeredAt: number|null = null;
+    private readonly expiresAt: number|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -33,6 +35,8 @@ export default class TriggerByUserId extends AcquireAction {
         triggerStrategy: TriggerTriggerStrategy,
         ttl: number|null = null,
         eventId: string|null = null,
+        triggeredAt: number|null = null,
+        expiresAt: number|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -43,6 +47,8 @@ export default class TriggerByUserId extends AcquireAction {
         this.triggerStrategy = triggerStrategy;
         this.ttl = ttl ?? null;
         this.eventId = eventId ?? null;
+        this.triggeredAt = triggeredAt ?? null;
+        this.expiresAt = expiresAt ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -68,6 +74,12 @@ export default class TriggerByUserId extends AcquireAction {
         }
         if (this.eventId != null) {
             properties["eventId"] = this.eventId;
+        }
+        if (this.triggeredAt != null) {
+            properties["triggeredAt"] = this.triggeredAt;
+        }
+        if (this.expiresAt != null) {
+            properties["expiresAt"] = this.expiresAt;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

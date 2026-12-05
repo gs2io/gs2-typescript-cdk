@@ -5,8 +5,9 @@ export default class WithdrawByUserId extends ConsumeAction {
     private readonly slot;
     private readonly count;
     private readonly paidOnly;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, slot: number, count: number, paidOnly?: boolean | null, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, slot: number, count: number, paidOnly?: boolean | null, ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

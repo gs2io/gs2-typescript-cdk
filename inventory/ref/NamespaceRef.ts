@@ -114,6 +114,7 @@ export default class NamespaceRef {
         expiresAt: number|null = null,
         createNewItemSet: boolean|null = null,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireItemSetByUserId {
         return new AcquireItemSetByUserId(
@@ -124,6 +125,7 @@ export default class NamespaceRef {
             expiresAt,
             createNewItemSet,
             itemSetName,
+            ignoreBuff,
             userId,
         );
     }
@@ -182,12 +184,14 @@ export default class NamespaceRef {
     public acquireSimpleItems(
         inventoryName: string,
         acquireCounts: AcquireCount[],
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireSimpleItemsByUserId {
         return new AcquireSimpleItemsByUserId(
             this.namespaceName,
             inventoryName,
             acquireCounts,
+            ignoreBuff,
             userId,
         );
     }
@@ -209,6 +213,7 @@ export default class NamespaceRef {
         inventoryName: string,
         itemName: string,
         acquireCount: string,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireBigItemByUserId {
         return new AcquireBigItemByUserId(
@@ -216,6 +221,7 @@ export default class NamespaceRef {
             inventoryName,
             itemName,
             acquireCount,
+            ignoreBuff,
             userId,
         );
     }
@@ -240,6 +246,7 @@ export default class NamespaceRef {
         itemName: string,
         consumeCount: number,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeItemSetByUserId {
         return new ConsumeItemSetByUserId(
@@ -248,6 +255,7 @@ export default class NamespaceRef {
             itemName,
             consumeCount,
             itemSetName,
+            ignoreBuff,
             userId,
         );
     }
@@ -255,12 +263,14 @@ export default class NamespaceRef {
     public consumeSimpleItems(
         inventoryName: string,
         consumeCounts: ConsumeCount[],
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeSimpleItemsByUserId {
         return new ConsumeSimpleItemsByUserId(
             this.namespaceName,
             inventoryName,
             consumeCounts,
+            ignoreBuff,
             userId,
         );
     }
@@ -269,6 +279,7 @@ export default class NamespaceRef {
         inventoryName: string,
         itemName: string,
         consumeCount: string,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeBigItemByUserId {
         return new ConsumeBigItemByUserId(
@@ -276,6 +287,7 @@ export default class NamespaceRef {
             inventoryName,
             itemName,
             consumeCount,
+            ignoreBuff,
             userId,
         );
     }

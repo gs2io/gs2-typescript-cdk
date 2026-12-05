@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.LogRate = exports.LogCost = exports.IncrementalRateModelCalculateType = exports.IncrementalRateModel = exports.RateModelTimingType = exports.RateModel = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.LogRate = exports.LogCost = exports.IncrementalRateModelCalculateType = exports.IncrementalRateModel = exports.RateModelCancelMode = exports.RateModelTimingType = exports.RateModel = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -23,6 +23,8 @@ const RateModel_1 = tslib_1.__importDefault(require("./RateModel"));
 exports.RateModel = RateModel_1.default;
 const RateModelTimingType_1 = require("./enums/RateModelTimingType");
 Object.defineProperty(exports, "RateModelTimingType", { enumerable: true, get: function () { return RateModelTimingType_1.RateModelTimingType; } });
+const RateModelCancelMode_1 = require("./enums/RateModelCancelMode");
+Object.defineProperty(exports, "RateModelCancelMode", { enumerable: true, get: function () { return RateModelCancelMode_1.RateModelCancelMode; } });
 const IncrementalRateModel_1 = tslib_1.__importDefault(require("./IncrementalRateModel"));
 exports.IncrementalRateModel = IncrementalRateModel_1.default;
 const IncrementalRateModelCalculateType_1 = require("./enums/IncrementalRateModelCalculateType");

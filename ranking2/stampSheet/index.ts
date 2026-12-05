@@ -13,6 +13,8 @@
  * express or implied. See the License for the specific language governing
  * permissions and limitations under the License.
  */
+import DeleteGlobalRankingReceivedRewardByUserId from "./DeleteGlobalRankingReceivedRewardByUserId";
+import DeleteClusterRankingReceivedRewardByUserId from "./DeleteClusterRankingReceivedRewardByUserId";
 import CreateGlobalRankingReceivedRewardByUserId from "./CreateGlobalRankingReceivedRewardByUserId";
 import CreateClusterRankingReceivedRewardByUserId from "./CreateClusterRankingReceivedRewardByUserId";
 import VerifyGlobalRankingScoreByUserId from "./VerifyGlobalRankingScoreByUserId";
@@ -20,6 +22,8 @@ import VerifyClusterRankingScoreByUserId from "./VerifyClusterRankingScoreByUser
 import VerifySubscribeRankingScoreByUserId from "./VerifySubscribeRankingScoreByUserId";
 
 export {
+    DeleteGlobalRankingReceivedRewardByUserId,
+    DeleteClusterRankingReceivedRewardByUserId,
     CreateGlobalRankingReceivedRewardByUserId,
     CreateClusterRankingReceivedRewardByUserId,
     VerifyGlobalRankingScoreByUserId,

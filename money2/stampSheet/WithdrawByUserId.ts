@@ -22,6 +22,7 @@ export default class WithdrawByUserId extends ConsumeAction {
     private readonly slot: number;
     private readonly withdrawCount: number;
     private readonly paidOnly: boolean|null = null;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -30,6 +31,7 @@ export default class WithdrawByUserId extends ConsumeAction {
         slot: number,
         withdrawCount: number,
         paidOnly: boolean|null = null,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -39,6 +41,7 @@ export default class WithdrawByUserId extends ConsumeAction {
         this.slot = slot;
         this.withdrawCount = withdrawCount;
         this.paidOnly = paidOnly ?? null;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -61,6 +64,9 @@ export default class WithdrawByUserId extends ConsumeAction {
         }
         if (this.paidOnly != null) {
             properties["paidOnly"] = this.paidOnly;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

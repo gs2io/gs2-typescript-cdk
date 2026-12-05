@@ -30,14 +30,14 @@ class SimpleInventoryModelRef {
     simpleItemModel(itemName) {
         return new SimpleItemModelRef_1.default(this.namespaceName, this.inventoryName, itemName);
     }
-    acquireSimpleItems(acquireCounts, userId = "#{userId}") {
-        return new AcquireSimpleItemsByUserId_1.default(this.namespaceName, this.inventoryName, acquireCounts, userId);
+    acquireSimpleItems(acquireCounts, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireSimpleItemsByUserId_1.default(this.namespaceName, this.inventoryName, acquireCounts, ignoreBuff, userId);
     }
     setSimpleItems(counts, userId = "#{userId}") {
         return new SetSimpleItemsByUserId_1.default(this.namespaceName, this.inventoryName, counts, userId);
     }
-    consumeSimpleItems(consumeCounts, userId = "#{userId}") {
-        return new ConsumeSimpleItemsByUserId_1.default(this.namespaceName, this.inventoryName, consumeCounts, userId);
+    consumeSimpleItems(consumeCounts, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeSimpleItemsByUserId_1.default(this.namespaceName, this.inventoryName, consumeCounts, ignoreBuff, userId);
     }
     verifySimpleItem(itemName, verifyType, count, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifySimpleItemByUserId_1.default(this.namespaceName, this.inventoryName, itemName, verifyType, count, multiplyValueSpecifyingQuantity, userId);

@@ -23,6 +23,9 @@ import QuestGroupModel from "./QuestGroupModel";
 import { QuestGroupModelOptions } from "./options/QuestGroupModelOptions";
 import QuestModel from "./QuestModel";
 import { QuestModelOptions } from "./options/QuestModelOptions";
+import { QuestModelFailedAcquireActionsMode } from "./enums/QuestModelFailedAcquireActionsMode";
+import { QuestModelFailedAcquireActionsModeIsFixedOptions } from "./options/QuestModelFailedAcquireActionsModeIsFixedOptions"
+import { QuestModelFailedAcquireActionsModeIsRevertOptions } from "./options/QuestModelFailedAcquireActionsModeIsRevertOptions"
 import VerifyActionResult from "./VerifyActionResult";
 import { VerifyActionResultOptions } from "./options/VerifyActionResultOptions";
 import ConsumeActionResult from "./ConsumeActionResult";
@@ -46,6 +49,9 @@ export {
     QuestGroupModelOptions,
     QuestModel,
     QuestModelOptions,
+    QuestModelFailedAcquireActionsMode,
+    QuestModelFailedAcquireActionsModeIsFixedOptions,
+    QuestModelFailedAcquireActionsModeIsRevertOptions,
     VerifyActionResult,
     VerifyActionResultOptions,
     ConsumeActionResult,

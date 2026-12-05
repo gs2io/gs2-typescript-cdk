@@ -6,4 +6,5 @@ export interface RateModelTimingTypeIsImmediateOptions {
     verifyActions?: VerifyAction[] | null;
     consumeActions?: ConsumeAction[] | null;
     acquireActions?: AcquireAction[] | null;
+    cancelAcquireActions?: AcquireAction[] | null;
 }

@@ -47,12 +47,14 @@ export default class NamespaceRef {
     public deposit(
         slot: number,
         depositTransactions: DepositTransaction[],
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): DepositByUserId {
         return new DepositByUserId(
             this.namespaceName,
             slot,
             depositTransactions,
+            ignoreBuff,
             userId,
         );
     }
@@ -61,6 +63,7 @@ export default class NamespaceRef {
         slot: number,
         withdrawCount: number,
         paidOnly: boolean|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): WithdrawByUserId {
         return new WithdrawByUserId(
@@ -68,6 +71,7 @@ export default class NamespaceRef {
             slot,
             withdrawCount,
             paidOnly,
+            ignoreBuff,
             userId,
         );
     }

@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.QuestModel = exports.QuestGroupModel = exports.Reward = exports.Contents = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.QuestModelFailedAcquireActionsMode = exports.QuestModel = exports.QuestGroupModel = exports.Reward = exports.Contents = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -27,6 +27,8 @@ const QuestGroupModel_1 = tslib_1.__importDefault(require("./QuestGroupModel"));
 exports.QuestGroupModel = QuestGroupModel_1.default;
 const QuestModel_1 = tslib_1.__importDefault(require("./QuestModel"));
 exports.QuestModel = QuestModel_1.default;
+const QuestModelFailedAcquireActionsMode_1 = require("./enums/QuestModelFailedAcquireActionsMode");
+Object.defineProperty(exports, "QuestModelFailedAcquireActionsMode", { enumerable: true, get: function () { return QuestModelFailedAcquireActionsMode_1.QuestModelFailedAcquireActionsMode; } });
 const VerifyActionResult_1 = tslib_1.__importDefault(require("./VerifyActionResult"));
 exports.VerifyActionResult = VerifyActionResult_1.default;
 const ConsumeActionResult_1 = tslib_1.__importDefault(require("./ConsumeActionResult"));

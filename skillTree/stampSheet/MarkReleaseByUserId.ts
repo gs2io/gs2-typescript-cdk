@@ -21,6 +21,7 @@ export default class MarkReleaseByUserId extends AcquireAction {
     private readonly userId: string;
     private readonly propertyId: string;
     private readonly nodeModelNames: string[];
+    private readonly revertAcquireActions: AcquireAction[]|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -28,6 +29,7 @@ export default class MarkReleaseByUserId extends AcquireAction {
         namespaceName: string,
         propertyId: string,
         nodeModelNames: string[],
+        revertAcquireActions: AcquireAction[]|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -36,6 +38,7 @@ export default class MarkReleaseByUserId extends AcquireAction {
         this.namespaceName = namespaceName;
         this.propertyId = propertyId;
         this.nodeModelNames = nodeModelNames;
+        this.revertAcquireActions = revertAcquireActions ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -55,6 +58,10 @@ export default class MarkReleaseByUserId extends AcquireAction {
         }
         if (this.nodeModelNames != null) {
             properties["nodeModelNames"] = this.nodeModelNames;
+        }
+        if (this.revertAcquireActions != null) {
+            properties["revertAcquireActions"] = this.revertAcquireActions.map(v => v.properties(
+                ));
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

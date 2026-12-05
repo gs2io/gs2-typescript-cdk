@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.SlotWithSignaturePropertyType = exports.SlotWithSignature = exports.SlotModel = exports.Slot = exports.PropertyFormModel = exports.MoldModel = exports.FormModel = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.SlotWithSignaturePropertyType = exports.SlotWithSignature = exports.SlotModel = exports.Slot = exports.PropertyFormModelEnableUniquePropertyId = exports.PropertyFormModel = exports.MoldModel = exports.FormModelEnableUniquePropertyId = exports.FormModel = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -21,10 +21,14 @@ const Namespace_1 = tslib_1.__importDefault(require("./Namespace"));
 exports.Namespace = Namespace_1.default;
 const FormModel_1 = tslib_1.__importDefault(require("./FormModel"));
 exports.FormModel = FormModel_1.default;
+const FormModelEnableUniquePropertyId_1 = require("./enums/FormModelEnableUniquePropertyId");
+Object.defineProperty(exports, "FormModelEnableUniquePropertyId", { enumerable: true, get: function () { return FormModelEnableUniquePropertyId_1.FormModelEnableUniquePropertyId; } });
 const MoldModel_1 = tslib_1.__importDefault(require("./MoldModel"));
 exports.MoldModel = MoldModel_1.default;
 const PropertyFormModel_1 = tslib_1.__importDefault(require("./PropertyFormModel"));
 exports.PropertyFormModel = PropertyFormModel_1.default;
+const PropertyFormModelEnableUniquePropertyId_1 = require("./enums/PropertyFormModelEnableUniquePropertyId");
+Object.defineProperty(exports, "PropertyFormModelEnableUniquePropertyId", { enumerable: true, get: function () { return PropertyFormModelEnableUniquePropertyId_1.PropertyFormModelEnableUniquePropertyId; } });
 const Slot_1 = tslib_1.__importDefault(require("./Slot"));
 exports.Slot = Slot_1.default;
 const SlotModel_1 = tslib_1.__importDefault(require("./SlotModel"));

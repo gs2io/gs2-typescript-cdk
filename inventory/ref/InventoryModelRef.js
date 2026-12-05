@@ -42,8 +42,8 @@ class InventoryModelRef {
     setCapacity(newCapacityValue, userId = "#{userId}") {
         return new SetCapacityByUserId_1.default(this.namespaceName, this.inventoryName, newCapacityValue, userId);
     }
-    acquireItemSet(itemName, acquireCount, expiresAt = null, createNewItemSet = null, itemSetName = null, userId = "#{userId}") {
-        return new AcquireItemSetByUserId_1.default(this.namespaceName, this.inventoryName, itemName, acquireCount, expiresAt, createNewItemSet, itemSetName, userId);
+    acquireItemSet(itemName, acquireCount, expiresAt = null, createNewItemSet = null, itemSetName = null, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireItemSetByUserId_1.default(this.namespaceName, this.inventoryName, itemName, acquireCount, expiresAt, createNewItemSet, itemSetName, ignoreBuff, userId);
     }
     acquireItemSetWithGrade(itemName, gradeModelId, gradeValue, userId = "#{userId}") {
         return new AcquireItemSetWithGradeByUserId_1.default(this.namespaceName, this.inventoryName, itemName, gradeModelId, gradeValue, userId);
@@ -54,8 +54,8 @@ class InventoryModelRef {
     deleteReferenceOf(itemName, referenceOf, itemSetName = null, userId = "#{userId}") {
         return new DeleteReferenceOfByUserId_1.default(this.namespaceName, this.inventoryName, itemName, referenceOf, itemSetName, userId);
     }
-    consumeItemSet(itemName, consumeCount, itemSetName = null, userId = "#{userId}") {
-        return new ConsumeItemSetByUserId_1.default(this.namespaceName, this.inventoryName, itemName, consumeCount, itemSetName, userId);
+    consumeItemSet(itemName, consumeCount, itemSetName = null, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeItemSetByUserId_1.default(this.namespaceName, this.inventoryName, itemName, consumeCount, itemSetName, ignoreBuff, userId);
     }
     verifyInventoryCurrentMaxCapacity(verifyType, currentInventoryMaxCapacity, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifyInventoryCurrentMaxCapacityByUserId_1.default(this.namespaceName, this.inventoryName, verifyType, currentInventoryMaxCapacity, multiplyValueSpecifyingQuantity, userId);

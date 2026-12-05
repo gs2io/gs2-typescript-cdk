@@ -7,8 +7,10 @@ export default class TriggerByUserId extends AcquireAction {
     private readonly triggerStrategy;
     private readonly ttl;
     private readonly eventId;
+    private readonly triggeredAt;
+    private readonly expiresAt;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, triggerName: string, triggerStrategy: TriggerTriggerStrategy, ttl?: number | null, eventId?: string | null, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, triggerName: string, triggerStrategy: TriggerTriggerStrategy, ttl?: number | null, eventId?: string | null, triggeredAt?: number | null, expiresAt?: number | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

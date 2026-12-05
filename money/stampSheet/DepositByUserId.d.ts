@@ -5,8 +5,9 @@ export default class DepositByUserId extends AcquireAction {
     private readonly slot;
     private readonly price;
     private readonly count;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, slot: number, price: number, count: number, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, slot: number, price: number, count: number, ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

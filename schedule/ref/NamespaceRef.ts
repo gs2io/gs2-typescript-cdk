@@ -38,6 +38,8 @@ export default class NamespaceRef {
         triggerStrategy: TriggerTriggerStrategy,
         ttl: number|null = null,
         eventId: string|null = null,
+        triggeredAt: number|null = null,
+        expiresAt: number|null = null,
         userId: string = "#{userId}",
     ): TriggerByUserId {
         return new TriggerByUserId(
@@ -46,6 +48,8 @@ export default class NamespaceRef {
             triggerStrategy,
             ttl,
             eventId,
+            triggeredAt,
+            expiresAt,
             userId,
         );
     }

@@ -12,9 +12,9 @@ export default class SimpleInventoryModelRef {
     private readonly inventoryName;
     constructor(namespaceName: string, inventoryName: string);
     simpleItemModel(itemName: string): SimpleItemModelRef;
-    acquireSimpleItems(acquireCounts: AcquireCount[], userId?: string): AcquireSimpleItemsByUserId;
+    acquireSimpleItems(acquireCounts: AcquireCount[], ignoreBuff?: boolean | null, userId?: string): AcquireSimpleItemsByUserId;
     setSimpleItems(counts: HeldCount[], userId?: string): SetSimpleItemsByUserId;
-    consumeSimpleItems(consumeCounts: ConsumeCount[], userId?: string): ConsumeSimpleItemsByUserId;
+    consumeSimpleItems(consumeCounts: ConsumeCount[], ignoreBuff?: boolean | null, userId?: string): ConsumeSimpleItemsByUserId;
     verifySimpleItem(itemName: string, verifyType: SimpleItemVerifyType, count: number, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifySimpleItemByUserId;
     grn(): string;
 }

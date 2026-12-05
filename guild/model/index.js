@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.ReceiveMemberRequest = exports.Member = exports.RoleModel = exports.GuildJoinPolicy = exports.Inbox = exports.GuildModel = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.ReceiveMemberRequest = exports.Member = exports.RoleModel = exports.GuildJoinPolicy = exports.Inbox = exports.GuildModel = exports.NamespaceEnableCollaborateChat = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -21,6 +21,8 @@ const tslib_1 = require("tslib");
  */
 const Namespace_1 = tslib_1.__importDefault(require("./Namespace"));
 exports.Namespace = Namespace_1.default;
+const NamespaceEnableCollaborateChat_1 = require("./enums/NamespaceEnableCollaborateChat");
+Object.defineProperty(exports, "NamespaceEnableCollaborateChat", { enumerable: true, get: function () { return NamespaceEnableCollaborateChat_1.NamespaceEnableCollaborateChat; } });
 const GuildModel_1 = tslib_1.__importDefault(require("./GuildModel"));
 exports.GuildModel = GuildModel_1.default;
 const Inbox_1 = tslib_1.__importDefault(require("./Inbox"));

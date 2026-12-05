@@ -17,12 +17,14 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class AcquireSimpleItemsByUserId extends model_1.AcquireAction {
-    constructor(namespaceName, inventoryName, acquireCounts, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, inventoryName, acquireCounts, ignoreBuff = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
+        this.ignoreBuff = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.inventoryName = inventoryName;
         this.acquireCounts = acquireCounts;
+        this.ignoreBuff = ignoreBuff !== null && ignoreBuff !== void 0 ? ignoreBuff : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -39,6 +41,9 @@ class AcquireSimpleItemsByUserId extends model_1.AcquireAction {
         }
         if (this.acquireCounts != null) {
             properties["acquireCounts"] = this.acquireCounts.map(v => v.properties());
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

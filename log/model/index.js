@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.InGameLogTag = exports.MetricModelType = exports.MetricModel = exports.Trace = exports.TimeseriesValue = exports.TimeseriesPoint = exports.TimeseriesMetadata = exports.NumericRange = exports.LogEntryStatus = exports.LogEntry = exports.Label = exports.FacetValueCount = exports.Facet = exports.AggregationConfigType = exports.AggregationConfig = exports.Dashboard = exports.FacetModelType = exports.FacetModel = exports.AccessLogWithTelemetryStatus = exports.AccessLogWithTelemetry = exports.ExecuteStampTaskLogCount = exports.ExecuteStampTaskLog = exports.ExecuteStampSheetLogCount = exports.ExecuteStampSheetLog = exports.IssueStampSheetLogCount = exports.IssueStampSheetLog = exports.AccessLogCount = exports.AccessLog = exports.NamespaceFirehoseCompressData = exports.NamespaceType = exports.Namespace = void 0;
+exports.InGameLogTag = exports.ResourceFlowTrigger = exports.ResourceFlowPivotPivotType = exports.ResourceFlowPivot = exports.ResourceFlowLink = exports.ResourceFlowNodeKind = exports.ResourceFlowNode = exports.MetricModelType = exports.MetricModel = exports.Trace = exports.TimeseriesValue = exports.TimeseriesPoint = exports.TimeseriesMetadata = exports.NumericRange = exports.LogEntryStatus = exports.LogEntry = exports.Label = exports.FacetValueCount = exports.Facet = exports.AggregationConfigType = exports.AggregationConfig = exports.Dashboard = exports.FacetModelType = exports.FacetModel = exports.AccessLogWithTelemetryStatus = exports.AccessLogWithTelemetry = exports.ExecuteStampTaskLogCount = exports.ExecuteStampTaskLog = exports.ExecuteStampSheetLogCount = exports.ExecuteStampSheetLog = exports.IssueStampSheetLogCount = exports.IssueStampSheetLog = exports.AccessLogCount = exports.AccessLog = exports.NamespaceFirehoseCompressData = exports.NamespaceType = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -77,6 +77,18 @@ const MetricModel_1 = tslib_1.__importDefault(require("./MetricModel"));
 exports.MetricModel = MetricModel_1.default;
 const MetricModelType_1 = require("./enums/MetricModelType");
 Object.defineProperty(exports, "MetricModelType", { enumerable: true, get: function () { return MetricModelType_1.MetricModelType; } });
+const ResourceFlowNode_1 = tslib_1.__importDefault(require("./ResourceFlowNode"));
+exports.ResourceFlowNode = ResourceFlowNode_1.default;
+const ResourceFlowNodeKind_1 = require("./enums/ResourceFlowNodeKind");
+Object.defineProperty(exports, "ResourceFlowNodeKind", { enumerable: true, get: function () { return ResourceFlowNodeKind_1.ResourceFlowNodeKind; } });
+const ResourceFlowLink_1 = tslib_1.__importDefault(require("./ResourceFlowLink"));
+exports.ResourceFlowLink = ResourceFlowLink_1.default;
+const ResourceFlowPivot_1 = tslib_1.__importDefault(require("./ResourceFlowPivot"));
+exports.ResourceFlowPivot = ResourceFlowPivot_1.default;
+const ResourceFlowPivotPivotType_1 = require("./enums/ResourceFlowPivotPivotType");
+Object.defineProperty(exports, "ResourceFlowPivotPivotType", { enumerable: true, get: function () { return ResourceFlowPivotPivotType_1.ResourceFlowPivotPivotType; } });
+const ResourceFlowTrigger_1 = tslib_1.__importDefault(require("./ResourceFlowTrigger"));
+exports.ResourceFlowTrigger = ResourceFlowTrigger_1.default;
 const InGameLogTag_1 = tslib_1.__importDefault(require("./InGameLogTag"));
 exports.InGameLogTag = InGameLogTag_1.default;
 //# sourceMappingURL=index.js.map

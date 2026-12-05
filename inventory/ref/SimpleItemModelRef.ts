@@ -41,12 +41,14 @@ export default class SimpleItemModelRef {
 
     public acquireSimpleItems(
         acquireCounts: AcquireCount[],
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireSimpleItemsByUserId {
         return new AcquireSimpleItemsByUserId(
             this.namespaceName,
             this.inventoryName,
             acquireCounts,
+            ignoreBuff,
             userId,
         );
     }
@@ -65,12 +67,14 @@ export default class SimpleItemModelRef {
 
     public consumeSimpleItems(
         consumeCounts: ConsumeCount[],
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeSimpleItemsByUserId {
         return new ConsumeSimpleItemsByUserId(
             this.namespaceName,
             this.inventoryName,
             consumeCounts,
+            ignoreBuff,
             userId,
         );
     }

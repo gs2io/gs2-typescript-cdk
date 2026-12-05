@@ -17,10 +17,12 @@ import { VerifyAction } from "../../../core/model";
 import { ConsumeAction } from "../../../core/model";
 import { AcquireAction } from "../../../core/model";
 import { RateModelTimingType } from "../enums/RateModelTimingType";
+import { RateModelCancelMode } from "../enums/RateModelCancelMode";
 
 export interface RateModelTimingTypeIsAwaitOptions {
     metadata?: string|null;
     verifyActions?: VerifyAction[]|null;
     consumeActions?: ConsumeAction[]|null;
     acquireActions?: AcquireAction[]|null;
+    cancelAcquireActions?: AcquireAction[]|null;
 }

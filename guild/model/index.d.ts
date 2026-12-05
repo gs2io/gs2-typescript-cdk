@@ -1,5 +1,8 @@
 import Namespace from "./Namespace";
 import { NamespaceOptions } from "./options/NamespaceOptions";
+import { NamespaceEnableCollaborateChat } from "./enums/NamespaceEnableCollaborateChat";
+import { NamespaceEnableCollaborateChatIsEnableOptions } from "./options/NamespaceEnableCollaborateChatIsEnableOptions";
+import { NamespaceEnableCollaborateChatIsDisableOptions } from "./options/NamespaceEnableCollaborateChatIsDisableOptions";
 import GuildModel from "./GuildModel";
 import { GuildModelOptions } from "./options/GuildModelOptions";
 import Inbox from "./Inbox";
@@ -14,4 +17,4 @@ import { ReceiveMemberRequestOptions } from "./options/ReceiveMemberRequestOptio
 import TransactionSettingV2 from "./TransactionSettingV2";
 import { TransactionSettingV2Options } from "./options/TransactionSettingV2Options";
 import CurrentMasterData from "./CurrentMasterData";
-export { Namespace, NamespaceOptions, GuildModel, GuildModelOptions, Inbox, InboxOptions, GuildJoinPolicy, RoleModel, RoleModelOptions, Member, MemberOptions, ReceiveMemberRequest, ReceiveMemberRequestOptions, TransactionSettingV2, TransactionSettingV2Options, CurrentMasterData, };
+export { Namespace, NamespaceOptions, NamespaceEnableCollaborateChat, NamespaceEnableCollaborateChatIsEnableOptions, NamespaceEnableCollaborateChatIsDisableOptions, GuildModel, GuildModelOptions, Inbox, InboxOptions, GuildJoinPolicy, RoleModel, RoleModelOptions, Member, MemberOptions, ReceiveMemberRequest, ReceiveMemberRequestOptions, TransactionSettingV2, TransactionSettingV2Options, CurrentMasterData, };

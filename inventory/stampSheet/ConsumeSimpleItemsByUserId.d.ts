@@ -5,8 +5,9 @@ export default class ConsumeSimpleItemsByUserId extends ConsumeAction {
     private readonly inventoryName;
     private readonly userId;
     private readonly consumeCounts;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, inventoryName: string, consumeCounts: ConsumeCount[], timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, inventoryName: string, consumeCounts: ConsumeCount[], ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

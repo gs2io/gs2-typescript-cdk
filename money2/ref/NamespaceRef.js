@@ -30,11 +30,11 @@ class NamespaceRef {
     storeContentModel(contentName) {
         return new StoreContentModelRef_1.default(this.namespaceName, contentName);
     }
-    deposit(slot, depositTransactions, userId = "#{userId}") {
-        return new DepositByUserId_1.default(this.namespaceName, slot, depositTransactions, userId);
+    deposit(slot, depositTransactions, ignoreBuff = null, userId = "#{userId}") {
+        return new DepositByUserId_1.default(this.namespaceName, slot, depositTransactions, ignoreBuff, userId);
     }
-    withdraw(slot, withdrawCount, paidOnly = null, userId = "#{userId}") {
-        return new WithdrawByUserId_1.default(this.namespaceName, slot, withdrawCount, paidOnly, userId);
+    withdraw(slot, withdrawCount, paidOnly = null, ignoreBuff = null, userId = "#{userId}") {
+        return new WithdrawByUserId_1.default(this.namespaceName, slot, withdrawCount, paidOnly, ignoreBuff, userId);
     }
     verifyReceipt(contentName, receipt = "#{receipt}", userId = "#{userId}") {
         return new VerifyReceiptByUserId_1.default(this.namespaceName, contentName, receipt, userId);

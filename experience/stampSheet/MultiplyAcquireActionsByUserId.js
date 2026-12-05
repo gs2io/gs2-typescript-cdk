@@ -17,10 +17,11 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class MultiplyAcquireActionsByUserId extends model_1.AcquireAction {
-    constructor(namespaceName, experienceName, propertyId, rateName, acquireActions = null, baseRate = null, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, experienceName, propertyId, rateName, acquireActions = null, baseRate = null, useEffectiveRank = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
         this.acquireActions = null;
         this.baseRate = null;
+        this.useEffectiveRank = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.experienceName = experienceName;
@@ -28,6 +29,7 @@ class MultiplyAcquireActionsByUserId extends model_1.AcquireAction {
         this.rateName = rateName;
         this.acquireActions = acquireActions !== null && acquireActions !== void 0 ? acquireActions : null;
         this.baseRate = baseRate !== null && baseRate !== void 0 ? baseRate : null;
+        this.useEffectiveRank = useEffectiveRank !== null && useEffectiveRank !== void 0 ? useEffectiveRank : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -53,6 +55,9 @@ class MultiplyAcquireActionsByUserId extends model_1.AcquireAction {
         }
         if (this.baseRate != null) {
             properties["baseRate"] = this.baseRate;
+        }
+        if (this.useEffectiveRank != null) {
+            properties["useEffectiveRank"] = this.useEffectiveRank;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

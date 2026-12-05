@@ -22,6 +22,7 @@ export default class SubExperienceByUserId extends ConsumeAction {
     private readonly experienceName: string;
     private readonly propertyId: string;
     private readonly experienceValue: number|null = null;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -30,6 +31,7 @@ export default class SubExperienceByUserId extends ConsumeAction {
         experienceName: string,
         propertyId: string,
         experienceValue: number|null = null,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -39,6 +41,7 @@ export default class SubExperienceByUserId extends ConsumeAction {
         this.experienceName = experienceName;
         this.propertyId = propertyId;
         this.experienceValue = experienceValue ?? null;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -61,6 +64,9 @@ export default class SubExperienceByUserId extends ConsumeAction {
         }
         if (this.experienceValue != null) {
             properties["experienceValue"] = this.experienceValue;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

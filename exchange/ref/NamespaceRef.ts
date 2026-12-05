@@ -21,6 +21,7 @@ import ExchangeByUserId from "../stampSheet/ExchangeByUserId";
 import { Config } from "../../core/model";
 import IncrementalExchangeByUserId from "../stampSheet/IncrementalExchangeByUserId";
 import CreateAwaitByUserId from "../stampSheet/CreateAwaitByUserId";
+import { AcquireAction } from "../../core/model";
 import AcquireForceByUserId from "../stampSheet/AcquireForceByUserId";
 import SkipByUserId from "../stampSheet/SkipByUserId";
 import { AwaitSkipType } from "../stampSheet/enums/AwaitSkipType";
@@ -87,6 +88,7 @@ export default class NamespaceRef {
         rateName: string,
         count: number|null = null,
         config: Config[]|null = null,
+        revertAcquireActions: AcquireAction[]|null = null,
         userId: string = "#{userId}",
     ): CreateAwaitByUserId {
         return new CreateAwaitByUserId(
@@ -94,6 +96,7 @@ export default class NamespaceRef {
             rateName,
             count,
             config,
+            revertAcquireActions,
             userId,
         );
     }

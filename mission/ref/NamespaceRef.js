@@ -20,6 +20,7 @@ const func_1 = require("../../core/func");
 const MissionGroupModelRef_1 = tslib_1.__importDefault(require("./MissionGroupModelRef"));
 const CounterModelRef_1 = tslib_1.__importDefault(require("./CounterModelRef"));
 const RevertReceiveByUserId_1 = tslib_1.__importDefault(require("../stampSheet/RevertReceiveByUserId"));
+const BatchRevertReceiveByUserId_1 = tslib_1.__importDefault(require("../stampSheet/BatchRevertReceiveByUserId"));
 const IncreaseCounterByUserId_1 = tslib_1.__importDefault(require("../stampSheet/IncreaseCounterByUserId"));
 const SetCounterByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SetCounterByUserId"));
 const ReceiveByUserId_1 = tslib_1.__importDefault(require("../stampSheet/ReceiveByUserId"));
@@ -40,6 +41,9 @@ class NamespaceRef {
     }
     revertReceive(missionGroupName, missionTaskName, userId = "#{userId}") {
         return new RevertReceiveByUserId_1.default(this.namespaceName, missionGroupName, missionTaskName, userId);
+    }
+    batchRevertReceive(missionGroupName, missionTaskNames, userId = "#{userId}") {
+        return new BatchRevertReceiveByUserId_1.default(this.namespaceName, missionGroupName, missionTaskNames, userId);
     }
     increaseCounter(counterName, value, userId = "#{userId}") {
         return new IncreaseCounterByUserId_1.default(this.namespaceName, counterName, value, userId);

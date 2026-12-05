@@ -82,6 +82,7 @@ export default class InventoryModelRef {
         expiresAt: number|null = null,
         createNewItemSet: boolean|null = null,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): AcquireItemSetByUserId {
         return new AcquireItemSetByUserId(
@@ -92,6 +93,7 @@ export default class InventoryModelRef {
             expiresAt,
             createNewItemSet,
             itemSetName,
+            ignoreBuff,
             userId,
         );
     }
@@ -148,6 +150,7 @@ export default class InventoryModelRef {
         itemName: string,
         consumeCount: number,
         itemSetName: string|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): ConsumeItemSetByUserId {
         return new ConsumeItemSetByUserId(
@@ -156,6 +159,7 @@ export default class InventoryModelRef {
             itemName,
             consumeCount,
             itemSetName,
+            ignoreBuff,
             userId,
         );
     }

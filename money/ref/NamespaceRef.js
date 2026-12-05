@@ -25,14 +25,14 @@ class NamespaceRef {
     constructor(namespaceName) {
         this.namespaceName = namespaceName;
     }
-    deposit(slot, price, count, userId = "#{userId}") {
-        return new DepositByUserId_1.default(this.namespaceName, slot, price, count, userId);
+    deposit(slot, price, count, ignoreBuff = null, userId = "#{userId}") {
+        return new DepositByUserId_1.default(this.namespaceName, slot, price, count, ignoreBuff, userId);
     }
     revertRecordReceipt(receipt, userId = "#{userId}") {
         return new RevertRecordReceipt_1.default(this.namespaceName, receipt, userId);
     }
-    withdraw(slot, count, paidOnly = null, userId = "#{userId}") {
-        return new WithdrawByUserId_1.default(this.namespaceName, slot, count, paidOnly, userId);
+    withdraw(slot, count, paidOnly = null, ignoreBuff = null, userId = "#{userId}") {
+        return new WithdrawByUserId_1.default(this.namespaceName, slot, count, paidOnly, ignoreBuff, userId);
     }
     recordReceipt(contentsId, receipt, userId = "#{userId}") {
         return new RecordReceipt_1.default(this.namespaceName, contentsId, receipt, userId);

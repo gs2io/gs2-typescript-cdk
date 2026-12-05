@@ -57,8 +57,8 @@ class NamespaceRef {
     setCapacity(inventoryName, newCapacityValue, userId = "#{userId}") {
         return new SetCapacityByUserId_1.default(this.namespaceName, inventoryName, newCapacityValue, userId);
     }
-    acquireItemSet(inventoryName, itemName, acquireCount, expiresAt = null, createNewItemSet = null, itemSetName = null, userId = "#{userId}") {
-        return new AcquireItemSetByUserId_1.default(this.namespaceName, inventoryName, itemName, acquireCount, expiresAt, createNewItemSet, itemSetName, userId);
+    acquireItemSet(inventoryName, itemName, acquireCount, expiresAt = null, createNewItemSet = null, itemSetName = null, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireItemSetByUserId_1.default(this.namespaceName, inventoryName, itemName, acquireCount, expiresAt, createNewItemSet, itemSetName, ignoreBuff, userId);
     }
     acquireItemSetWithGrade(inventoryName, itemName, gradeModelId, gradeValue, userId = "#{userId}") {
         return new AcquireItemSetWithGradeByUserId_1.default(this.namespaceName, inventoryName, itemName, gradeModelId, gradeValue, userId);
@@ -69,26 +69,26 @@ class NamespaceRef {
     deleteReferenceOf(inventoryName, itemName, referenceOf, itemSetName = null, userId = "#{userId}") {
         return new DeleteReferenceOfByUserId_1.default(this.namespaceName, inventoryName, itemName, referenceOf, itemSetName, userId);
     }
-    acquireSimpleItems(inventoryName, acquireCounts, userId = "#{userId}") {
-        return new AcquireSimpleItemsByUserId_1.default(this.namespaceName, inventoryName, acquireCounts, userId);
+    acquireSimpleItems(inventoryName, acquireCounts, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireSimpleItemsByUserId_1.default(this.namespaceName, inventoryName, acquireCounts, ignoreBuff, userId);
     }
     setSimpleItems(inventoryName, counts, userId = "#{userId}") {
         return new SetSimpleItemsByUserId_1.default(this.namespaceName, inventoryName, counts, userId);
     }
-    acquireBigItem(inventoryName, itemName, acquireCount, userId = "#{userId}") {
-        return new AcquireBigItemByUserId_1.default(this.namespaceName, inventoryName, itemName, acquireCount, userId);
+    acquireBigItem(inventoryName, itemName, acquireCount, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireBigItemByUserId_1.default(this.namespaceName, inventoryName, itemName, acquireCount, ignoreBuff, userId);
     }
     setBigItem(inventoryName, itemName, count, userId = "#{userId}") {
         return new SetBigItemByUserId_1.default(this.namespaceName, inventoryName, itemName, count, userId);
     }
-    consumeItemSet(inventoryName, itemName, consumeCount, itemSetName = null, userId = "#{userId}") {
-        return new ConsumeItemSetByUserId_1.default(this.namespaceName, inventoryName, itemName, consumeCount, itemSetName, userId);
+    consumeItemSet(inventoryName, itemName, consumeCount, itemSetName = null, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeItemSetByUserId_1.default(this.namespaceName, inventoryName, itemName, consumeCount, itemSetName, ignoreBuff, userId);
     }
-    consumeSimpleItems(inventoryName, consumeCounts, userId = "#{userId}") {
-        return new ConsumeSimpleItemsByUserId_1.default(this.namespaceName, inventoryName, consumeCounts, userId);
+    consumeSimpleItems(inventoryName, consumeCounts, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeSimpleItemsByUserId_1.default(this.namespaceName, inventoryName, consumeCounts, ignoreBuff, userId);
     }
-    consumeBigItem(inventoryName, itemName, consumeCount, userId = "#{userId}") {
-        return new ConsumeBigItemByUserId_1.default(this.namespaceName, inventoryName, itemName, consumeCount, userId);
+    consumeBigItem(inventoryName, itemName, consumeCount, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeBigItemByUserId_1.default(this.namespaceName, inventoryName, itemName, consumeCount, ignoreBuff, userId);
     }
     verifyInventoryCurrentMaxCapacity(inventoryName, verifyType, currentInventoryMaxCapacity, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifyInventoryCurrentMaxCapacityByUserId_1.default(this.namespaceName, inventoryName, verifyType, currentInventoryMaxCapacity, multiplyValueSpecifyingQuantity, userId);

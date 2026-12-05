@@ -26,8 +26,8 @@ class NamespaceRef {
     constructor(namespaceName) {
         this.namespaceName = namespaceName;
     }
-    trigger(triggerName, triggerStrategy, ttl = null, eventId = null, userId = "#{userId}") {
-        return new TriggerByUserId_1.default(this.namespaceName, triggerName, triggerStrategy, ttl, eventId, userId);
+    trigger(triggerName, triggerStrategy, ttl = null, eventId = null, triggeredAt = null, expiresAt = null, userId = "#{userId}") {
+        return new TriggerByUserId_1.default(this.namespaceName, triggerName, triggerStrategy, ttl, eventId, triggeredAt, expiresAt, userId);
     }
     extendTrigger(triggerName, extendSeconds, userId = "#{userId}") {
         return new ExtendTriggerByUserId_1.default(this.namespaceName, triggerName, extendSeconds, userId);

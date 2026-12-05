@@ -22,6 +22,7 @@ export default class AcquireBigItemByUserId extends AcquireAction {
     private readonly userId: string;
     private readonly itemName: string;
     private readonly acquireCount: string;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -30,6 +31,7 @@ export default class AcquireBigItemByUserId extends AcquireAction {
         inventoryName: string,
         itemName: string,
         acquireCount: string,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -39,6 +41,7 @@ export default class AcquireBigItemByUserId extends AcquireAction {
         this.inventoryName = inventoryName;
         this.itemName = itemName;
         this.acquireCount = acquireCount;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -61,6 +64,9 @@ export default class AcquireBigItemByUserId extends AcquireAction {
         }
         if (this.acquireCount != null) {
             properties["acquireCount"] = this.acquireCount;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

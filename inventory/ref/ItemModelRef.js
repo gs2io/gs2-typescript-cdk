@@ -30,8 +30,8 @@ class ItemModelRef {
         this.inventoryName = inventoryName;
         this.itemName = itemName;
     }
-    acquireItemSet(acquireCount, expiresAt = null, createNewItemSet = null, itemSetName = null, userId = "#{userId}") {
-        return new AcquireItemSetByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, acquireCount, expiresAt, createNewItemSet, itemSetName, userId);
+    acquireItemSet(acquireCount, expiresAt = null, createNewItemSet = null, itemSetName = null, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireItemSetByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, acquireCount, expiresAt, createNewItemSet, itemSetName, ignoreBuff, userId);
     }
     acquireItemSetWithGrade(gradeModelId, gradeValue, userId = "#{userId}") {
         return new AcquireItemSetWithGradeByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, gradeModelId, gradeValue, userId);
@@ -42,8 +42,8 @@ class ItemModelRef {
     deleteReferenceOf(referenceOf, itemSetName = null, userId = "#{userId}") {
         return new DeleteReferenceOfByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, referenceOf, itemSetName, userId);
     }
-    consumeItemSet(consumeCount, itemSetName = null, userId = "#{userId}") {
-        return new ConsumeItemSetByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, consumeCount, itemSetName, userId);
+    consumeItemSet(consumeCount, itemSetName = null, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeItemSetByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, consumeCount, itemSetName, ignoreBuff, userId);
     }
     verifyItemSet(verifyType, count, itemSetName = null, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifyItemSetByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, verifyType, count, itemSetName, multiplyValueSpecifyingQuantity, userId);

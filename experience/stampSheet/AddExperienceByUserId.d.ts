@@ -6,8 +6,9 @@ export default class AddExperienceByUserId extends AcquireAction {
     private readonly propertyId;
     private readonly experienceValue;
     private readonly truncateExperienceWhenRankUp;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, experienceName: string, propertyId: string, experienceValue?: number | null, truncateExperienceWhenRankUp?: boolean | null, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, experienceName: string, propertyId: string, experienceValue?: number | null, truncateExperienceWhenRankUp?: boolean | null, ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

@@ -41,8 +41,8 @@ class NamespaceRef {
     incrementalExchange(rateName, count, config = null, userId = "#{userId}") {
         return new IncrementalExchangeByUserId_1.default(this.namespaceName, rateName, count, config, userId);
     }
-    createAwait(rateName, count = null, config = null, userId = "#{userId}") {
-        return new CreateAwaitByUserId_1.default(this.namespaceName, rateName, count, config, userId);
+    createAwait(rateName, count = null, config = null, revertAcquireActions = null, userId = "#{userId}") {
+        return new CreateAwaitByUserId_1.default(this.namespaceName, rateName, count, config, revertAcquireActions, userId);
     }
     acquireForce(awaitName = null, config = null, userId = "#{userId}") {
         return new AcquireForceByUserId_1.default(this.namespaceName, awaitName, config, userId);

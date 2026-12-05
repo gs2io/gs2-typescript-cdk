@@ -18,6 +18,8 @@ import {GetAttr, Join} from "../../core/func";
 import GlobalRankingModelRef from "./GlobalRankingModelRef";
 import SubscribeRankingModelRef from "./SubscribeRankingModelRef";
 import ClusterRankingModelRef from "./ClusterRankingModelRef";
+import DeleteGlobalRankingReceivedRewardByUserId from "../stampSheet/DeleteGlobalRankingReceivedRewardByUserId";
+import DeleteClusterRankingReceivedRewardByUserId from "../stampSheet/DeleteClusterRankingReceivedRewardByUserId";
 import CreateGlobalRankingReceivedRewardByUserId from "../stampSheet/CreateGlobalRankingReceivedRewardByUserId";
 import CreateClusterRankingReceivedRewardByUserId from "../stampSheet/CreateClusterRankingReceivedRewardByUserId";
 import VerifyGlobalRankingScoreByUserId from "../stampSheet/VerifyGlobalRankingScoreByUserId";
@@ -60,6 +62,34 @@ export default class NamespaceRef {
         return new ClusterRankingModelRef(
             this.namespaceName,
             rankingName,
+        );
+    }
+
+    public deleteGlobalRankingReceivedReward(
+        rankingName: string,
+        season: number,
+        userId: string = "#{userId}",
+    ): DeleteGlobalRankingReceivedRewardByUserId {
+        return new DeleteGlobalRankingReceivedRewardByUserId(
+            this.namespaceName,
+            rankingName,
+            season,
+            userId,
+        );
+    }
+
+    public deleteClusterRankingReceivedReward(
+        rankingName: string,
+        clusterName: string,
+        season: number,
+        userId: string = "#{userId}",
+    ): DeleteClusterRankingReceivedRewardByUserId {
+        return new DeleteClusterRankingReceivedRewardByUserId(
+            this.namespaceName,
+            rankingName,
+            clusterName,
+            season,
+            userId,
         );
     }
 

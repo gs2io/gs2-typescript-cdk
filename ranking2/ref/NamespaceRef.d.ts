@@ -1,6 +1,8 @@
 import GlobalRankingModelRef from "./GlobalRankingModelRef";
 import SubscribeRankingModelRef from "./SubscribeRankingModelRef";
 import ClusterRankingModelRef from "./ClusterRankingModelRef";
+import DeleteGlobalRankingReceivedRewardByUserId from "../stampSheet/DeleteGlobalRankingReceivedRewardByUserId";
+import DeleteClusterRankingReceivedRewardByUserId from "../stampSheet/DeleteClusterRankingReceivedRewardByUserId";
 import CreateGlobalRankingReceivedRewardByUserId from "../stampSheet/CreateGlobalRankingReceivedRewardByUserId";
 import CreateClusterRankingReceivedRewardByUserId from "../stampSheet/CreateClusterRankingReceivedRewardByUserId";
 import VerifyGlobalRankingScoreByUserId from "../stampSheet/VerifyGlobalRankingScoreByUserId";
@@ -15,6 +17,8 @@ export default class NamespaceRef {
     globalRankingModel(rankingName: string): GlobalRankingModelRef;
     subscribeRankingModel(rankingName: string): SubscribeRankingModelRef;
     clusterRankingModel(rankingName: string): ClusterRankingModelRef;
+    deleteGlobalRankingReceivedReward(rankingName: string, season: number, userId?: string): DeleteGlobalRankingReceivedRewardByUserId;
+    deleteClusterRankingReceivedReward(rankingName: string, clusterName: string, season: number, userId?: string): DeleteClusterRankingReceivedRewardByUserId;
     createGlobalRankingReceivedReward(rankingName: string, season?: number | null, userId?: string): CreateGlobalRankingReceivedRewardByUserId;
     createClusterRankingReceivedReward(rankingName: string, clusterName: string, season?: number | null, userId?: string): CreateClusterRankingReceivedRewardByUserId;
     verifyGlobalRankingScore(rankingName: string, verifyType: GlobalRankingScoreVerifyType, score: number, season?: number | null, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyGlobalRankingScoreByUserId;

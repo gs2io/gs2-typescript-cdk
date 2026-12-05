@@ -15,13 +15,13 @@ export default class StaminaModelRef {
     private readonly namespaceName;
     private readonly staminaName;
     constructor(namespaceName: string, staminaName: string);
-    recoverStamina(recoverValue: number, userId?: string): RecoverStaminaByUserId;
+    recoverStamina(recoverValue: number, ignoreBuff?: boolean | null, userId?: string): RecoverStaminaByUserId;
     raiseMaxValue(raiseValue: number, userId?: string): RaiseMaxValueByUserId;
     setMaxValue(maxValue: number, userId?: string): SetMaxValueByUserId;
     setRecoverInterval(recoverIntervalMinutes: number, userId?: string): SetRecoverIntervalByUserId;
     setRecoverValue(recoverValue: number, userId?: string): SetRecoverValueByUserId;
     decreaseMaxValue(decreaseValue: number, userId?: string): DecreaseMaxValueByUserId;
-    consumeStamina(consumeValue: number, userId?: string): ConsumeStaminaByUserId;
+    consumeStamina(consumeValue: number, ignoreBuff?: boolean | null, userId?: string): ConsumeStaminaByUserId;
     verifyStaminaValue(verifyType: StaminaVerifyType, value: number, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyStaminaValueByUserId;
     verifyStaminaMaxValue(verifyType: StaminaVerifyType, value: number, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyStaminaMaxValueByUserId;
     verifyStaminaRecoverIntervalMinutes(verifyType: StaminaVerifyType, value: number, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyStaminaRecoverIntervalMinutesByUserId;

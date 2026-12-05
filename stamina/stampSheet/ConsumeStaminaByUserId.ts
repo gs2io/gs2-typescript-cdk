@@ -21,6 +21,7 @@ export default class ConsumeStaminaByUserId extends ConsumeAction {
     private readonly staminaName: string;
     private readonly userId: string;
     private readonly consumeValue: number;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -28,6 +29,7 @@ export default class ConsumeStaminaByUserId extends ConsumeAction {
         namespaceName: string,
         staminaName: string,
         consumeValue: number,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -36,6 +38,7 @@ export default class ConsumeStaminaByUserId extends ConsumeAction {
         this.namespaceName = namespaceName;
         this.staminaName = staminaName;
         this.consumeValue = consumeValue;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -55,6 +58,9 @@ export default class ConsumeStaminaByUserId extends ConsumeAction {
         }
         if (this.consumeValue != null) {
             properties["consumeValue"] = this.consumeValue;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

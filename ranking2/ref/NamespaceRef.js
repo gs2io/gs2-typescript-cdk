@@ -20,6 +20,8 @@ const func_1 = require("../../core/func");
 const GlobalRankingModelRef_1 = tslib_1.__importDefault(require("./GlobalRankingModelRef"));
 const SubscribeRankingModelRef_1 = tslib_1.__importDefault(require("./SubscribeRankingModelRef"));
 const ClusterRankingModelRef_1 = tslib_1.__importDefault(require("./ClusterRankingModelRef"));
+const DeleteGlobalRankingReceivedRewardByUserId_1 = tslib_1.__importDefault(require("../stampSheet/DeleteGlobalRankingReceivedRewardByUserId"));
+const DeleteClusterRankingReceivedRewardByUserId_1 = tslib_1.__importDefault(require("../stampSheet/DeleteClusterRankingReceivedRewardByUserId"));
 const CreateGlobalRankingReceivedRewardByUserId_1 = tslib_1.__importDefault(require("../stampSheet/CreateGlobalRankingReceivedRewardByUserId"));
 const CreateClusterRankingReceivedRewardByUserId_1 = tslib_1.__importDefault(require("../stampSheet/CreateClusterRankingReceivedRewardByUserId"));
 const VerifyGlobalRankingScoreByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyGlobalRankingScoreByUserId"));
@@ -37,6 +39,12 @@ class NamespaceRef {
     }
     clusterRankingModel(rankingName) {
         return new ClusterRankingModelRef_1.default(this.namespaceName, rankingName);
+    }
+    deleteGlobalRankingReceivedReward(rankingName, season, userId = "#{userId}") {
+        return new DeleteGlobalRankingReceivedRewardByUserId_1.default(this.namespaceName, rankingName, season, userId);
+    }
+    deleteClusterRankingReceivedReward(rankingName, clusterName, season, userId = "#{userId}") {
+        return new DeleteClusterRankingReceivedRewardByUserId_1.default(this.namespaceName, rankingName, clusterName, season, userId);
     }
     createGlobalRankingReceivedReward(rankingName, season = null, userId = "#{userId}") {
         return new CreateGlobalRankingReceivedRewardByUserId_1.default(this.namespaceName, rankingName, season, userId);

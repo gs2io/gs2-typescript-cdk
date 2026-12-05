@@ -27,14 +27,14 @@ class BigItemModelRef {
         this.inventoryName = inventoryName;
         this.itemName = itemName;
     }
-    acquireBigItem(acquireCount, userId = "#{userId}") {
-        return new AcquireBigItemByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, acquireCount, userId);
+    acquireBigItem(acquireCount, ignoreBuff = null, userId = "#{userId}") {
+        return new AcquireBigItemByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, acquireCount, ignoreBuff, userId);
     }
     setBigItem(count, userId = "#{userId}") {
         return new SetBigItemByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, count, userId);
     }
-    consumeBigItem(consumeCount, userId = "#{userId}") {
-        return new ConsumeBigItemByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, consumeCount, userId);
+    consumeBigItem(consumeCount, ignoreBuff = null, userId = "#{userId}") {
+        return new ConsumeBigItemByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, consumeCount, ignoreBuff, userId);
     }
     verifyBigItem(verifyType, count, multiplyValueSpecifyingQuantity = null, userId = "#{userId}") {
         return new VerifyBigItemByUserId_1.default(this.namespaceName, this.inventoryName, this.itemName, verifyType, count, multiplyValueSpecifyingQuantity, userId);

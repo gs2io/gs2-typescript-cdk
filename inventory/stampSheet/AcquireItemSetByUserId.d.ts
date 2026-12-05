@@ -8,8 +8,9 @@ export default class AcquireItemSetByUserId extends AcquireAction {
     private readonly expiresAt;
     private readonly createNewItemSet;
     private readonly itemSetName;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, inventoryName: string, itemName: string, acquireCount: number, expiresAt?: number | null, createNewItemSet?: boolean | null, itemSetName?: string | null, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, inventoryName: string, itemName: string, acquireCount: number, expiresAt?: number | null, createNewItemSet?: boolean | null, itemSetName?: string | null, ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

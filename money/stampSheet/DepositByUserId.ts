@@ -22,6 +22,7 @@ export default class DepositByUserId extends AcquireAction {
     private readonly slot: number;
     private readonly price: number;
     private readonly count: number;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -30,6 +31,7 @@ export default class DepositByUserId extends AcquireAction {
         slot: number,
         price: number,
         count: number,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -39,6 +41,7 @@ export default class DepositByUserId extends AcquireAction {
         this.slot = slot;
         this.price = price;
         this.count = count;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -61,6 +64,9 @@ export default class DepositByUserId extends AcquireAction {
         }
         if (this.count != null) {
             properties["count"] = this.count;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

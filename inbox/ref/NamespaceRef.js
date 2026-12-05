@@ -19,6 +19,7 @@ const tslib_1 = require("tslib");
 const func_1 = require("../../core/func");
 const GlobalMessageRef_1 = tslib_1.__importDefault(require("./GlobalMessageRef"));
 const SendMessageByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SendMessageByUserId"));
+const CloseMessageByUserId_1 = tslib_1.__importDefault(require("../stampSheet/CloseMessageByUserId"));
 const OpenMessageByUserId_1 = tslib_1.__importDefault(require("../stampSheet/OpenMessageByUserId"));
 const DeleteMessageByUserId_1 = tslib_1.__importDefault(require("../stampSheet/DeleteMessageByUserId"));
 class NamespaceRef {
@@ -30,6 +31,9 @@ class NamespaceRef {
     }
     sendMessage(metadata, readAcquireActions = null, expiresAt = null, expiresTimeSpan = null, userId = "#{userId}") {
         return new SendMessageByUserId_1.default(this.namespaceName, metadata, readAcquireActions, expiresAt, expiresTimeSpan, userId);
+    }
+    closeMessage(messageName = null, userId = "#{userId}") {
+        return new CloseMessageByUserId_1.default(this.namespaceName, messageName, userId);
     }
     openMessage(messageName = null, userId = "#{userId}") {
         return new OpenMessageByUserId_1.default(this.namespaceName, messageName, userId);

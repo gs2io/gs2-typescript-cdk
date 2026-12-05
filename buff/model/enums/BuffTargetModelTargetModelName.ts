@@ -20,6 +20,7 @@ export const BuffTargetModelTargetModelName = {
     GS2_EXCHANGE_INCREMENTAL_RATE_MODEL: "Gs2Exchange:IncrementalRateModel",
     GS2_EXCHANGE_RATE_MODEL: "Gs2Exchange:RateModel",
     GS2_EXPERIENCE_EXPERIENCE_MODEL: "Gs2Experience:ExperienceModel",
+    GS2_EXPERIENCE_LEVEL_SYNC: "Gs2Experience:LevelSync",
     GS2_EXPERIENCE_STATUS: "Gs2Experience:Status",
     GS2_FORMATION_MOLD: "Gs2Formation:Mold",
     GS2_IDLE_CATEGORY_MODEL: "Gs2Idle:CategoryModel",

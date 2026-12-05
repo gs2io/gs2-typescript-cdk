@@ -1,14 +1,15 @@
 import NodeModelRef from "./NodeModelRef";
 import MarkReleaseByUserId from "../stampSheet/MarkReleaseByUserId";
-import MarkRestrainByUserId from "../stampSheet/MarkRestrainByUserId";
+import { AcquireAction } from "../../core/model";
+import MarkResetByUserId from "../stampSheet/MarkResetByUserId";
 import VerifyStatusByUserId from "../stampSheet/VerifyStatusByUserId";
 import { StatusVerifyType } from "../stampSheet/enums/StatusVerifyType";
 export default class NamespaceRef {
     private readonly namespaceName;
     constructor(namespaceName: string);
     nodeModel(nodeModelName: string): NodeModelRef;
-    markRelease(propertyId: string, nodeModelNames: string[], userId?: string): MarkReleaseByUserId;
-    markRestrain(propertyId: string, nodeModelNames: string[], userId?: string): MarkRestrainByUserId;
+    markRelease(propertyId: string, nodeModelNames: string[], revertAcquireActions?: AcquireAction[] | null, userId?: string): MarkReleaseByUserId;
+    markReset(propertyId: string, userId?: string): MarkResetByUserId;
     verifyStatus(propertyId: string, nodeModelName: string, verifyType: StatusVerifyType, userId?: string): VerifyStatusByUserId;
     grn(): string;
 }

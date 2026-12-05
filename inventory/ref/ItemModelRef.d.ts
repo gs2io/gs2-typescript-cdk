@@ -12,11 +12,11 @@ export default class ItemModelRef {
     private readonly inventoryName;
     private readonly itemName;
     constructor(namespaceName: string, inventoryName: string, itemName: string);
-    acquireItemSet(acquireCount: number, expiresAt?: number | null, createNewItemSet?: boolean | null, itemSetName?: string | null, userId?: string): AcquireItemSetByUserId;
+    acquireItemSet(acquireCount: number, expiresAt?: number | null, createNewItemSet?: boolean | null, itemSetName?: string | null, ignoreBuff?: boolean | null, userId?: string): AcquireItemSetByUserId;
     acquireItemSetWithGrade(gradeModelId: string, gradeValue: number, userId?: string): AcquireItemSetWithGradeByUserId;
     addReferenceOf(referenceOf: string, itemSetName?: string | null, userId?: string): AddReferenceOfByUserId;
     deleteReferenceOf(referenceOf: string, itemSetName?: string | null, userId?: string): DeleteReferenceOfByUserId;
-    consumeItemSet(consumeCount: number, itemSetName?: string | null, userId?: string): ConsumeItemSetByUserId;
+    consumeItemSet(consumeCount: number, itemSetName?: string | null, ignoreBuff?: boolean | null, userId?: string): ConsumeItemSetByUserId;
     verifyItemSet(verifyType: ItemSetVerifyType, count: number, itemSetName?: string | null, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyItemSetByUserId;
     verifyReferenceOf(referenceOf: string, verifyType: ReferenceOfVerifyType, itemSetName?: string | null, userId?: string): VerifyReferenceOfByUserId;
     grn(): string;

@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.VerifyCounterValueByUserId = exports.VerifyCompleteByUserId = exports.ResetCounterByUserId = exports.DecreaseCounterByUserId = exports.BatchReceiveByUserId = exports.ReceiveByUserId = exports.SetCounterByUserId = exports.IncreaseCounterByUserId = exports.RevertReceiveByUserId = void 0;
+exports.VerifyCounterValueByUserId = exports.VerifyCompleteByUserId = exports.ResetCounterByUserId = exports.DecreaseCounterByUserId = exports.BatchReceiveByUserId = exports.ReceiveByUserId = exports.SetCounterByUserId = exports.IncreaseCounterByUserId = exports.BatchRevertReceiveByUserId = exports.RevertReceiveByUserId = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -19,6 +19,8 @@ const tslib_1 = require("tslib");
  */
 const RevertReceiveByUserId_1 = tslib_1.__importDefault(require("./RevertReceiveByUserId"));
 exports.RevertReceiveByUserId = RevertReceiveByUserId_1.default;
+const BatchRevertReceiveByUserId_1 = tslib_1.__importDefault(require("./BatchRevertReceiveByUserId"));
+exports.BatchRevertReceiveByUserId = BatchRevertReceiveByUserId_1.default;
 const IncreaseCounterByUserId_1 = tslib_1.__importDefault(require("./IncreaseCounterByUserId"));
 exports.IncreaseCounterByUserId = IncreaseCounterByUserId_1.default;
 const SetCounterByUserId_1 = tslib_1.__importDefault(require("./SetCounterByUserId"));

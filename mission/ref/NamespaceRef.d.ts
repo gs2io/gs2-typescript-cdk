@@ -1,6 +1,7 @@
 import MissionGroupModelRef from "./MissionGroupModelRef";
 import CounterModelRef from "./CounterModelRef";
 import RevertReceiveByUserId from "../stampSheet/RevertReceiveByUserId";
+import BatchRevertReceiveByUserId from "../stampSheet/BatchRevertReceiveByUserId";
 import IncreaseCounterByUserId from "../stampSheet/IncreaseCounterByUserId";
 import SetCounterByUserId from "../stampSheet/SetCounterByUserId";
 import ScopedValue from "../model/ScopedValue";
@@ -20,6 +21,7 @@ export default class NamespaceRef {
     missionGroupModel(missionGroupName: string): MissionGroupModelRef;
     counterModel(counterName: string): CounterModelRef;
     revertReceive(missionGroupName: string, missionTaskName: string, userId?: string): RevertReceiveByUserId;
+    batchRevertReceive(missionGroupName: string, missionTaskNames: string[], userId?: string): BatchRevertReceiveByUserId;
     increaseCounter(counterName: string, value: number, userId?: string): IncreaseCounterByUserId;
     setCounter(counterName: string, values?: ScopedValue[] | null, userId?: string): SetCounterByUserId;
     receive(missionGroupName: string, missionTaskName: string, userId?: string): ReceiveByUserId;

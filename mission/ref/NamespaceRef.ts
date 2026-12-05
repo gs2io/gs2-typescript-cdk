@@ -18,6 +18,7 @@ import {GetAttr, Join} from "../../core/func";
 import MissionGroupModelRef from "./MissionGroupModelRef";
 import CounterModelRef from "./CounterModelRef";
 import RevertReceiveByUserId from "../stampSheet/RevertReceiveByUserId";
+import BatchRevertReceiveByUserId from "../stampSheet/BatchRevertReceiveByUserId";
 import IncreaseCounterByUserId from "../stampSheet/IncreaseCounterByUserId";
 import SetCounterByUserId from "../stampSheet/SetCounterByUserId";
 import ScopedValue from "../model/ScopedValue";
@@ -68,6 +69,19 @@ export default class NamespaceRef {
             this.namespaceName,
             missionGroupName,
             missionTaskName,
+            userId,
+        );
+    }
+
+    public batchRevertReceive(
+        missionGroupName: string,
+        missionTaskNames: string[],
+        userId: string = "#{userId}",
+    ): BatchRevertReceiveByUserId {
+        return new BatchRevertReceiveByUserId(
+            this.namespaceName,
+            missionGroupName,
+            missionTaskNames,
             userId,
         );
     }

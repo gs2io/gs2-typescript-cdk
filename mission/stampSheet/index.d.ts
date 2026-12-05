@@ -1,4 +1,5 @@
 import RevertReceiveByUserId from "./RevertReceiveByUserId";
+import BatchRevertReceiveByUserId from "./BatchRevertReceiveByUserId";
 import IncreaseCounterByUserId from "./IncreaseCounterByUserId";
 import SetCounterByUserId from "./SetCounterByUserId";
 import ReceiveByUserId from "./ReceiveByUserId";
@@ -7,4 +8,4 @@ import DecreaseCounterByUserId from "./DecreaseCounterByUserId";
 import ResetCounterByUserId from "./ResetCounterByUserId";
 import VerifyCompleteByUserId from "./VerifyCompleteByUserId";
 import VerifyCounterValueByUserId from "./VerifyCounterValueByUserId";
-export { RevertReceiveByUserId, IncreaseCounterByUserId, SetCounterByUserId, ReceiveByUserId, BatchReceiveByUserId, DecreaseCounterByUserId, ResetCounterByUserId, VerifyCompleteByUserId, VerifyCounterValueByUserId, };
+export { RevertReceiveByUserId, BatchRevertReceiveByUserId, IncreaseCounterByUserId, SetCounterByUserId, ReceiveByUserId, BatchReceiveByUserId, DecreaseCounterByUserId, ResetCounterByUserId, VerifyCompleteByUserId, VerifyCounterValueByUserId, };

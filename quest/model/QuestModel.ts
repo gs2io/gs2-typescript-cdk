@@ -18,10 +18,14 @@ import Contents from "./Contents";
 import { VerifyAction } from "../../core/model";
 import { ConsumeAction } from "../../core/model";
 import { QuestModelOptions } from "./options/QuestModelOptions";
+import { QuestModelFailedAcquireActionsModeIsFixedOptions } from "./options/QuestModelFailedAcquireActionsModeIsFixedOptions";
+import { QuestModelFailedAcquireActionsModeIsRevertOptions } from "./options/QuestModelFailedAcquireActionsModeIsRevertOptions";
+import { QuestModelFailedAcquireActionsMode } from "./enums/QuestModelFailedAcquireActionsMode";
 
 export default class QuestModel {
     private readonly name: string;
     private readonly contents: Contents[];
+    private readonly failedAcquireActionsMode: QuestModelFailedAcquireActionsMode;
     private readonly metadata: string|null = null;
     private readonly challengePeriodEventId: string|null = null;
     private readonly firstCompleteAcquireActions: AcquireAction[]|null = null;
@@ -33,10 +37,12 @@ export default class QuestModel {
     public constructor(
         name: string,
         contents: Contents[],
+        failedAcquireActionsMode: QuestModelFailedAcquireActionsMode,
         options: QuestModelOptions|null = null,
     ) {
         this.name = name;
         this.contents = contents;
+        this.failedAcquireActionsMode = failedAcquireActionsMode;
         this.metadata = options?.metadata ?? null;
         this.challengePeriodEventId = options?.challengePeriodEventId ?? null;
         this.firstCompleteAcquireActions = options?.firstCompleteAcquireActions ?? null;
@@ -44,6 +50,48 @@ export default class QuestModel {
         this.consumeActions = options?.consumeActions ?? null;
         this.failedAcquireActions = options?.failedAcquireActions ?? null;
         this.premiseQuestNames = options?.premiseQuestNames ?? null;
+    }
+
+    public static failedAcquireActionsModeIsFixed(
+        name: string,
+        contents: Contents[],
+        options: QuestModelFailedAcquireActionsModeIsFixedOptions|null = null,
+    ): QuestModel {
+        return new QuestModel(
+            name,
+            contents,
+            QuestModelFailedAcquireActionsMode.FIXED,
+            {
+                metadata: options?.metadata,
+                challengePeriodEventId: options?.challengePeriodEventId,
+                firstCompleteAcquireActions: options?.firstCompleteAcquireActions,
+                verifyActions: options?.verifyActions,
+                consumeActions: options?.consumeActions,
+                failedAcquireActions: options?.failedAcquireActions,
+                premiseQuestNames: options?.premiseQuestNames,
+            },
+        );
+    }
+
+    public static failedAcquireActionsModeIsRevert(
+        name: string,
+        contents: Contents[],
+        options: QuestModelFailedAcquireActionsModeIsRevertOptions|null = null,
+    ): QuestModel {
+        return new QuestModel(
+            name,
+            contents,
+            QuestModelFailedAcquireActionsMode.REVERT,
+            {
+                metadata: options?.metadata,
+                challengePeriodEventId: options?.challengePeriodEventId,
+                firstCompleteAcquireActions: options?.firstCompleteAcquireActions,
+                verifyActions: options?.verifyActions,
+                consumeActions: options?.consumeActions,
+                failedAcquireActions: options?.failedAcquireActions,
+                premiseQuestNames: options?.premiseQuestNames,
+            },
+        );
     }
 
     public properties(
@@ -74,6 +122,9 @@ export default class QuestModel {
         if (this.consumeActions != null) {
             properties["consumeActions"] = this.consumeActions.map(v => v.properties(
                 ));
+        }
+        if (this.failedAcquireActionsMode != null) {
+            properties["failedAcquireActionsMode"] = this.failedAcquireActionsMode;
         }
         if (this.failedAcquireActions != null) {
             properties["failedAcquireActions"] = this.failedAcquireActions.map(v => v.properties(

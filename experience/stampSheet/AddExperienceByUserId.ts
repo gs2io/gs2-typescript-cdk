@@ -23,6 +23,7 @@ export default class AddExperienceByUserId extends AcquireAction {
     private readonly propertyId: string;
     private readonly experienceValue: number|null = null;
     private readonly truncateExperienceWhenRankUp: boolean|null = null;
+    private readonly ignoreBuff: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -32,6 +33,7 @@ export default class AddExperienceByUserId extends AcquireAction {
         propertyId: string,
         experienceValue: number|null = null,
         truncateExperienceWhenRankUp: boolean|null = null,
+        ignoreBuff: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -42,6 +44,7 @@ export default class AddExperienceByUserId extends AcquireAction {
         this.propertyId = propertyId;
         this.experienceValue = experienceValue ?? null;
         this.truncateExperienceWhenRankUp = truncateExperienceWhenRankUp ?? null;
+        this.ignoreBuff = ignoreBuff ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -67,6 +70,9 @@ export default class AddExperienceByUserId extends AcquireAction {
         }
         if (this.truncateExperienceWhenRankUp != null) {
             properties["truncateExperienceWhenRankUp"] = this.truncateExperienceWhenRankUp;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

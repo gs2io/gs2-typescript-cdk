@@ -5,8 +5,9 @@ export default class AcquireBigItemByUserId extends AcquireAction {
     private readonly userId;
     private readonly itemName;
     private readonly acquireCount;
+    private readonly ignoreBuff;
     private readonly timeOffsetToken;
-    constructor(namespaceName: string, inventoryName: string, itemName: string, acquireCount: string, timeOffsetToken?: string | null, userId?: string);
+    constructor(namespaceName: string, inventoryName: string, itemName: string, acquireCount: string, ignoreBuff?: boolean | null, timeOffsetToken?: string | null, userId?: string);
     request(): {
         [name: string]: any;
     };

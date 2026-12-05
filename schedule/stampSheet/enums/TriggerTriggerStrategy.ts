@@ -23,5 +23,6 @@ export const TriggerTriggerStrategy = {
     REPEAT_CYCLE_END: "repeatCycleEnd",
     REPEAT_CYCLE_NEXT_START: "repeatCycleNextStart",
     ABSOLUTE_END: "absoluteEnd",
+    ABSOLUTE_TIME: "absoluteTime",
 } as const;
 export type TriggerTriggerStrategy = typeof TriggerTriggerStrategy[keyof typeof TriggerTriggerStrategy];

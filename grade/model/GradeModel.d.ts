@@ -6,6 +6,7 @@ export default class GradeModel {
     private readonly gradeEntries;
     private readonly metadata;
     private readonly defaultGrades;
+    private readonly acquireExperienceSuffix;
     private readonly acquireActionRates;
     constructor(name: string, experienceModelId: string, gradeEntries: GradeEntryModel[], options?: GradeModelOptions | null);
     properties(): {

@@ -33,6 +33,7 @@ export default class NamespaceRef {
         slot: number,
         price: number,
         count: number,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): DepositByUserId {
         return new DepositByUserId(
@@ -40,6 +41,7 @@ export default class NamespaceRef {
             slot,
             price,
             count,
+            ignoreBuff,
             userId,
         );
     }
@@ -59,6 +61,7 @@ export default class NamespaceRef {
         slot: number,
         count: number,
         paidOnly: boolean|null = null,
+        ignoreBuff: boolean|null = null,
         userId: string = "#{userId}",
     ): WithdrawByUserId {
         return new WithdrawByUserId(
@@ -66,6 +69,7 @@ export default class NamespaceRef {
             slot,
             count,
             paidOnly,
+            ignoreBuff,
             userId,
         );
     }

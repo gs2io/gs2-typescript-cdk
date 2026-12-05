@@ -17,14 +17,16 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class WithdrawByUserId extends model_1.ConsumeAction {
-    constructor(namespaceName, slot, count, paidOnly = null, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, slot, count, paidOnly = null, ignoreBuff = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
         this.paidOnly = null;
+        this.ignoreBuff = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.slot = slot;
         this.count = count;
         this.paidOnly = paidOnly !== null && paidOnly !== void 0 ? paidOnly : null;
+        this.ignoreBuff = ignoreBuff !== null && ignoreBuff !== void 0 ? ignoreBuff : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -44,6 +46,9 @@ class WithdrawByUserId extends model_1.ConsumeAction {
         }
         if (this.paidOnly != null) {
             properties["paidOnly"] = this.paidOnly;
+        }
+        if (this.ignoreBuff != null) {
+            properties["ignoreBuff"] = this.ignoreBuff;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

@@ -24,6 +24,7 @@ export default class GradeModel {
     private readonly gradeEntries: GradeEntryModel[];
     private readonly metadata: string|null = null;
     private readonly defaultGrades: DefaultGradeModel[]|null = null;
+    private readonly acquireExperienceSuffix: string|null = null;
     private readonly acquireActionRates: AcquireActionRate[]|null = null;
 
     public constructor(
@@ -37,6 +38,7 @@ export default class GradeModel {
         this.gradeEntries = gradeEntries;
         this.metadata = options?.metadata ?? null;
         this.defaultGrades = options?.defaultGrades ?? null;
+        this.acquireExperienceSuffix = options?.acquireExperienceSuffix ?? null;
         this.acquireActionRates = options?.acquireActionRates ?? null;
     }
 
@@ -56,6 +58,9 @@ export default class GradeModel {
         }
         if (this.experienceModelId != null) {
             properties["experienceModelId"] = this.experienceModelId;
+        }
+        if (this.acquireExperienceSuffix != null) {
+            properties["acquireExperienceSuffix"] = this.acquireExperienceSuffix;
         }
         if (this.gradeEntries != null) {
             properties["gradeEntries"] = this.gradeEntries.map(v => v.properties(

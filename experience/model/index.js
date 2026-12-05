@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.AcquireActionRateMode = exports.AcquireActionRate = exports.Threshold = exports.ExperienceModel = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.LevelSyncSettingExceedRankCap = exports.LevelSyncSetting = exports.AcquireActionRateMode = exports.AcquireActionRate = exports.Threshold = exports.ExperienceModel = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -27,6 +27,10 @@ const AcquireActionRate_1 = tslib_1.__importDefault(require("./AcquireActionRate
 exports.AcquireActionRate = AcquireActionRate_1.default;
 const AcquireActionRateMode_1 = require("./enums/AcquireActionRateMode");
 Object.defineProperty(exports, "AcquireActionRateMode", { enumerable: true, get: function () { return AcquireActionRateMode_1.AcquireActionRateMode; } });
+const LevelSyncSetting_1 = tslib_1.__importDefault(require("./LevelSyncSetting"));
+exports.LevelSyncSetting = LevelSyncSetting_1.default;
+const LevelSyncSettingExceedRankCap_1 = require("./enums/LevelSyncSettingExceedRankCap");
+Object.defineProperty(exports, "LevelSyncSettingExceedRankCap", { enumerable: true, get: function () { return LevelSyncSettingExceedRankCap_1.LevelSyncSettingExceedRankCap; } });
 const VerifyActionResult_1 = tslib_1.__importDefault(require("./VerifyActionResult"));
 exports.VerifyActionResult = VerifyActionResult_1.default;
 const ConsumeActionResult_1 = tslib_1.__importDefault(require("./ConsumeActionResult"));

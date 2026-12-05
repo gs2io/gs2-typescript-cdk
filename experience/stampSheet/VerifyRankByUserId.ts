@@ -25,6 +25,7 @@ export default class VerifyRankByUserId extends VerifyAction {
     private readonly propertyId: string;
     private readonly rankValue: number|null = null;
     private readonly multiplyValueSpecifyingQuantity: boolean|null = null;
+    private readonly useEffectiveRank: boolean|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
@@ -35,6 +36,7 @@ export default class VerifyRankByUserId extends VerifyAction {
         propertyId: string,
         rankValue: number|null = null,
         multiplyValueSpecifyingQuantity: boolean|null = null,
+        useEffectiveRank: boolean|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -46,6 +48,7 @@ export default class VerifyRankByUserId extends VerifyAction {
         this.propertyId = propertyId;
         this.rankValue = rankValue ?? null;
         this.multiplyValueSpecifyingQuantity = multiplyValueSpecifyingQuantity ?? null;
+        this.useEffectiveRank = useEffectiveRank ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -74,6 +77,9 @@ export default class VerifyRankByUserId extends VerifyAction {
         }
         if (this.multiplyValueSpecifyingQuantity != null) {
             properties["multiplyValueSpecifyingQuantity"] = this.multiplyValueSpecifyingQuantity;
+        }
+        if (this.useEffectiveRank != null) {
+            properties["useEffectiveRank"] = this.useEffectiveRank;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;
