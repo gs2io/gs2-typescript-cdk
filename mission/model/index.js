@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.TargetCounterModelResetType = exports.TargetCounterModelScopeType = exports.TargetCounterModel = exports.ScopedValueResetType = exports.ScopedValueScopeType = exports.ScopedValue = exports.MissionTaskModelTargetResetType = exports.MissionTaskModelVerifyCompleteType = exports.MissionTaskModel = exports.MissionGroupModelResetDayOfWeek = exports.MissionGroupModelResetType = exports.MissionGroupModel = exports.CounterModel = exports.Namespace = exports.CounterScopeModelResetDayOfWeek = exports.CounterScopeModelResetType = exports.CounterScopeModelScopeType = exports.CounterScopeModel = exports.MobileNotificationMessage = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.TargetCounterModelResetType = exports.TargetCounterModelScopeType = exports.TargetCounterModel = exports.CompletedMissionTask = exports.ScopedValueResetType = exports.ScopedValueScopeType = exports.ScopedValue = exports.MissionTaskModelTargetResetType = exports.MissionTaskModelVerifyCompleteType = exports.MissionTaskModel = exports.MissionGroupModelResetDayOfWeek = exports.MissionGroupModelResetType = exports.MissionGroupModel = exports.CounterModel = exports.Namespace = exports.CounterScopeModelResetDayOfWeek = exports.CounterScopeModelResetType = exports.CounterScopeModelScopeType = exports.CounterScopeModel = exports.MobileNotificationMessage = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -49,6 +49,8 @@ const ScopedValueScopeType_1 = require("./enums/ScopedValueScopeType");
 Object.defineProperty(exports, "ScopedValueScopeType", { enumerable: true, get: function () { return ScopedValueScopeType_1.ScopedValueScopeType; } });
 const ScopedValueResetType_1 = require("./enums/ScopedValueResetType");
 Object.defineProperty(exports, "ScopedValueResetType", { enumerable: true, get: function () { return ScopedValueResetType_1.ScopedValueResetType; } });
+const CompletedMissionTask_1 = tslib_1.__importDefault(require("./CompletedMissionTask"));
+exports.CompletedMissionTask = CompletedMissionTask_1.default;
 const TargetCounterModel_1 = tslib_1.__importDefault(require("./TargetCounterModel"));
 exports.TargetCounterModel = TargetCounterModel_1.default;
 const TargetCounterModelScopeType_1 = require("./enums/TargetCounterModelScopeType");

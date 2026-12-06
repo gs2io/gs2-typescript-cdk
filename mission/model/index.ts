@@ -52,6 +52,8 @@ import { ScopedValueScopeType } from "./enums/ScopedValueScopeType";
 import { ScopedValueResetType } from "./enums/ScopedValueResetType";
 import { ScopedValueScopeTypeIsResetTimingOptions } from "./options/ScopedValueScopeTypeIsResetTimingOptions"
 import { ScopedValueScopeTypeIsVerifyActionOptions } from "./options/ScopedValueScopeTypeIsVerifyActionOptions"
+import CompletedMissionTask from "./CompletedMissionTask";
+import { CompletedMissionTaskOptions } from "./options/CompletedMissionTaskOptions";
 import TargetCounterModel from "./TargetCounterModel";
 import { TargetCounterModelOptions } from "./options/TargetCounterModelOptions";
 import { TargetCounterModelScopeType } from "./enums/TargetCounterModelScopeType";
@@ -110,6 +112,8 @@ export {
     ScopedValueResetType,
     ScopedValueScopeTypeIsResetTimingOptions,
     ScopedValueScopeTypeIsVerifyActionOptions,
+    CompletedMissionTask,
+    CompletedMissionTaskOptions,
     TargetCounterModel,
     TargetCounterModelOptions,
     TargetCounterModelScopeType,
