@@ -12,6 +12,7 @@ export default class Namespace extends CdkResource {
     private readonly transactionSettingV2;
     private readonly allowCreateRoom;
     private readonly messageLifeTimeDays;
+    private readonly enableBackendPostBan;
     private readonly postMessageScript;
     private readonly createRoomScript;
     private readonly deleteRoomScript;

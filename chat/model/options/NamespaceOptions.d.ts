@@ -10,6 +10,7 @@ export interface NamespaceOptions {
     transactionSettingV2?: TransactionSettingV2 | null;
     allowCreateRoom?: boolean | null;
     messageLifeTimeDays?: number | null;
+    enableBackendPostBan?: boolean | null;
     postMessageScript?: ScriptSetting | null;
     createRoomScript?: ScriptSetting | null;
     deleteRoomScript?: ScriptSetting | null;

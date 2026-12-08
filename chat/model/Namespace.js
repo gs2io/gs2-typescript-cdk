@@ -22,7 +22,7 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o;
         super("Chat_Namespace_" + name);
         this.description = null;
         /** @deprecated */
@@ -30,6 +30,7 @@ class Namespace extends model_1.CdkResource {
         this.transactionSettingV2 = null;
         this.allowCreateRoom = null;
         this.messageLifeTimeDays = null;
+        this.enableBackendPostBan = null;
         this.postMessageScript = null;
         this.createRoomScript = null;
         this.deleteRoomScript = null;
@@ -44,13 +45,14 @@ class Namespace extends model_1.CdkResource {
         this.transactionSettingV2 = (_c = options === null || options === void 0 ? void 0 : options.transactionSettingV2) !== null && _c !== void 0 ? _c : null;
         this.allowCreateRoom = (_d = options === null || options === void 0 ? void 0 : options.allowCreateRoom) !== null && _d !== void 0 ? _d : null;
         this.messageLifeTimeDays = (_e = options === null || options === void 0 ? void 0 : options.messageLifeTimeDays) !== null && _e !== void 0 ? _e : null;
-        this.postMessageScript = (_f = options === null || options === void 0 ? void 0 : options.postMessageScript) !== null && _f !== void 0 ? _f : null;
-        this.createRoomScript = (_g = options === null || options === void 0 ? void 0 : options.createRoomScript) !== null && _g !== void 0 ? _g : null;
-        this.deleteRoomScript = (_h = options === null || options === void 0 ? void 0 : options.deleteRoomScript) !== null && _h !== void 0 ? _h : null;
-        this.subscribeRoomScript = (_j = options === null || options === void 0 ? void 0 : options.subscribeRoomScript) !== null && _j !== void 0 ? _j : null;
-        this.unsubscribeRoomScript = (_k = options === null || options === void 0 ? void 0 : options.unsubscribeRoomScript) !== null && _k !== void 0 ? _k : null;
-        this.postNotification = (_l = options === null || options === void 0 ? void 0 : options.postNotification) !== null && _l !== void 0 ? _l : null;
-        this.logSetting = (_m = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _m !== void 0 ? _m : null;
+        this.enableBackendPostBan = (_f = options === null || options === void 0 ? void 0 : options.enableBackendPostBan) !== null && _f !== void 0 ? _f : null;
+        this.postMessageScript = (_g = options === null || options === void 0 ? void 0 : options.postMessageScript) !== null && _g !== void 0 ? _g : null;
+        this.createRoomScript = (_h = options === null || options === void 0 ? void 0 : options.createRoomScript) !== null && _h !== void 0 ? _h : null;
+        this.deleteRoomScript = (_j = options === null || options === void 0 ? void 0 : options.deleteRoomScript) !== null && _j !== void 0 ? _j : null;
+        this.subscribeRoomScript = (_k = options === null || options === void 0 ? void 0 : options.subscribeRoomScript) !== null && _k !== void 0 ? _k : null;
+        this.unsubscribeRoomScript = (_l = options === null || options === void 0 ? void 0 : options.unsubscribeRoomScript) !== null && _l !== void 0 ? _l : null;
+        this.postNotification = (_m = options === null || options === void 0 ? void 0 : options.postNotification) !== null && _m !== void 0 ? _m : null;
+        this.logSetting = (_o = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _o !== void 0 ? _o : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -79,6 +81,9 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.messageLifeTimeDays != null) {
             properties["MessageLifeTimeDays"] = this.messageLifeTimeDays;
+        }
+        if (this.enableBackendPostBan != null) {
+            properties["EnableBackendPostBan"] = this.enableBackendPostBan;
         }
         if (this.postMessageScript != null) {
             properties["PostMessageScript"] = (_c = this.postMessageScript) === null || _c === void 0 ? void 0 : _c.properties();
