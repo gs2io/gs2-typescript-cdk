@@ -21,6 +21,7 @@ export default class Player {
     private readonly roleName: string;
     private readonly attributes: Attribute[]|null = null;
     private readonly denyUserIds: string[]|null = null;
+    private readonly blackListHashes: string|null = null;
 
     public constructor(
         userId: string,
@@ -31,6 +32,7 @@ export default class Player {
         this.roleName = roleName;
         this.attributes = options?.attributes ?? null;
         this.denyUserIds = options?.denyUserIds ?? null;
+        this.blackListHashes = options?.blackListHashes ?? null;
     }
 
     public properties(
@@ -49,6 +51,9 @@ export default class Player {
         }
         if (this.denyUserIds != null) {
             properties["denyUserIds"] = this.denyUserIds;
+        }
+        if (this.blackListHashes != null) {
+            properties["blackListHashes"] = this.blackListHashes;
         }
 
         return properties;

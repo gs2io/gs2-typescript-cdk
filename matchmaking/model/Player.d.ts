@@ -4,6 +4,7 @@ export default class Player {
     private readonly roleName;
     private readonly attributes;
     private readonly denyUserIds;
+    private readonly blackListHashes;
     constructor(userId: string, roleName: string, options?: PlayerOptions | null);
     properties(): {
         [name: string]: any;

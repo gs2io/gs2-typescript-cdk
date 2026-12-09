@@ -8,6 +8,7 @@ export interface NamespaceOptions {
     /** @deprecated */
     transactionSetting?: TransactionSetting | null;
     transactionSettingV2?: TransactionSettingV2 | null;
+    enableBlackListRestriction?: boolean | null;
     followScript?: ScriptSetting | null;
     unfollowScript?: ScriptSetting | null;
     sendRequestScript?: ScriptSetting | null;

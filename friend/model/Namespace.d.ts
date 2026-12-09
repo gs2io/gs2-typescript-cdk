@@ -9,6 +9,7 @@ export default class Namespace extends CdkResource {
     /** @deprecated */
     private readonly transactionSetting;
     private readonly transactionSettingV2;
+    private readonly enableBlackListRestriction;
     private readonly followScript;
     private readonly unfollowScript;
     private readonly sendRequestScript;

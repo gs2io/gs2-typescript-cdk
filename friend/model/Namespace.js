@@ -21,12 +21,13 @@ const func_1 = require("../../core/func");
 const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t, _u;
         super("Friend_Namespace_" + name);
         this.description = null;
         /** @deprecated */
         this.transactionSetting = null;
         this.transactionSettingV2 = null;
+        this.enableBlackListRestriction = null;
         this.followScript = null;
         this.unfollowScript = null;
         this.sendRequestScript = null;
@@ -47,21 +48,22 @@ class Namespace extends model_1.CdkResource {
         this.description = (_a = options === null || options === void 0 ? void 0 : options.description) !== null && _a !== void 0 ? _a : null;
         this.transactionSetting = (_b = options === null || options === void 0 ? void 0 : options.transactionSetting) !== null && _b !== void 0 ? _b : null;
         this.transactionSettingV2 = (_c = options === null || options === void 0 ? void 0 : options.transactionSettingV2) !== null && _c !== void 0 ? _c : null;
-        this.followScript = (_d = options === null || options === void 0 ? void 0 : options.followScript) !== null && _d !== void 0 ? _d : null;
-        this.unfollowScript = (_e = options === null || options === void 0 ? void 0 : options.unfollowScript) !== null && _e !== void 0 ? _e : null;
-        this.sendRequestScript = (_f = options === null || options === void 0 ? void 0 : options.sendRequestScript) !== null && _f !== void 0 ? _f : null;
-        this.cancelRequestScript = (_g = options === null || options === void 0 ? void 0 : options.cancelRequestScript) !== null && _g !== void 0 ? _g : null;
-        this.acceptRequestScript = (_h = options === null || options === void 0 ? void 0 : options.acceptRequestScript) !== null && _h !== void 0 ? _h : null;
-        this.rejectRequestScript = (_j = options === null || options === void 0 ? void 0 : options.rejectRequestScript) !== null && _j !== void 0 ? _j : null;
-        this.deleteFriendScript = (_k = options === null || options === void 0 ? void 0 : options.deleteFriendScript) !== null && _k !== void 0 ? _k : null;
-        this.updateProfileScript = (_l = options === null || options === void 0 ? void 0 : options.updateProfileScript) !== null && _l !== void 0 ? _l : null;
-        this.followNotification = (_m = options === null || options === void 0 ? void 0 : options.followNotification) !== null && _m !== void 0 ? _m : null;
-        this.receiveRequestNotification = (_o = options === null || options === void 0 ? void 0 : options.receiveRequestNotification) !== null && _o !== void 0 ? _o : null;
-        this.cancelRequestNotification = (_p = options === null || options === void 0 ? void 0 : options.cancelRequestNotification) !== null && _p !== void 0 ? _p : null;
-        this.acceptRequestNotification = (_q = options === null || options === void 0 ? void 0 : options.acceptRequestNotification) !== null && _q !== void 0 ? _q : null;
-        this.rejectRequestNotification = (_r = options === null || options === void 0 ? void 0 : options.rejectRequestNotification) !== null && _r !== void 0 ? _r : null;
-        this.deleteFriendNotification = (_s = options === null || options === void 0 ? void 0 : options.deleteFriendNotification) !== null && _s !== void 0 ? _s : null;
-        this.logSetting = (_t = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _t !== void 0 ? _t : null;
+        this.enableBlackListRestriction = (_d = options === null || options === void 0 ? void 0 : options.enableBlackListRestriction) !== null && _d !== void 0 ? _d : null;
+        this.followScript = (_e = options === null || options === void 0 ? void 0 : options.followScript) !== null && _e !== void 0 ? _e : null;
+        this.unfollowScript = (_f = options === null || options === void 0 ? void 0 : options.unfollowScript) !== null && _f !== void 0 ? _f : null;
+        this.sendRequestScript = (_g = options === null || options === void 0 ? void 0 : options.sendRequestScript) !== null && _g !== void 0 ? _g : null;
+        this.cancelRequestScript = (_h = options === null || options === void 0 ? void 0 : options.cancelRequestScript) !== null && _h !== void 0 ? _h : null;
+        this.acceptRequestScript = (_j = options === null || options === void 0 ? void 0 : options.acceptRequestScript) !== null && _j !== void 0 ? _j : null;
+        this.rejectRequestScript = (_k = options === null || options === void 0 ? void 0 : options.rejectRequestScript) !== null && _k !== void 0 ? _k : null;
+        this.deleteFriendScript = (_l = options === null || options === void 0 ? void 0 : options.deleteFriendScript) !== null && _l !== void 0 ? _l : null;
+        this.updateProfileScript = (_m = options === null || options === void 0 ? void 0 : options.updateProfileScript) !== null && _m !== void 0 ? _m : null;
+        this.followNotification = (_o = options === null || options === void 0 ? void 0 : options.followNotification) !== null && _o !== void 0 ? _o : null;
+        this.receiveRequestNotification = (_p = options === null || options === void 0 ? void 0 : options.receiveRequestNotification) !== null && _p !== void 0 ? _p : null;
+        this.cancelRequestNotification = (_q = options === null || options === void 0 ? void 0 : options.cancelRequestNotification) !== null && _q !== void 0 ? _q : null;
+        this.acceptRequestNotification = (_r = options === null || options === void 0 ? void 0 : options.acceptRequestNotification) !== null && _r !== void 0 ? _r : null;
+        this.rejectRequestNotification = (_s = options === null || options === void 0 ? void 0 : options.rejectRequestNotification) !== null && _s !== void 0 ? _s : null;
+        this.deleteFriendNotification = (_t = options === null || options === void 0 ? void 0 : options.deleteFriendNotification) !== null && _t !== void 0 ? _t : null;
+        this.logSetting = (_u = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _u !== void 0 ? _u : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -84,6 +86,9 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.transactionSettingV2 != null) {
             properties["TransactionSettingV2"] = (_b = this.transactionSettingV2) === null || _b === void 0 ? void 0 : _b.properties();
+        }
+        if (this.enableBlackListRestriction != null) {
+            properties["EnableBlackListRestriction"] = this.enableBlackListRestriction;
         }
         if (this.followScript != null) {
             properties["FollowScript"] = (_c = this.followScript) === null || _c === void 0 ? void 0 : _c.properties();
