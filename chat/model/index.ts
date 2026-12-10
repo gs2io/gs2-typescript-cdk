@@ -20,6 +20,8 @@ import { CategoryModelOptions } from "./options/CategoryModelOptions";
 import { CategoryModelRejectAccessTokenPost } from "./enums/CategoryModelRejectAccessTokenPost";
 import NotificationType from "./NotificationType";
 import { NotificationTypeOptions } from "./options/NotificationTypeOptions";
+import TimeSpan from "./TimeSpan";
+import { TimeSpanOptions } from "./options/TimeSpanOptions";
 import MobileNotificationMessage from "./MobileNotificationMessage";
 import { MobileNotificationMessageOptions } from "./options/MobileNotificationMessageOptions";
 import TransactionSettingV2 from "./TransactionSettingV2";
@@ -34,6 +36,8 @@ export {
     CategoryModelRejectAccessTokenPost,
     NotificationType,
     NotificationTypeOptions,
+    TimeSpan,
+    TimeSpanOptions,
     MobileNotificationMessage,
     MobileNotificationMessageOptions,
     TransactionSettingV2,
