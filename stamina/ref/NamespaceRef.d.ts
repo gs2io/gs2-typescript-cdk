@@ -1,5 +1,6 @@
 import StaminaModelRef from "./StaminaModelRef";
 import RecoverStaminaByUserId from "../stampSheet/RecoverStaminaByUserId";
+import RecoverStaminaByRateByUserId from "../stampSheet/RecoverStaminaByRateByUserId";
 import RaiseMaxValueByUserId from "../stampSheet/RaiseMaxValueByUserId";
 import SetMaxValueByUserId from "../stampSheet/SetMaxValueByUserId";
 import SetRecoverIntervalByUserId from "../stampSheet/SetRecoverIntervalByUserId";
@@ -17,6 +18,7 @@ export default class NamespaceRef {
     constructor(namespaceName: string);
     staminaModel(staminaName: string): StaminaModelRef;
     recoverStamina(staminaName: string, recoverValue: number, ignoreBuff?: boolean | null, userId?: string): RecoverStaminaByUserId;
+    recoverStaminaByRate(staminaName: string, recoverRate: number, userId?: string): RecoverStaminaByRateByUserId;
     raiseMaxValue(staminaName: string, raiseValue: number, userId?: string): RaiseMaxValueByUserId;
     setMaxValue(staminaName: string, maxValue: number, userId?: string): SetMaxValueByUserId;
     setRecoverInterval(staminaName: string, recoverIntervalMinutes: number, userId?: string): SetRecoverIntervalByUserId;

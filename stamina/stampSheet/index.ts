@@ -14,6 +14,7 @@
  * permissions and limitations under the License.
  */
 import RecoverStaminaByUserId from "./RecoverStaminaByUserId";
+import RecoverStaminaByRateByUserId from "./RecoverStaminaByRateByUserId";
 import RaiseMaxValueByUserId from "./RaiseMaxValueByUserId";
 import SetMaxValueByUserId from "./SetMaxValueByUserId";
 import SetRecoverIntervalByUserId from "./SetRecoverIntervalByUserId";
@@ -28,6 +29,7 @@ import VerifyStaminaOverflowValueByUserId from "./VerifyStaminaOverflowValueByUs
 
 export {
     RecoverStaminaByUserId,
+    RecoverStaminaByRateByUserId,
     RaiseMaxValueByUserId,
     SetMaxValueByUserId,
     SetRecoverIntervalByUserId,

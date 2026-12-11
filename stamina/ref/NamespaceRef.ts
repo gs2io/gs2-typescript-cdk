@@ -17,6 +17,7 @@
 import {GetAttr, Join} from "../../core/func";
 import StaminaModelRef from "./StaminaModelRef";
 import RecoverStaminaByUserId from "../stampSheet/RecoverStaminaByUserId";
+import RecoverStaminaByRateByUserId from "../stampSheet/RecoverStaminaByRateByUserId";
 import RaiseMaxValueByUserId from "../stampSheet/RaiseMaxValueByUserId";
 import SetMaxValueByUserId from "../stampSheet/SetMaxValueByUserId";
 import SetRecoverIntervalByUserId from "../stampSheet/SetRecoverIntervalByUserId";
@@ -59,6 +60,19 @@ export default class NamespaceRef {
             staminaName,
             recoverValue,
             ignoreBuff,
+            userId,
+        );
+    }
+
+    public recoverStaminaByRate(
+        staminaName: string,
+        recoverRate: number,
+        userId: string = "#{userId}",
+    ): RecoverStaminaByRateByUserId {
+        return new RecoverStaminaByRateByUserId(
+            this.namespaceName,
+            staminaName,
+            recoverRate,
             userId,
         );
     }

@@ -1,4 +1,5 @@
 import RecoverStaminaByUserId from "./RecoverStaminaByUserId";
+import RecoverStaminaByRateByUserId from "./RecoverStaminaByRateByUserId";
 import RaiseMaxValueByUserId from "./RaiseMaxValueByUserId";
 import SetMaxValueByUserId from "./SetMaxValueByUserId";
 import SetRecoverIntervalByUserId from "./SetRecoverIntervalByUserId";
@@ -10,4 +11,4 @@ import VerifyStaminaMaxValueByUserId from "./VerifyStaminaMaxValueByUserId";
 import VerifyStaminaRecoverIntervalMinutesByUserId from "./VerifyStaminaRecoverIntervalMinutesByUserId";
 import VerifyStaminaRecoverValueByUserId from "./VerifyStaminaRecoverValueByUserId";
 import VerifyStaminaOverflowValueByUserId from "./VerifyStaminaOverflowValueByUserId";
-export { RecoverStaminaByUserId, RaiseMaxValueByUserId, SetMaxValueByUserId, SetRecoverIntervalByUserId, SetRecoverValueByUserId, DecreaseMaxValueByUserId, ConsumeStaminaByUserId, VerifyStaminaValueByUserId, VerifyStaminaMaxValueByUserId, VerifyStaminaRecoverIntervalMinutesByUserId, VerifyStaminaRecoverValueByUserId, VerifyStaminaOverflowValueByUserId, };
+export { RecoverStaminaByUserId, RecoverStaminaByRateByUserId, RaiseMaxValueByUserId, SetMaxValueByUserId, SetRecoverIntervalByUserId, SetRecoverValueByUserId, DecreaseMaxValueByUserId, ConsumeStaminaByUserId, VerifyStaminaValueByUserId, VerifyStaminaMaxValueByUserId, VerifyStaminaRecoverIntervalMinutesByUserId, VerifyStaminaRecoverValueByUserId, VerifyStaminaOverflowValueByUserId, };

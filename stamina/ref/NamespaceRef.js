@@ -19,6 +19,7 @@ const tslib_1 = require("tslib");
 const func_1 = require("../../core/func");
 const StaminaModelRef_1 = tslib_1.__importDefault(require("./StaminaModelRef"));
 const RecoverStaminaByUserId_1 = tslib_1.__importDefault(require("../stampSheet/RecoverStaminaByUserId"));
+const RecoverStaminaByRateByUserId_1 = tslib_1.__importDefault(require("../stampSheet/RecoverStaminaByRateByUserId"));
 const RaiseMaxValueByUserId_1 = tslib_1.__importDefault(require("../stampSheet/RaiseMaxValueByUserId"));
 const SetMaxValueByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SetMaxValueByUserId"));
 const SetRecoverIntervalByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SetRecoverIntervalByUserId"));
@@ -39,6 +40,9 @@ class NamespaceRef {
     }
     recoverStamina(staminaName, recoverValue, ignoreBuff = null, userId = "#{userId}") {
         return new RecoverStaminaByUserId_1.default(this.namespaceName, staminaName, recoverValue, ignoreBuff, userId);
+    }
+    recoverStaminaByRate(staminaName, recoverRate, userId = "#{userId}") {
+        return new RecoverStaminaByRateByUserId_1.default(this.namespaceName, staminaName, recoverRate, userId);
     }
     raiseMaxValue(staminaName, raiseValue, userId = "#{userId}") {
         return new RaiseMaxValueByUserId_1.default(this.namespaceName, staminaName, raiseValue, userId);

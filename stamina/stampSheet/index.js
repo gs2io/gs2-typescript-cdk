@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.VerifyStaminaOverflowValueByUserId = exports.VerifyStaminaRecoverValueByUserId = exports.VerifyStaminaRecoverIntervalMinutesByUserId = exports.VerifyStaminaMaxValueByUserId = exports.VerifyStaminaValueByUserId = exports.ConsumeStaminaByUserId = exports.DecreaseMaxValueByUserId = exports.SetRecoverValueByUserId = exports.SetRecoverIntervalByUserId = exports.SetMaxValueByUserId = exports.RaiseMaxValueByUserId = exports.RecoverStaminaByUserId = void 0;
+exports.VerifyStaminaOverflowValueByUserId = exports.VerifyStaminaRecoverValueByUserId = exports.VerifyStaminaRecoverIntervalMinutesByUserId = exports.VerifyStaminaMaxValueByUserId = exports.VerifyStaminaValueByUserId = exports.ConsumeStaminaByUserId = exports.DecreaseMaxValueByUserId = exports.SetRecoverValueByUserId = exports.SetRecoverIntervalByUserId = exports.SetMaxValueByUserId = exports.RaiseMaxValueByUserId = exports.RecoverStaminaByRateByUserId = exports.RecoverStaminaByUserId = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -19,6 +19,8 @@ const tslib_1 = require("tslib");
  */
 const RecoverStaminaByUserId_1 = tslib_1.__importDefault(require("./RecoverStaminaByUserId"));
 exports.RecoverStaminaByUserId = RecoverStaminaByUserId_1.default;
+const RecoverStaminaByRateByUserId_1 = tslib_1.__importDefault(require("./RecoverStaminaByRateByUserId"));
+exports.RecoverStaminaByRateByUserId = RecoverStaminaByRateByUserId_1.default;
 const RaiseMaxValueByUserId_1 = tslib_1.__importDefault(require("./RaiseMaxValueByUserId"));
 exports.RaiseMaxValueByUserId = RaiseMaxValueByUserId_1.default;
 const SetMaxValueByUserId_1 = tslib_1.__importDefault(require("./SetMaxValueByUserId"));
