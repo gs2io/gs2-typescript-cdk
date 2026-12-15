@@ -26,6 +26,7 @@ import AddLevelSyncCapacityByUserId from "../stampSheet/AddLevelSyncCapacityByUs
 import SetLevelSyncCapacityByUserId from "../stampSheet/SetLevelSyncCapacityByUserId";
 import SubExperienceByUserId from "../stampSheet/SubExperienceByUserId";
 import SubRankCapByUserId from "../stampSheet/SubRankCapByUserId";
+import DeleteStatusByUserId from "../stampSheet/DeleteStatusByUserId";
 import SubLevelSyncCapacityByUserId from "../stampSheet/SubLevelSyncCapacityByUserId";
 import VerifyRankByUserId from "../stampSheet/VerifyRankByUserId";
 import { StatusVerifyType } from "../stampSheet/enums/StatusVerifyType";
@@ -188,6 +189,19 @@ export default class NamespaceRef {
             experienceName,
             propertyId,
             rankCapValue,
+            userId,
+        );
+    }
+
+    public deleteStatus(
+        experienceName: string,
+        propertyId: string,
+        userId: string = "#{userId}",
+    ): DeleteStatusByUserId {
+        return new DeleteStatusByUserId(
+            this.namespaceName,
+            experienceName,
+            propertyId,
             userId,
         );
     }

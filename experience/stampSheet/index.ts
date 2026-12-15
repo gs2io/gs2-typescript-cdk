@@ -22,6 +22,7 @@ import AddLevelSyncCapacityByUserId from "./AddLevelSyncCapacityByUserId";
 import SetLevelSyncCapacityByUserId from "./SetLevelSyncCapacityByUserId";
 import SubExperienceByUserId from "./SubExperienceByUserId";
 import SubRankCapByUserId from "./SubRankCapByUserId";
+import DeleteStatusByUserId from "./DeleteStatusByUserId";
 import SubLevelSyncCapacityByUserId from "./SubLevelSyncCapacityByUserId";
 import VerifyRankByUserId from "./VerifyRankByUserId";
 import VerifyRankCapByUserId from "./VerifyRankCapByUserId";
@@ -36,6 +37,7 @@ export {
     SetLevelSyncCapacityByUserId,
     SubExperienceByUserId,
     SubRankCapByUserId,
+    DeleteStatusByUserId,
     SubLevelSyncCapacityByUserId,
     VerifyRankByUserId,
     VerifyRankCapByUserId,

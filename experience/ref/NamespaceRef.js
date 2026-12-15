@@ -27,6 +27,7 @@ const AddLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("../stamp
 const SetLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SetLevelSyncCapacityByUserId"));
 const SubExperienceByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SubExperienceByUserId"));
 const SubRankCapByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SubRankCapByUserId"));
+const DeleteStatusByUserId_1 = tslib_1.__importDefault(require("../stampSheet/DeleteStatusByUserId"));
 const SubLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("../stampSheet/SubLevelSyncCapacityByUserId"));
 const VerifyRankByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyRankByUserId"));
 const VerifyRankCapByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyRankCapByUserId"));
@@ -63,6 +64,9 @@ class NamespaceRef {
     }
     subRankCap(experienceName, propertyId, rankCapValue, userId = "#{userId}") {
         return new SubRankCapByUserId_1.default(this.namespaceName, experienceName, propertyId, rankCapValue, userId);
+    }
+    deleteStatus(experienceName, propertyId, userId = "#{userId}") {
+        return new DeleteStatusByUserId_1.default(this.namespaceName, experienceName, propertyId, userId);
     }
     subLevelSyncCapacity(experienceName, capacity, userId = "#{userId}") {
         return new SubLevelSyncCapacityByUserId_1.default(this.namespaceName, experienceName, capacity, userId);

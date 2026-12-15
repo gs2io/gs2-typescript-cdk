@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.VerifyRankCapByUserId = exports.VerifyRankByUserId = exports.SubLevelSyncCapacityByUserId = exports.SubRankCapByUserId = exports.SubExperienceByUserId = exports.SetLevelSyncCapacityByUserId = exports.AddLevelSyncCapacityByUserId = exports.MultiplyAcquireActionsByUserId = exports.SetRankCapByUserId = exports.AddRankCapByUserId = exports.SetExperienceByUserId = exports.AddExperienceByUserId = void 0;
+exports.VerifyRankCapByUserId = exports.VerifyRankByUserId = exports.SubLevelSyncCapacityByUserId = exports.DeleteStatusByUserId = exports.SubRankCapByUserId = exports.SubExperienceByUserId = exports.SetLevelSyncCapacityByUserId = exports.AddLevelSyncCapacityByUserId = exports.MultiplyAcquireActionsByUserId = exports.SetRankCapByUserId = exports.AddRankCapByUserId = exports.SetExperienceByUserId = exports.AddExperienceByUserId = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -35,6 +35,8 @@ const SubExperienceByUserId_1 = tslib_1.__importDefault(require("./SubExperience
 exports.SubExperienceByUserId = SubExperienceByUserId_1.default;
 const SubRankCapByUserId_1 = tslib_1.__importDefault(require("./SubRankCapByUserId"));
 exports.SubRankCapByUserId = SubRankCapByUserId_1.default;
+const DeleteStatusByUserId_1 = tslib_1.__importDefault(require("./DeleteStatusByUserId"));
+exports.DeleteStatusByUserId = DeleteStatusByUserId_1.default;
 const SubLevelSyncCapacityByUserId_1 = tslib_1.__importDefault(require("./SubLevelSyncCapacityByUserId"));
 exports.SubLevelSyncCapacityByUserId = SubLevelSyncCapacityByUserId_1.default;
 const VerifyRankByUserId_1 = tslib_1.__importDefault(require("./VerifyRankByUserId"));

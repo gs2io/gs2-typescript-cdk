@@ -9,6 +9,7 @@ import AddLevelSyncCapacityByUserId from "../stampSheet/AddLevelSyncCapacityByUs
 import SetLevelSyncCapacityByUserId from "../stampSheet/SetLevelSyncCapacityByUserId";
 import SubExperienceByUserId from "../stampSheet/SubExperienceByUserId";
 import SubRankCapByUserId from "../stampSheet/SubRankCapByUserId";
+import DeleteStatusByUserId from "../stampSheet/DeleteStatusByUserId";
 import SubLevelSyncCapacityByUserId from "../stampSheet/SubLevelSyncCapacityByUserId";
 import VerifyRankByUserId from "../stampSheet/VerifyRankByUserId";
 import { StatusVerifyType } from "../stampSheet/enums/StatusVerifyType";
@@ -26,6 +27,7 @@ export default class NamespaceRef {
     setLevelSyncCapacity(experienceName: string, capacity: number, userId?: string): SetLevelSyncCapacityByUserId;
     subExperience(experienceName: string, propertyId: string, experienceValue?: number | null, ignoreBuff?: boolean | null, userId?: string): SubExperienceByUserId;
     subRankCap(experienceName: string, propertyId: string, rankCapValue: number, userId?: string): SubRankCapByUserId;
+    deleteStatus(experienceName: string, propertyId: string, userId?: string): DeleteStatusByUserId;
     subLevelSyncCapacity(experienceName: string, capacity: number, userId?: string): SubLevelSyncCapacityByUserId;
     verifyRank(experienceName: string, verifyType: StatusVerifyType, propertyId: string, rankValue?: number | null, multiplyValueSpecifyingQuantity?: boolean | null, useEffectiveRank?: boolean | null, userId?: string): VerifyRankByUserId;
     verifyRankCap(experienceName: string, verifyType: StatusVerifyType, propertyId: string, rankCapValue: number, multiplyValueSpecifyingQuantity?: boolean | null, userId?: string): VerifyRankCapByUserId;
