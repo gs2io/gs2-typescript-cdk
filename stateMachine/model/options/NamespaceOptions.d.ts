@@ -13,5 +13,6 @@ export interface NamespaceOptions {
     passScript?: ScriptSetting | null;
     errorScript?: ScriptSetting | null;
     lowestStateMachineVersion?: number | null;
+    allowDeleteStatus?: boolean | null;
     logSetting?: LogSetting | null;
 }
