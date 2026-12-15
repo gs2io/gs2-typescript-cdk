@@ -1,0 +1,2 @@
+export interface LockoutSettingOptions {
+}

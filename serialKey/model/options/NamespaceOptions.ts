@@ -13,12 +13,14 @@
  * express or implied. See the License for the specific language governing
  * permissions and limitations under the License.
  */
+import LockoutSetting from "../LockoutSetting";
 import TransactionSetting from "../../../core/model/TransactionSetting";
 import TransactionSettingV2 from "../TransactionSettingV2";
 import LogSetting from "../../../core/model/LogSetting";
 
 export interface NamespaceOptions {
     description?: string|null;
+    lockoutSetting?: LockoutSetting|null;
     /** @deprecated */
     transactionSetting?: TransactionSetting|null;
     transactionSettingV2?: TransactionSettingV2|null;

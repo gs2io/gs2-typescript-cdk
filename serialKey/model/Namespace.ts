@@ -16,6 +16,7 @@
 
 import {CdkResource, Stack} from "../../core/model";
 import {GetAttr} from "../../core/func";
+import LockoutSetting from "./LockoutSetting";
 import TransactionSetting from "../../core/model/TransactionSetting";
 import TransactionSettingV2 from "./TransactionSettingV2";
 import LogSetting from "../../core/model/LogSetting";
@@ -30,6 +31,7 @@ export default class Namespace extends CdkResource {
     private readonly stack: Stack;
     private readonly name: string;
     private readonly description: string|null = null;
+    private readonly lockoutSetting: LockoutSetting|null = null;
     /** @deprecated */
     private readonly transactionSetting: TransactionSetting|null = null;
     private readonly transactionSettingV2: TransactionSettingV2|null = null;
@@ -47,6 +49,7 @@ export default class Namespace extends CdkResource {
         this.stack = stack;
         this.name = name;
         this.description = options?.description ?? null;
+        this.lockoutSetting = options?.lockoutSetting ?? null;
         this.transactionSetting = options?.transactionSetting ?? null;
         this.transactionSettingV2 = options?.transactionSettingV2 ?? null;
         this.logSetting = options?.logSetting ?? null;
@@ -75,6 +78,10 @@ export default class Namespace extends CdkResource {
         }
         if (this.description != null) {
             properties["Description"] = this.description;
+        }
+        if (this.lockoutSetting != null) {
+            properties["LockoutSetting"] = this.lockoutSetting?.properties(
+            );
         }
         if (this.transactionSetting != null) {
             properties["TransactionSetting"] = this.transactionSetting?.properties(

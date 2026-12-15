@@ -20,6 +20,8 @@ import { IssueJobOptions } from "./options/IssueJobOptions";
 import { IssueJobStatus } from "./enums/IssueJobStatus";
 import CampaignModel from "./CampaignModel";
 import { CampaignModelOptions } from "./options/CampaignModelOptions";
+import LockoutSetting from "./LockoutSetting";
+import { LockoutSettingOptions } from "./options/LockoutSettingOptions";
 import TransactionSettingV2 from "./TransactionSettingV2";
 import { TransactionSettingV2Options } from "./options/TransactionSettingV2Options";
 import CurrentMasterData from "./CurrentMasterData";
@@ -32,6 +34,8 @@ export {
     IssueJobStatus,
     CampaignModel,
     CampaignModelOptions,
+    LockoutSetting,
+    LockoutSettingOptions,
     TransactionSettingV2,
     TransactionSettingV2Options,
     CurrentMasterData,
