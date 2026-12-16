@@ -7,6 +7,10 @@ import { BatchRequestPayloadOptions } from "./options/BatchRequestPayloadOptions
 import { BatchRequestPayloadService } from "./enums/BatchRequestPayloadService";
 import BatchResultPayload from "./BatchResultPayload";
 import { BatchResultPayloadOptions } from "./options/BatchResultPayloadOptions";
+import MasterDataEntry from "./MasterDataEntry";
+import { MasterDataEntryOptions } from "./options/MasterDataEntryOptions";
+import MasterDataTarget from "./MasterDataTarget";
+import { MasterDataTargetOptions } from "./options/MasterDataTargetOptions";
 import AcquireActionResult from "./AcquireActionResult";
 import { AcquireActionResultOptions } from "./options/AcquireActionResultOptions";
 import ConsumeActionResult from "./ConsumeActionResult";
@@ -20,4 +24,4 @@ import { TransactionSettingV2Options } from "./options/TransactionSettingV2Optio
 import MobileNotificationMessage from "./MobileNotificationMessage";
 import { MobileNotificationMessageOptions } from "./options/MobileNotificationMessageOptions";
 import CurrentMasterData from "./CurrentMasterData";
-export { Namespace, NamespaceOptions, DistributorModel, DistributorModelOptions, BatchRequestPayload, BatchRequestPayloadOptions, BatchRequestPayloadService, BatchResultPayload, BatchResultPayloadOptions, AcquireActionResult, AcquireActionResultOptions, ConsumeActionResult, ConsumeActionResultOptions, VerifyActionResult, VerifyActionResultOptions, DistributeResource, DistributeResourceOptions, TransactionSettingV2, TransactionSettingV2Options, MobileNotificationMessage, MobileNotificationMessageOptions, CurrentMasterData, };
+export { Namespace, NamespaceOptions, DistributorModel, DistributorModelOptions, BatchRequestPayload, BatchRequestPayloadOptions, BatchRequestPayloadService, BatchResultPayload, BatchResultPayloadOptions, MasterDataEntry, MasterDataEntryOptions, MasterDataTarget, MasterDataTargetOptions, AcquireActionResult, AcquireActionResultOptions, ConsumeActionResult, ConsumeActionResultOptions, VerifyActionResult, VerifyActionResultOptions, DistributeResource, DistributeResourceOptions, TransactionSettingV2, TransactionSettingV2Options, MobileNotificationMessage, MobileNotificationMessageOptions, CurrentMasterData, };

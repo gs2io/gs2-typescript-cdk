@@ -22,6 +22,10 @@ import { BatchRequestPayloadOptions } from "./options/BatchRequestPayloadOptions
 import { BatchRequestPayloadService } from "./enums/BatchRequestPayloadService";
 import BatchResultPayload from "./BatchResultPayload";
 import { BatchResultPayloadOptions } from "./options/BatchResultPayloadOptions";
+import MasterDataEntry from "./MasterDataEntry";
+import { MasterDataEntryOptions } from "./options/MasterDataEntryOptions";
+import MasterDataTarget from "./MasterDataTarget";
+import { MasterDataTargetOptions } from "./options/MasterDataTargetOptions";
 import AcquireActionResult from "./AcquireActionResult";
 import { AcquireActionResultOptions } from "./options/AcquireActionResultOptions";
 import ConsumeActionResult from "./ConsumeActionResult";
@@ -46,6 +50,10 @@ export {
     BatchRequestPayloadService,
     BatchResultPayload,
     BatchResultPayloadOptions,
+    MasterDataEntry,
+    MasterDataEntryOptions,
+    MasterDataTarget,
+    MasterDataTargetOptions,
     AcquireActionResult,
     AcquireActionResultOptions,
     ConsumeActionResult,
