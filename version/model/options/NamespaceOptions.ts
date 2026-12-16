@@ -23,6 +23,8 @@ export interface NamespaceOptions {
     /** @deprecated */
     transactionSetting?: TransactionSetting|null;
     transactionSettingV2?: TransactionSettingV2|null;
+    enforceOnAllRequests?: boolean|null;
+    enforcementExemptSecurityPolicyId?: string|null;
     acceptVersionScript?: ScriptSetting|null;
     checkVersionTriggerScriptId?: string|null;
     logSetting?: LogSetting|null;

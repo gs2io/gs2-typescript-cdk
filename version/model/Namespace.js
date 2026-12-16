@@ -22,12 +22,14 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, assumeUserId, options = null) {
-        var _a, _b, _c, _d, _e, _f;
+        var _a, _b, _c, _d, _e, _f, _g, _h;
         super("Version_Namespace_" + name);
         this.description = null;
         /** @deprecated */
         this.transactionSetting = null;
         this.transactionSettingV2 = null;
+        this.enforceOnAllRequests = null;
+        this.enforcementExemptSecurityPolicyId = null;
         this.acceptVersionScript = null;
         this.checkVersionTriggerScriptId = null;
         this.logSetting = null;
@@ -37,9 +39,11 @@ class Namespace extends model_1.CdkResource {
         this.description = (_a = options === null || options === void 0 ? void 0 : options.description) !== null && _a !== void 0 ? _a : null;
         this.transactionSetting = (_b = options === null || options === void 0 ? void 0 : options.transactionSetting) !== null && _b !== void 0 ? _b : null;
         this.transactionSettingV2 = (_c = options === null || options === void 0 ? void 0 : options.transactionSettingV2) !== null && _c !== void 0 ? _c : null;
-        this.acceptVersionScript = (_d = options === null || options === void 0 ? void 0 : options.acceptVersionScript) !== null && _d !== void 0 ? _d : null;
-        this.checkVersionTriggerScriptId = (_e = options === null || options === void 0 ? void 0 : options.checkVersionTriggerScriptId) !== null && _e !== void 0 ? _e : null;
-        this.logSetting = (_f = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _f !== void 0 ? _f : null;
+        this.enforceOnAllRequests = (_d = options === null || options === void 0 ? void 0 : options.enforceOnAllRequests) !== null && _d !== void 0 ? _d : null;
+        this.enforcementExemptSecurityPolicyId = (_e = options === null || options === void 0 ? void 0 : options.enforcementExemptSecurityPolicyId) !== null && _e !== void 0 ? _e : null;
+        this.acceptVersionScript = (_f = options === null || options === void 0 ? void 0 : options.acceptVersionScript) !== null && _f !== void 0 ? _f : null;
+        this.checkVersionTriggerScriptId = (_g = options === null || options === void 0 ? void 0 : options.checkVersionTriggerScriptId) !== null && _g !== void 0 ? _g : null;
+        this.logSetting = (_h = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _h !== void 0 ? _h : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -65,6 +69,12 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.assumeUserId != null) {
             properties["AssumeUserId"] = this.assumeUserId;
+        }
+        if (this.enforceOnAllRequests != null) {
+            properties["EnforceOnAllRequests"] = this.enforceOnAllRequests;
+        }
+        if (this.enforcementExemptSecurityPolicyId != null) {
+            properties["EnforcementExemptSecurityPolicyId"] = this.enforcementExemptSecurityPolicyId;
         }
         if (this.acceptVersionScript != null) {
             properties["AcceptVersionScript"] = (_c = this.acceptVersionScript) === null || _c === void 0 ? void 0 : _c.properties();
