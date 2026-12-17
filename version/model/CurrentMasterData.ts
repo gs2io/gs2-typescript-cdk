@@ -15,16 +15,19 @@
  */
 import {CdkResource, Stack} from "../../core/model";
 import VersionModel from "./VersionModel";
+import MaintenanceModel from "./MaintenanceModel";
 
 export default class CurrentMasterData extends CdkResource {
     private readonly version: string= "2019-10-09";
     private readonly namespaceName: string;
     private readonly versionModels: VersionModel[];
+    private readonly maintenanceModels: MaintenanceModel[];
 
     public constructor(
         stack: Stack,
         namespaceName: string,
         versionModels: VersionModel[],
+        maintenanceModels: MaintenanceModel[],
     ) {
         super(
             "Version_CurrentVersionMaster_" + namespaceName
@@ -32,6 +35,7 @@ export default class CurrentMasterData extends CdkResource {
 
         this.namespaceName = namespaceName;
         this.versionModels = versionModels;
+        this.maintenanceModels = maintenanceModels;
         stack.addResource(
             this,
         );
@@ -55,6 +59,10 @@ export default class CurrentMasterData extends CdkResource {
         settings["version"] = this.version
         if (this.versionModels != null) {
             settings["versionModels"] = this.versionModels.map(v => v.properties(
+                ));
+        }
+        if (this.maintenanceModels != null) {
+            settings["maintenanceModels"] = this.maintenanceModels.map(v => v.properties(
                 ));
         }
 

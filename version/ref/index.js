@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.MasterDataVersionRef = exports.VersionModelRef = exports.NamespaceRef = void 0;
+exports.MasterDataVersionRef = exports.MaintenanceModelRef = exports.VersionModelRef = exports.NamespaceRef = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -21,6 +21,8 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("./NamespaceRef"));
 exports.NamespaceRef = NamespaceRef_1.default;
 const VersionModelRef_1 = tslib_1.__importDefault(require("./VersionModelRef"));
 exports.VersionModelRef = VersionModelRef_1.default;
+const MaintenanceModelRef_1 = tslib_1.__importDefault(require("./MaintenanceModelRef"));
+exports.MaintenanceModelRef = MaintenanceModelRef_1.default;
 const MasterDataVersionRef_1 = tslib_1.__importDefault(require("./MasterDataVersionRef"));
 exports.MasterDataVersionRef = MasterDataVersionRef_1.default;
 //# sourceMappingURL=index.js.map

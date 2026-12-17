@@ -1,10 +1,12 @@
 import { CdkResource, Stack } from "../../core/model";
 import VersionModel from "./VersionModel";
+import MaintenanceModel from "./MaintenanceModel";
 export default class CurrentMasterData extends CdkResource {
     private readonly version;
     private readonly namespaceName;
     private readonly versionModels;
-    constructor(stack: Stack, namespaceName: string, versionModels: VersionModel[]);
+    private readonly maintenanceModels;
+    constructor(stack: Stack, namespaceName: string, versionModels: VersionModel[], maintenanceModels: MaintenanceModel[]);
     alternateKeys(): string;
     resourceType(): string;
     properties(): {

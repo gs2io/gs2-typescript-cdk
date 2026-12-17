@@ -24,6 +24,7 @@ import LogSetting from "../../core/model/LogSetting";
 import NamespaceRef from "../ref/NamespaceRef";
 import CurrentMasterData from "./CurrentMasterData";
 import VersionModel from "./VersionModel";
+import MaintenanceModel from "./MaintenanceModel";
 
 import { NamespaceOptions } from "./options/NamespaceOptions";
 
@@ -138,11 +139,13 @@ export default class Namespace extends CdkResource {
 
     public masterData(
         versionModels: VersionModel[],
+        maintenanceModels: MaintenanceModel[],
     ): Namespace {
         new CurrentMasterData(
             this.stack,
             this.name,
             versionModels,
+            maintenanceModels,
         ).addDependsOn(
             this,
         );

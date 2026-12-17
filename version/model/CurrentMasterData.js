@@ -17,11 +17,12 @@ Object.defineProperty(exports, "__esModule", { value: true });
  */
 const model_1 = require("../../core/model");
 class CurrentMasterData extends model_1.CdkResource {
-    constructor(stack, namespaceName, versionModels) {
+    constructor(stack, namespaceName, versionModels, maintenanceModels) {
         super("Version_CurrentVersionMaster_" + namespaceName);
         this.version = "2019-10-09";
         this.namespaceName = namespaceName;
         this.versionModels = versionModels;
+        this.maintenanceModels = maintenanceModels;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -36,6 +37,9 @@ class CurrentMasterData extends model_1.CdkResource {
         settings["version"] = this.version;
         if (this.versionModels != null) {
             settings["versionModels"] = this.versionModels.map(v => v.properties());
+        }
+        if (this.maintenanceModels != null) {
+            settings["maintenanceModels"] = this.maintenanceModels.map(v => v.properties());
         }
         if (this.namespaceName != null) {
             properties["NamespaceName"] = this.namespaceName;

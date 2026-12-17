@@ -24,8 +24,12 @@ import { VersionModelTypeIsSimpleOptions } from "./options/VersionModelTypeIsSim
 import { VersionModelTypeIsScheduleOptions } from "./options/VersionModelTypeIsScheduleOptions"
 import { VersionModelScopeIsPassiveOptions } from "./options/VersionModelScopeIsPassiveOptions"
 import { VersionModelScopeIsActiveOptions } from "./options/VersionModelScopeIsActiveOptions"
+import MaintenanceModel from "./MaintenanceModel";
+import { MaintenanceModelOptions } from "./options/MaintenanceModelOptions";
 import Status from "./Status";
 import { StatusOptions } from "./options/StatusOptions";
+import Maintenance from "./Maintenance";
+import { MaintenanceOptions } from "./options/MaintenanceOptions";
 import TargetVersion from "./TargetVersion";
 import { TargetVersionOptions } from "./options/TargetVersionOptions";
 import SignTargetVersion from "./SignTargetVersion";
@@ -50,8 +54,12 @@ export {
     VersionModelTypeIsScheduleOptions,
     VersionModelScopeIsPassiveOptions,
     VersionModelScopeIsActiveOptions,
+    MaintenanceModel,
+    MaintenanceModelOptions,
     Status,
     StatusOptions,
+    Maintenance,
+    MaintenanceOptions,
     TargetVersion,
     TargetVersionOptions,
     SignTargetVersion,

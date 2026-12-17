@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.ScheduleVersion = exports.Version = exports.TransactionSettingV2 = exports.SignTargetVersion = exports.TargetVersion = exports.Status = exports.VersionModelApproveRequirement = exports.VersionModelType = exports.VersionModelScope = exports.VersionModel = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.ScheduleVersion = exports.Version = exports.TransactionSettingV2 = exports.SignTargetVersion = exports.TargetVersion = exports.Maintenance = exports.Status = exports.MaintenanceModel = exports.VersionModelApproveRequirement = exports.VersionModelType = exports.VersionModelScope = exports.VersionModel = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -27,8 +27,12 @@ const VersionModelType_1 = require("./enums/VersionModelType");
 Object.defineProperty(exports, "VersionModelType", { enumerable: true, get: function () { return VersionModelType_1.VersionModelType; } });
 const VersionModelApproveRequirement_1 = require("./enums/VersionModelApproveRequirement");
 Object.defineProperty(exports, "VersionModelApproveRequirement", { enumerable: true, get: function () { return VersionModelApproveRequirement_1.VersionModelApproveRequirement; } });
+const MaintenanceModel_1 = tslib_1.__importDefault(require("./MaintenanceModel"));
+exports.MaintenanceModel = MaintenanceModel_1.default;
 const Status_1 = tslib_1.__importDefault(require("./Status"));
 exports.Status = Status_1.default;
+const Maintenance_1 = tslib_1.__importDefault(require("./Maintenance"));
+exports.Maintenance = Maintenance_1.default;
 const TargetVersion_1 = tslib_1.__importDefault(require("./TargetVersion"));
 exports.TargetVersion = TargetVersion_1.default;
 const SignTargetVersion_1 = tslib_1.__importDefault(require("./SignTargetVersion"));

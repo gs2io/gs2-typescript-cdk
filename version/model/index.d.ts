@@ -9,8 +9,12 @@ import { VersionModelTypeIsSimpleOptions } from "./options/VersionModelTypeIsSim
 import { VersionModelTypeIsScheduleOptions } from "./options/VersionModelTypeIsScheduleOptions";
 import { VersionModelScopeIsPassiveOptions } from "./options/VersionModelScopeIsPassiveOptions";
 import { VersionModelScopeIsActiveOptions } from "./options/VersionModelScopeIsActiveOptions";
+import MaintenanceModel from "./MaintenanceModel";
+import { MaintenanceModelOptions } from "./options/MaintenanceModelOptions";
 import Status from "./Status";
 import { StatusOptions } from "./options/StatusOptions";
+import Maintenance from "./Maintenance";
+import { MaintenanceOptions } from "./options/MaintenanceOptions";
 import TargetVersion from "./TargetVersion";
 import { TargetVersionOptions } from "./options/TargetVersionOptions";
 import SignTargetVersion from "./SignTargetVersion";
@@ -22,4 +26,4 @@ import { VersionOptions } from "./options/VersionOptions";
 import ScheduleVersion from "./ScheduleVersion";
 import { ScheduleVersionOptions } from "./options/ScheduleVersionOptions";
 import CurrentMasterData from "./CurrentMasterData";
-export { Namespace, NamespaceOptions, VersionModel, VersionModelOptions, VersionModelScope, VersionModelType, VersionModelApproveRequirement, VersionModelTypeIsSimpleOptions, VersionModelTypeIsScheduleOptions, VersionModelScopeIsPassiveOptions, VersionModelScopeIsActiveOptions, Status, StatusOptions, TargetVersion, TargetVersionOptions, SignTargetVersion, SignTargetVersionOptions, TransactionSettingV2, TransactionSettingV2Options, Version, VersionOptions, ScheduleVersion, ScheduleVersionOptions, CurrentMasterData, };
+export { Namespace, NamespaceOptions, VersionModel, VersionModelOptions, VersionModelScope, VersionModelType, VersionModelApproveRequirement, VersionModelTypeIsSimpleOptions, VersionModelTypeIsScheduleOptions, VersionModelScopeIsPassiveOptions, VersionModelScopeIsActiveOptions, MaintenanceModel, MaintenanceModelOptions, Status, StatusOptions, Maintenance, MaintenanceOptions, TargetVersion, TargetVersionOptions, SignTargetVersion, SignTargetVersionOptions, TransactionSettingV2, TransactionSettingV2Options, Version, VersionOptions, ScheduleVersion, ScheduleVersionOptions, CurrentMasterData, };

@@ -16,6 +16,7 @@
 
 import {GetAttr, Join} from "../../core/func";
 import VersionModelRef from "./VersionModelRef";
+import MaintenanceModelRef from "./MaintenanceModelRef";
 
 export default class NamespaceRef {
     private readonly namespaceName: string;
@@ -32,6 +33,15 @@ export default class NamespaceRef {
         return new VersionModelRef(
             this.namespaceName,
             versionName,
+        );
+    }
+
+    public maintenanceModel(
+        maintenanceName: string,
+    ): MaintenanceModelRef {
+        return new MaintenanceModelRef(
+            this.namespaceName,
+            maintenanceName,
         );
     }
 

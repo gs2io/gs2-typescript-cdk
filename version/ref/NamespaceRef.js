@@ -18,12 +18,16 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const tslib_1 = require("tslib");
 const func_1 = require("../../core/func");
 const VersionModelRef_1 = tslib_1.__importDefault(require("./VersionModelRef"));
+const MaintenanceModelRef_1 = tslib_1.__importDefault(require("./MaintenanceModelRef"));
 class NamespaceRef {
     constructor(namespaceName) {
         this.namespaceName = namespaceName;
     }
     versionModel(versionName) {
         return new VersionModelRef_1.default(this.namespaceName, versionName);
+    }
+    maintenanceModel(maintenanceName) {
+        return new MaintenanceModelRef_1.default(this.namespaceName, maintenanceName);
     }
     grn() {
         return new func_1.Join(":", [

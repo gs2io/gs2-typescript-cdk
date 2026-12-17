@@ -93,8 +93,8 @@ class Namespace extends model_1.CdkResource {
     getAttrNamespaceId() {
         return new func_1.GetAttr(this, "Item.NamespaceId", null);
     }
-    masterData(versionModels) {
-        new CurrentMasterData_1.default(this.stack, this.name, versionModels).addDependsOn(this);
+    masterData(versionModels, maintenanceModels) {
+        new CurrentMasterData_1.default(this.stack, this.name, versionModels, maintenanceModels).addDependsOn(this);
         return this;
     }
 }
