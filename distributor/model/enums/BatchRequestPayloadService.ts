@@ -33,6 +33,7 @@ export const BatchRequestPayloadService = {
     FORMATION: "formation",
     FRIEND: "friend",
     GATEWAY: "gateway",
+    GLOBAL_COUNTER: "globalCounter",
     GRADE: "grade",
     GUARD: "guard",
     GUILD: "guild",

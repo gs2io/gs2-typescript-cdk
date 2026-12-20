@@ -16,6 +16,7 @@
 
 import {GetAttr, Join} from "../../core/func";
 import StartStateMachineByUserId from "../stampSheet/StartStateMachineByUserId";
+import DeleteStatusByUserId from "../stampSheet/DeleteStatusByUserId";
 
 export default class NamespaceRef {
     private readonly namespaceName: string;
@@ -35,6 +36,17 @@ export default class NamespaceRef {
             this.namespaceName,
             args,
             ttl,
+            userId,
+        );
+    }
+
+    public deleteStatus(
+        statusName: string,
+        userId: string = "#{userId}",
+    ): DeleteStatusByUserId {
+        return new DeleteStatusByUserId(
+            this.namespaceName,
+            statusName,
             userId,
         );
     }

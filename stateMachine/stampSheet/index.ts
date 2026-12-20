@@ -14,7 +14,9 @@
  * permissions and limitations under the License.
  */
 import StartStateMachineByUserId from "./StartStateMachineByUserId";
+import DeleteStatusByUserId from "./DeleteStatusByUserId";
 
 export {
     StartStateMachineByUserId,
+    DeleteStatusByUserId,
 }

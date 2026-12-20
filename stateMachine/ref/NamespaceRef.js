@@ -18,12 +18,16 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const tslib_1 = require("tslib");
 const func_1 = require("../../core/func");
 const StartStateMachineByUserId_1 = tslib_1.__importDefault(require("../stampSheet/StartStateMachineByUserId"));
+const DeleteStatusByUserId_1 = tslib_1.__importDefault(require("../stampSheet/DeleteStatusByUserId"));
 class NamespaceRef {
     constructor(namespaceName) {
         this.namespaceName = namespaceName;
     }
     startStateMachine(args = null, ttl = null, userId = "#{userId}") {
         return new StartStateMachineByUserId_1.default(this.namespaceName, args, ttl, userId);
+    }
+    deleteStatus(statusName, userId = "#{userId}") {
+        return new DeleteStatusByUserId_1.default(this.namespaceName, statusName, userId);
     }
     grn() {
         return new func_1.Join(":", [

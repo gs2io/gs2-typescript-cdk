@@ -15,6 +15,7 @@ export declare const BatchRequestPayloadService: {
     readonly FORMATION: "formation";
     readonly FRIEND: "friend";
     readonly GATEWAY: "gateway";
+    readonly GLOBAL_COUNTER: "globalCounter";
     readonly GRADE: "grade";
     readonly GUARD: "guard";
     readonly GUILD: "guild";
