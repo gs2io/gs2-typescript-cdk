@@ -13,6 +13,7 @@
  * express or implied. See the License for the specific language governing
  * permissions and limitations under the License.
  */
+import { AcquireAction } from "../../core/model";
 import TierModel from "./TierModel";
 import { SeasonModelOptions } from "./options/SeasonModelOptions";
 

@@ -2,13 +2,15 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 class TierModel {
     constructor(raiseRankBonus, entryFee, minimumChangePoint, maximumChangePoint, options = null) {
-        var _a;
+        var _a, _b;
         this.metadata = null;
+        this.rewardAcquireActions = null;
         this.raiseRankBonus = raiseRankBonus;
         this.entryFee = entryFee;
         this.minimumChangePoint = minimumChangePoint;
         this.maximumChangePoint = maximumChangePoint;
         this.metadata = (_a = options === null || options === void 0 ? void 0 : options.metadata) !== null && _a !== void 0 ? _a : null;
+        this.rewardAcquireActions = (_b = options === null || options === void 0 ? void 0 : options.rewardAcquireActions) !== null && _b !== void 0 ? _b : null;
     }
     properties() {
         let properties = {};
@@ -26,6 +28,9 @@ class TierModel {
         }
         if (this.maximumChangePoint != null) {
             properties["maximumChangePoint"] = this.maximumChangePoint;
+        }
+        if (this.rewardAcquireActions != null) {
+            properties["rewardAcquireActions"] = this.rewardAcquireActions.map(v => v.properties());
         }
         return properties;
     }

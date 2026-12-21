@@ -18,6 +18,7 @@ import {GetAttr, Join} from "../../core/func";
 import SeasonModelRef from "./SeasonModelRef";
 import MatchSessionRef from "./MatchSessionRef";
 import VoteRef from "./VoteRef";
+import MarkSeasonRewardReceivedByUserId from "../stampSheet/MarkSeasonRewardReceivedByUserId";
 
 export default class NamespaceRef {
     private readonly namespaceName: string;
@@ -34,6 +35,17 @@ export default class NamespaceRef {
         return new SeasonModelRef(
             this.namespaceName,
             seasonName,
+        );
+    }
+
+    public markSeasonRewardReceived(
+        seasonName: string,
+        userId: string = "#{userId}",
+    ): MarkSeasonRewardReceivedByUserId {
+        return new MarkSeasonRewardReceivedByUserId(
+            this.namespaceName,
+            seasonName,
+            userId,
         );
     }
 

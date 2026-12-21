@@ -13,6 +13,7 @@
  * express or implied. See the License for the specific language governing
  * permissions and limitations under the License.
  */
+import { AcquireAction } from "../../core/model";
 import { TierModelOptions } from "./options/TierModelOptions";
 
 export default class TierModel {
@@ -21,6 +22,7 @@ export default class TierModel {
     private readonly minimumChangePoint: number;
     private readonly maximumChangePoint: number;
     private readonly metadata: string|null = null;
+    private readonly rewardAcquireActions: AcquireAction[]|null = null;
 
     public constructor(
         raiseRankBonus: number,
@@ -34,6 +36,7 @@ export default class TierModel {
         this.minimumChangePoint = minimumChangePoint;
         this.maximumChangePoint = maximumChangePoint;
         this.metadata = options?.metadata ?? null;
+        this.rewardAcquireActions = options?.rewardAcquireActions ?? null;
     }
 
     public properties(
@@ -54,6 +57,10 @@ export default class TierModel {
         }
         if (this.maximumChangePoint != null) {
             properties["maximumChangePoint"] = this.maximumChangePoint;
+        }
+        if (this.rewardAcquireActions != null) {
+            properties["rewardAcquireActions"] = this.rewardAcquireActions.map(v => v.properties(
+                ));
         }
 
         return properties;

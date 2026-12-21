@@ -18,12 +18,16 @@ Object.defineProperty(exports, "__esModule", { value: true });
 const tslib_1 = require("tslib");
 const func_1 = require("../../core/func");
 const SeasonModelRef_1 = tslib_1.__importDefault(require("./SeasonModelRef"));
+const MarkSeasonRewardReceivedByUserId_1 = tslib_1.__importDefault(require("../stampSheet/MarkSeasonRewardReceivedByUserId"));
 class NamespaceRef {
     constructor(namespaceName) {
         this.namespaceName = namespaceName;
     }
     seasonModel(seasonName) {
         return new SeasonModelRef_1.default(this.namespaceName, seasonName);
+    }
+    markSeasonRewardReceived(seasonName, userId = "#{userId}") {
+        return new MarkSeasonRewardReceivedByUserId_1.default(this.namespaceName, seasonName, userId);
     }
     grn() {
         return new func_1.Join(":", [

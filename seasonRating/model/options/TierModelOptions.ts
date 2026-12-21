@@ -13,8 +13,10 @@
  * express or implied. See the License for the specific language governing
  * permissions and limitations under the License.
  */
+import { AcquireAction } from "../../../core/model";
 
 export interface TierModelOptions {
     metadata?: string|null;
+    rewardAcquireActions?: AcquireAction[]|null;
 }
 
