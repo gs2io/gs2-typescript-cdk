@@ -20,6 +20,7 @@ const func_1 = require("../../core/func");
 const CampaignModelRef_1 = tslib_1.__importDefault(require("./CampaignModelRef"));
 const RevertUseByUserId_1 = tslib_1.__importDefault(require("../stampSheet/RevertUseByUserId"));
 const IssueOnce_1 = tslib_1.__importDefault(require("../stampSheet/IssueOnce"));
+const AcquireCampaignRewardByUserId_1 = tslib_1.__importDefault(require("../stampSheet/AcquireCampaignRewardByUserId"));
 const UseByUserId_1 = tslib_1.__importDefault(require("../stampSheet/UseByUserId"));
 const VerifyCodeByUserId_1 = tslib_1.__importDefault(require("../stampSheet/VerifyCodeByUserId"));
 class NamespaceRef {
@@ -34,6 +35,9 @@ class NamespaceRef {
     }
     issueOnce(campaignModelName, metadata = null) {
         return new IssueOnce_1.default(this.namespaceName, campaignModelName, metadata);
+    }
+    acquireCampaignReward(code, userId = "#{userId}") {
+        return new AcquireCampaignRewardByUserId_1.default(this.namespaceName, code, userId);
     }
     use(code, userId = "#{userId}") {
         return new UseByUserId_1.default(this.namespaceName, code, userId);

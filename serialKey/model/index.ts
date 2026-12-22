@@ -18,6 +18,14 @@ import { NamespaceOptions } from "./options/NamespaceOptions";
 import IssueJob from "./IssueJob";
 import { IssueJobOptions } from "./options/IssueJobOptions";
 import { IssueJobStatus } from "./enums/IssueJobStatus";
+import VerifyActionResult from "./VerifyActionResult";
+import { VerifyActionResultOptions } from "./options/VerifyActionResultOptions";
+import ConsumeActionResult from "./ConsumeActionResult";
+import { ConsumeActionResultOptions } from "./options/ConsumeActionResultOptions";
+import AcquireActionResult from "./AcquireActionResult";
+import { AcquireActionResultOptions } from "./options/AcquireActionResultOptions";
+import TransactionResult from "./TransactionResult";
+import { TransactionResultOptions } from "./options/TransactionResultOptions";
 import CampaignModel from "./CampaignModel";
 import { CampaignModelOptions } from "./options/CampaignModelOptions";
 import LockoutSetting from "./LockoutSetting";
@@ -32,6 +40,14 @@ export {
     IssueJob,
     IssueJobOptions,
     IssueJobStatus,
+    VerifyActionResult,
+    VerifyActionResultOptions,
+    ConsumeActionResult,
+    ConsumeActionResultOptions,
+    AcquireActionResult,
+    AcquireActionResultOptions,
+    TransactionResult,
+    TransactionResultOptions,
     CampaignModel,
     CampaignModelOptions,
     LockoutSetting,

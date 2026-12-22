@@ -18,6 +18,7 @@ import {GetAttr, Join} from "../../core/func";
 import CampaignModelRef from "./CampaignModelRef";
 import RevertUseByUserId from "../stampSheet/RevertUseByUserId";
 import IssueOnce from "../stampSheet/IssueOnce";
+import AcquireCampaignRewardByUserId from "../stampSheet/AcquireCampaignRewardByUserId";
 import UseByUserId from "../stampSheet/UseByUserId";
 import VerifyCodeByUserId from "../stampSheet/VerifyCodeByUserId";
 import { SerialKeyVerifyType } from "../stampSheet/enums/SerialKeyVerifyType";
@@ -59,6 +60,17 @@ export default class NamespaceRef {
             this.namespaceName,
             campaignModelName,
             metadata,
+        );
+    }
+
+    public acquireCampaignReward(
+        code: string,
+        userId: string = "#{userId}",
+    ): AcquireCampaignRewardByUserId {
+        return new AcquireCampaignRewardByUserId(
+            this.namespaceName,
+            code,
+            userId,
         );
     }
 

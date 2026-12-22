@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.LockoutSetting = exports.CampaignModel = exports.IssueJobStatus = exports.IssueJob = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.LockoutSetting = exports.CampaignModel = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.IssueJobStatus = exports.IssueJob = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -23,6 +23,14 @@ const IssueJob_1 = tslib_1.__importDefault(require("./IssueJob"));
 exports.IssueJob = IssueJob_1.default;
 const IssueJobStatus_1 = require("./enums/IssueJobStatus");
 Object.defineProperty(exports, "IssueJobStatus", { enumerable: true, get: function () { return IssueJobStatus_1.IssueJobStatus; } });
+const VerifyActionResult_1 = tslib_1.__importDefault(require("./VerifyActionResult"));
+exports.VerifyActionResult = VerifyActionResult_1.default;
+const ConsumeActionResult_1 = tslib_1.__importDefault(require("./ConsumeActionResult"));
+exports.ConsumeActionResult = ConsumeActionResult_1.default;
+const AcquireActionResult_1 = tslib_1.__importDefault(require("./AcquireActionResult"));
+exports.AcquireActionResult = AcquireActionResult_1.default;
+const TransactionResult_1 = tslib_1.__importDefault(require("./TransactionResult"));
+exports.TransactionResult = TransactionResult_1.default;
 const CampaignModel_1 = tslib_1.__importDefault(require("./CampaignModel"));
 exports.CampaignModel = CampaignModel_1.default;
 const LockoutSetting_1 = tslib_1.__importDefault(require("./LockoutSetting"));

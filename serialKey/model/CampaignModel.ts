@@ -13,12 +13,14 @@
  * express or implied. See the License for the specific language governing
  * permissions and limitations under the License.
  */
+import { AcquireAction } from "../../core/model";
 import { CampaignModelOptions } from "./options/CampaignModelOptions";
 
 export default class CampaignModel {
     private readonly name: string;
     private readonly enableCampaignCode: boolean;
     private readonly metadata: string|null = null;
+    private readonly acquireActions: AcquireAction[]|null = null;
 
     public constructor(
         name: string,
@@ -28,6 +30,7 @@ export default class CampaignModel {
         this.name = name;
         this.enableCampaignCode = enableCampaignCode;
         this.metadata = options?.metadata ?? null;
+        this.acquireActions = options?.acquireActions ?? null;
     }
 
     public properties(
@@ -42,6 +45,10 @@ export default class CampaignModel {
         }
         if (this.enableCampaignCode != null) {
             properties["enableCampaignCode"] = this.enableCampaignCode;
+        }
+        if (this.acquireActions != null) {
+            properties["acquireActions"] = this.acquireActions.map(v => v.properties(
+                ));
         }
 
         return properties;
