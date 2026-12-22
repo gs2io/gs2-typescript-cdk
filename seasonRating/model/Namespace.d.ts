@@ -10,6 +10,7 @@ export default class Namespace extends CdkResource {
     /** @deprecated */
     private readonly transactionSetting;
     private readonly transactionSettingV2;
+    private readonly changeRatingNotification;
     private readonly logSetting;
     constructor(stack: Stack, name: string, options?: NamespaceOptions | null);
     alternateKeys(): string;
