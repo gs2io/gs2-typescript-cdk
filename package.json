@@ -1,6 +1,6 @@
 {
   "name": "gs2-cdk",
-  "version": "1.0.189",
+  "version": "1.0.190",
   "scripts": {
     "build": "tsc",
     "prepublishOnly": "npm run build"

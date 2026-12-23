@@ -22,19 +22,25 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b, _c, _d;
+        var _a, _b, _c, _d, _e, _f, _g;
         super("Ranking2_Namespace_" + name);
         this.description = null;
         /** @deprecated */
         this.transactionSetting = null;
         this.transactionSettingV2 = null;
+        this.putGlobalRankingScoreScript = null;
+        this.putClusterRankingScoreScript = null;
+        this.putSubscribeRankingScoreScript = null;
         this.logSetting = null;
         this.stack = stack;
         this.name = name;
         this.description = (_a = options === null || options === void 0 ? void 0 : options.description) !== null && _a !== void 0 ? _a : null;
         this.transactionSetting = (_b = options === null || options === void 0 ? void 0 : options.transactionSetting) !== null && _b !== void 0 ? _b : null;
         this.transactionSettingV2 = (_c = options === null || options === void 0 ? void 0 : options.transactionSettingV2) !== null && _c !== void 0 ? _c : null;
-        this.logSetting = (_d = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _d !== void 0 ? _d : null;
+        this.putGlobalRankingScoreScript = (_d = options === null || options === void 0 ? void 0 : options.putGlobalRankingScoreScript) !== null && _d !== void 0 ? _d : null;
+        this.putClusterRankingScoreScript = (_e = options === null || options === void 0 ? void 0 : options.putClusterRankingScoreScript) !== null && _e !== void 0 ? _e : null;
+        this.putSubscribeRankingScoreScript = (_f = options === null || options === void 0 ? void 0 : options.putSubscribeRankingScoreScript) !== null && _f !== void 0 ? _f : null;
+        this.logSetting = (_g = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _g !== void 0 ? _g : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -44,7 +50,7 @@ class Namespace extends model_1.CdkResource {
         return "GS2::Ranking2::Namespace";
     }
     properties() {
-        var _a, _b, _c;
+        var _a, _b, _c, _d, _e, _f;
         let properties = {};
         if (this.name != null) {
             properties["Name"] = this.name;
@@ -58,8 +64,17 @@ class Namespace extends model_1.CdkResource {
         if (this.transactionSettingV2 != null) {
             properties["TransactionSettingV2"] = (_b = this.transactionSettingV2) === null || _b === void 0 ? void 0 : _b.properties();
         }
+        if (this.putGlobalRankingScoreScript != null) {
+            properties["PutGlobalRankingScoreScript"] = (_c = this.putGlobalRankingScoreScript) === null || _c === void 0 ? void 0 : _c.properties();
+        }
+        if (this.putClusterRankingScoreScript != null) {
+            properties["PutClusterRankingScoreScript"] = (_d = this.putClusterRankingScoreScript) === null || _d === void 0 ? void 0 : _d.properties();
+        }
+        if (this.putSubscribeRankingScoreScript != null) {
+            properties["PutSubscribeRankingScoreScript"] = (_e = this.putSubscribeRankingScoreScript) === null || _e === void 0 ? void 0 : _e.properties();
+        }
         if (this.logSetting != null) {
-            properties["LogSetting"] = (_c = this.logSetting) === null || _c === void 0 ? void 0 : _c.properties();
+            properties["LogSetting"] = (_f = this.logSetting) === null || _f === void 0 ? void 0 : _f.properties();
         }
         return properties;
     }

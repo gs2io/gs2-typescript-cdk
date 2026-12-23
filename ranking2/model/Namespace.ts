@@ -18,6 +18,7 @@ import {CdkResource, Stack} from "../../core/model";
 import {GetAttr} from "../../core/func";
 import TransactionSetting from "../../core/model/TransactionSetting";
 import TransactionSettingV2 from "./TransactionSettingV2";
+import ScriptSetting from "../../core/model/ScriptSetting";
 import LogSetting from "../../core/model/LogSetting";
 
 import NamespaceRef from "../ref/NamespaceRef";
@@ -35,6 +36,9 @@ export default class Namespace extends CdkResource {
     /** @deprecated */
     private readonly transactionSetting: TransactionSetting|null = null;
     private readonly transactionSettingV2: TransactionSettingV2|null = null;
+    private readonly putGlobalRankingScoreScript: ScriptSetting|null = null;
+    private readonly putClusterRankingScoreScript: ScriptSetting|null = null;
+    private readonly putSubscribeRankingScoreScript: ScriptSetting|null = null;
     private readonly logSetting: LogSetting|null = null;
 
     public constructor(
@@ -51,6 +55,9 @@ export default class Namespace extends CdkResource {
         this.description = options?.description ?? null;
         this.transactionSetting = options?.transactionSetting ?? null;
         this.transactionSettingV2 = options?.transactionSettingV2 ?? null;
+        this.putGlobalRankingScoreScript = options?.putGlobalRankingScoreScript ?? null;
+        this.putClusterRankingScoreScript = options?.putClusterRankingScoreScript ?? null;
+        this.putSubscribeRankingScoreScript = options?.putSubscribeRankingScoreScript ?? null;
         this.logSetting = options?.logSetting ?? null;
         stack.addResource(
             this,
@@ -84,6 +91,18 @@ export default class Namespace extends CdkResource {
         }
         if (this.transactionSettingV2 != null) {
             properties["TransactionSettingV2"] = this.transactionSettingV2?.properties(
+            );
+        }
+        if (this.putGlobalRankingScoreScript != null) {
+            properties["PutGlobalRankingScoreScript"] = this.putGlobalRankingScoreScript?.properties(
+            );
+        }
+        if (this.putClusterRankingScoreScript != null) {
+            properties["PutClusterRankingScoreScript"] = this.putClusterRankingScoreScript?.properties(
+            );
+        }
+        if (this.putSubscribeRankingScoreScript != null) {
+            properties["PutSubscribeRankingScoreScript"] = this.putSubscribeRankingScoreScript?.properties(
             );
         }
         if (this.logSetting != null) {
