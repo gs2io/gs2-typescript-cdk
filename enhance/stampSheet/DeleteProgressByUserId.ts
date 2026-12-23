@@ -19,17 +19,20 @@ import {AcquireAction, ConsumeAction, VerifyAction} from "../../core/model";
 export default class DeleteProgressByUserId extends ConsumeAction {
     private readonly namespaceName: string;
     private readonly userId: string;
+    private readonly progressName: string|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
     public constructor(
         namespaceName: string,
+        progressName: string|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
         super();
 
         this.namespaceName = namespaceName;
+        this.progressName = progressName ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -43,6 +46,9 @@ export default class DeleteProgressByUserId extends ConsumeAction {
         }
         if (this.userId != null) {
             properties["userId"] = this.userId;
+        }
+        if (this.progressName != null) {
+            properties["progressName"] = this.progressName;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

@@ -66,10 +66,12 @@ export default class NamespaceRef {
     }
 
     public deleteProgress(
+        progressName: string|null = null,
         userId: string = "#{userId}",
     ): DeleteProgressByUserId {
         return new DeleteProgressByUserId(
             this.namespaceName,
+            progressName,
             userId,
         );
     }

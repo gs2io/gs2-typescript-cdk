@@ -17,10 +17,12 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class DeleteProgressByUserId extends model_1.ConsumeAction {
-    constructor(namespaceName, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, transactionId = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
+        this.transactionId = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
+        this.transactionId = transactionId !== null && transactionId !== void 0 ? transactionId : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -31,6 +33,9 @@ class DeleteProgressByUserId extends model_1.ConsumeAction {
         }
         if (this.userId != null) {
             properties["userId"] = this.userId;
+        }
+        if (this.transactionId != null) {
+            properties["transactionId"] = this.transactionId;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

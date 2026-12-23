@@ -10,7 +10,7 @@ export default class NamespaceRef {
     constructor(namespaceName: string);
     questGroupModel(questGroupName: string): QuestGroupModelRef;
     createProgress(questModelId: string, force?: boolean | null, config?: Config[] | null, revertAcquireActions?: AcquireAction[] | null, userId?: string): CreateProgressByUserId;
-    deleteProgress(userId?: string): DeleteProgressByUserId;
+    deleteProgress(transactionId?: string | null, userId?: string): DeleteProgressByUserId;
     verifyCompletedQuestList(questGroupName: string, questName: string, verifyType: CompletedQuestListVerifyType, userId?: string): VerifyCompletedQuestListByUserId;
     grn(): string;
 }

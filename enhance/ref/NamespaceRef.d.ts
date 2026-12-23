@@ -9,6 +9,6 @@ export default class NamespaceRef {
     unleashRateModel(rateName: string): UnleashRateModelRef;
     rateModel(rateName: string): RateModelRef;
     createProgress(rateName: string, targetItemSetId: string, materials?: Material[] | null, force?: boolean | null, userId?: string): CreateProgressByUserId;
-    deleteProgress(userId?: string): DeleteProgressByUserId;
+    deleteProgress(progressName?: string | null, userId?: string): DeleteProgressByUserId;
     grn(): string;
 }

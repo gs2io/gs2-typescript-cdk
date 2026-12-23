@@ -31,8 +31,8 @@ class NamespaceRef {
     createProgress(questModelId, force = null, config = null, revertAcquireActions = null, userId = "#{userId}") {
         return new CreateProgressByUserId_1.default(this.namespaceName, questModelId, force, config, revertAcquireActions, userId);
     }
-    deleteProgress(userId = "#{userId}") {
-        return new DeleteProgressByUserId_1.default(this.namespaceName, userId);
+    deleteProgress(transactionId = null, userId = "#{userId}") {
+        return new DeleteProgressByUserId_1.default(this.namespaceName, transactionId, userId);
     }
     verifyCompletedQuestList(questGroupName, questName, verifyType, userId = "#{userId}") {
         return new VerifyCompletedQuestListByUserId_1.default(this.namespaceName, questGroupName, questName, verifyType, userId);

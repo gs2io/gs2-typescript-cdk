@@ -34,8 +34,8 @@ class NamespaceRef {
     createProgress(rateName, targetItemSetId, materials = null, force = null, userId = "#{userId}") {
         return new CreateProgressByUserId_1.default(this.namespaceName, rateName, targetItemSetId, materials, force, userId);
     }
-    deleteProgress(userId = "#{userId}") {
-        return new DeleteProgressByUserId_1.default(this.namespaceName, userId);
+    deleteProgress(progressName = null, userId = "#{userId}") {
+        return new DeleteProgressByUserId_1.default(this.namespaceName, progressName, userId);
     }
     grn() {
         return new func_1.Join(":", [
