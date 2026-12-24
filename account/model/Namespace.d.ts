@@ -22,6 +22,7 @@ export default class Namespace extends CdkResource {
     private readonly requestDeletionScript;
     private readonly cancelDeletionScript;
     private readonly executeDeletionScript;
+    private readonly revocationSetting;
     private readonly logSetting;
     constructor(stack: Stack, name: string, options?: NamespaceOptions | null);
     alternateKeys(): string;

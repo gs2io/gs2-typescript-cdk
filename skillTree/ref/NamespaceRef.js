@@ -31,8 +31,8 @@ class NamespaceRef {
     markRelease(propertyId, nodeModelNames, revertAcquireActions = null, userId = "#{userId}") {
         return new MarkReleaseByUserId_1.default(this.namespaceName, propertyId, nodeModelNames, revertAcquireActions, userId);
     }
-    markReset(propertyId, userId = "#{userId}") {
-        return new MarkResetByUserId_1.default(this.namespaceName, propertyId, userId);
+    markReset(propertyId, expectedRevision = null, userId = "#{userId}") {
+        return new MarkResetByUserId_1.default(this.namespaceName, propertyId, expectedRevision, userId);
     }
     verifyStatus(propertyId, nodeModelName, verifyType, userId = "#{userId}") {
         return new VerifyStatusByUserId_1.default(this.namespaceName, propertyId, nodeModelName, verifyType, userId);

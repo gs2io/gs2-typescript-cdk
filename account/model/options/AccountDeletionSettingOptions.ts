@@ -17,5 +17,6 @@ import { AccountDeletionSettingLoginDuringGracePeriod } from "../enums/AccountDe
 import { AccountDeletionSettingCleanUserDataScope } from "../enums/AccountDeletionSettingCleanUserDataScope";
 
 export interface AccountDeletionSettingOptions {
+    allowImmediateDeletion?: boolean|null;
 }
 

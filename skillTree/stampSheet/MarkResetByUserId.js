@@ -17,11 +17,13 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 const model_1 = require("../../core/model");
 class MarkResetByUserId extends model_1.ConsumeAction {
-    constructor(namespaceName, propertyId, timeOffsetToken = null, userId = "#{userId}") {
+    constructor(namespaceName, propertyId, expectedRevision = null, timeOffsetToken = null, userId = "#{userId}") {
         super();
+        this.expectedRevision = null;
         this.timeOffsetToken = null;
         this.namespaceName = namespaceName;
         this.propertyId = propertyId;
+        this.expectedRevision = expectedRevision !== null && expectedRevision !== void 0 ? expectedRevision : null;
         this.timeOffsetToken = timeOffsetToken !== null && timeOffsetToken !== void 0 ? timeOffsetToken : null;
         this.userId = userId;
     }
@@ -35,6 +37,9 @@ class MarkResetByUserId extends model_1.ConsumeAction {
         }
         if (this.propertyId != null) {
             properties["propertyId"] = this.propertyId;
+        }
+        if (this.expectedRevision != null) {
+            properties["expectedRevision"] = this.expectedRevision;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

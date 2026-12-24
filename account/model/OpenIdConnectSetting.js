@@ -2,7 +2,8 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 class OpenIdConnectSetting {
     constructor(configurationPath, clientId, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g;
+        var _a, _b, _c, _d, _e, _f, _g, _h;
+        this.allowedClientIds = null;
         this.clientSecret = null;
         this.appleTeamId = null;
         this.appleKeyId = null;
@@ -12,13 +13,14 @@ class OpenIdConnectSetting {
         this.additionalReturnValues = null;
         this.configurationPath = configurationPath;
         this.clientId = clientId;
-        this.clientSecret = (_a = options === null || options === void 0 ? void 0 : options.clientSecret) !== null && _a !== void 0 ? _a : null;
-        this.appleTeamId = (_b = options === null || options === void 0 ? void 0 : options.appleTeamId) !== null && _b !== void 0 ? _b : null;
-        this.appleKeyId = (_c = options === null || options === void 0 ? void 0 : options.appleKeyId) !== null && _c !== void 0 ? _c : null;
-        this.applePrivateKeyPem = (_d = options === null || options === void 0 ? void 0 : options.applePrivateKeyPem) !== null && _d !== void 0 ? _d : null;
-        this.doneEndpointUrl = (_e = options === null || options === void 0 ? void 0 : options.doneEndpointUrl) !== null && _e !== void 0 ? _e : null;
-        this.additionalScopeValues = (_f = options === null || options === void 0 ? void 0 : options.additionalScopeValues) !== null && _f !== void 0 ? _f : null;
-        this.additionalReturnValues = (_g = options === null || options === void 0 ? void 0 : options.additionalReturnValues) !== null && _g !== void 0 ? _g : null;
+        this.allowedClientIds = (_a = options === null || options === void 0 ? void 0 : options.allowedClientIds) !== null && _a !== void 0 ? _a : null;
+        this.clientSecret = (_b = options === null || options === void 0 ? void 0 : options.clientSecret) !== null && _b !== void 0 ? _b : null;
+        this.appleTeamId = (_c = options === null || options === void 0 ? void 0 : options.appleTeamId) !== null && _c !== void 0 ? _c : null;
+        this.appleKeyId = (_d = options === null || options === void 0 ? void 0 : options.appleKeyId) !== null && _d !== void 0 ? _d : null;
+        this.applePrivateKeyPem = (_e = options === null || options === void 0 ? void 0 : options.applePrivateKeyPem) !== null && _e !== void 0 ? _e : null;
+        this.doneEndpointUrl = (_f = options === null || options === void 0 ? void 0 : options.doneEndpointUrl) !== null && _f !== void 0 ? _f : null;
+        this.additionalScopeValues = (_g = options === null || options === void 0 ? void 0 : options.additionalScopeValues) !== null && _g !== void 0 ? _g : null;
+        this.additionalReturnValues = (_h = options === null || options === void 0 ? void 0 : options.additionalReturnValues) !== null && _h !== void 0 ? _h : null;
     }
     properties() {
         let properties = {};
@@ -27,6 +29,9 @@ class OpenIdConnectSetting {
         }
         if (this.clientId != null) {
             properties["clientId"] = this.clientId;
+        }
+        if (this.allowedClientIds != null) {
+            properties["allowedClientIds"] = this.allowedClientIds;
         }
         if (this.clientSecret != null) {
             properties["clientSecret"] = this.clientSecret;

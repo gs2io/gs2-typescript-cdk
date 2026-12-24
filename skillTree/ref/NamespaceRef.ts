@@ -57,11 +57,13 @@ export default class NamespaceRef {
 
     public markReset(
         propertyId: string,
+        expectedRevision: number|null = null,
         userId: string = "#{userId}",
     ): MarkResetByUserId {
         return new MarkResetByUserId(
             this.namespaceName,
             propertyId,
+            expectedRevision,
             userId,
         );
     }

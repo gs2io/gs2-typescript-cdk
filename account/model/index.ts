@@ -15,6 +15,10 @@
  */
 import Namespace from "./Namespace";
 import { NamespaceOptions } from "./options/NamespaceOptions";
+import RevocationResult from "./RevocationResult";
+import { RevocationResultOptions } from "./options/RevocationResultOptions";
+import { RevocationResultTrigger } from "./enums/RevocationResultTrigger";
+import { RevocationResultStatus } from "./enums/RevocationResultStatus";
 import TakeOverTypeModel from "./TakeOverTypeModel";
 import { TakeOverTypeModelOptions } from "./options/TakeOverTypeModelOptions";
 import { TakeOverTypeModelTakeOverMethod } from "./enums/TakeOverTypeModelTakeOverMethod";
@@ -34,6 +38,8 @@ import AccountDeletionSetting from "./AccountDeletionSetting";
 import { AccountDeletionSettingOptions } from "./options/AccountDeletionSettingOptions";
 import { AccountDeletionSettingLoginDuringGracePeriod } from "./enums/AccountDeletionSettingLoginDuringGracePeriod";
 import { AccountDeletionSettingCleanUserDataScope } from "./enums/AccountDeletionSettingCleanUserDataScope";
+import RevocationSetting from "./RevocationSetting";
+import { RevocationSettingOptions } from "./options/RevocationSettingOptions";
 import TransactionSettingV2 from "./TransactionSettingV2";
 import { TransactionSettingV2Options } from "./options/TransactionSettingV2Options";
 import CurrentMasterData from "./CurrentMasterData";
@@ -41,6 +47,10 @@ import CurrentMasterData from "./CurrentMasterData";
 export {
     Namespace,
     NamespaceOptions,
+    RevocationResult,
+    RevocationResultOptions,
+    RevocationResultTrigger,
+    RevocationResultStatus,
     TakeOverTypeModel,
     TakeOverTypeModelOptions,
     TakeOverTypeModelTakeOverMethod,
@@ -60,6 +70,8 @@ export {
     AccountDeletionSettingOptions,
     AccountDeletionSettingLoginDuringGracePeriod,
     AccountDeletionSettingCleanUserDataScope,
+    RevocationSetting,
+    RevocationSettingOptions,
     TransactionSettingV2,
     TransactionSettingV2Options,
     CurrentMasterData,

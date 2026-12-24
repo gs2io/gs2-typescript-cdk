@@ -17,6 +17,7 @@ import TransactionSetting from "../../../core/model/TransactionSetting";
 import TransactionSettingV2 from "../TransactionSettingV2";
 import ScriptSetting from "../../../core/model/ScriptSetting";
 import AccountDeletionSetting from "../AccountDeletionSetting";
+import RevocationSetting from "../RevocationSetting";
 import LogSetting from "../../../core/model/LogSetting";
 
 export interface NamespaceOptions {
@@ -36,6 +37,7 @@ export interface NamespaceOptions {
     requestDeletionScript?: ScriptSetting|null;
     cancelDeletionScript?: ScriptSetting|null;
     executeDeletionScript?: ScriptSetting|null;
+    revocationSetting?: RevocationSetting|null;
     logSetting?: LogSetting|null;
 }
 

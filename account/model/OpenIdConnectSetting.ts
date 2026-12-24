@@ -19,6 +19,7 @@ import { OpenIdConnectSettingOptions } from "./options/OpenIdConnectSettingOptio
 export default class OpenIdConnectSetting {
     private readonly configurationPath: string;
     private readonly clientId: string;
+    private readonly allowedClientIds: string[]|null = null;
     private readonly clientSecret: string|null = null;
     private readonly appleTeamId: string|null = null;
     private readonly appleKeyId: string|null = null;
@@ -34,6 +35,7 @@ export default class OpenIdConnectSetting {
     ) {
         this.configurationPath = configurationPath;
         this.clientId = clientId;
+        this.allowedClientIds = options?.allowedClientIds ?? null;
         this.clientSecret = options?.clientSecret ?? null;
         this.appleTeamId = options?.appleTeamId ?? null;
         this.appleKeyId = options?.appleKeyId ?? null;
@@ -52,6 +54,9 @@ export default class OpenIdConnectSetting {
         }
         if (this.clientId != null) {
             properties["clientId"] = this.clientId;
+        }
+        if (this.allowedClientIds != null) {
+            properties["allowedClientIds"] = this.allowedClientIds;
         }
         if (this.clientSecret != null) {
             properties["clientSecret"] = this.clientSecret;

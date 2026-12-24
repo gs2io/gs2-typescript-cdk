@@ -20,12 +20,14 @@ export default class MarkResetByUserId extends ConsumeAction {
     private readonly namespaceName: string;
     private readonly userId: string;
     private readonly propertyId: string;
+    private readonly expectedRevision: number|null = null;
     private readonly timeOffsetToken: string|null = null;
 
 
     public constructor(
         namespaceName: string,
         propertyId: string,
+        expectedRevision: number|null = null,
         timeOffsetToken: string|null = null,
         userId: string = "#{userId}",
     ) {
@@ -33,6 +35,7 @@ export default class MarkResetByUserId extends ConsumeAction {
 
         this.namespaceName = namespaceName;
         this.propertyId = propertyId;
+        this.expectedRevision = expectedRevision ?? null;
         this.timeOffsetToken = timeOffsetToken ?? null;
         this.userId = userId;
     }
@@ -49,6 +52,9 @@ export default class MarkResetByUserId extends ConsumeAction {
         }
         if (this.propertyId != null) {
             properties["propertyId"] = this.propertyId;
+        }
+        if (this.expectedRevision != null) {
+            properties["expectedRevision"] = this.expectedRevision;
         }
         if (this.timeOffsetToken != null) {
             properties["timeOffsetToken"] = this.timeOffsetToken;

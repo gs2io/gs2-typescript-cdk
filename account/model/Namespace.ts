@@ -20,6 +20,7 @@ import TransactionSetting from "../../core/model/TransactionSetting";
 import TransactionSettingV2 from "./TransactionSettingV2";
 import ScriptSetting from "../../core/model/ScriptSetting";
 import AccountDeletionSetting from "./AccountDeletionSetting";
+import RevocationSetting from "./RevocationSetting";
 import LogSetting from "../../core/model/LogSetting";
 
 import NamespaceRef from "../ref/NamespaceRef";
@@ -47,6 +48,7 @@ export default class Namespace extends CdkResource {
     private readonly requestDeletionScript: ScriptSetting|null = null;
     private readonly cancelDeletionScript: ScriptSetting|null = null;
     private readonly executeDeletionScript: ScriptSetting|null = null;
+    private readonly revocationSetting: RevocationSetting|null = null;
     private readonly logSetting: LogSetting|null = null;
 
     public constructor(
@@ -75,6 +77,7 @@ export default class Namespace extends CdkResource {
         this.requestDeletionScript = options?.requestDeletionScript ?? null;
         this.cancelDeletionScript = options?.cancelDeletionScript ?? null;
         this.executeDeletionScript = options?.executeDeletionScript ?? null;
+        this.revocationSetting = options?.revocationSetting ?? null;
         this.logSetting = options?.logSetting ?? null;
         stack.addResource(
             this,
@@ -154,6 +157,10 @@ export default class Namespace extends CdkResource {
         }
         if (this.executeDeletionScript != null) {
             properties["ExecuteDeletionScript"] = this.executeDeletionScript?.properties(
+            );
+        }
+        if (this.revocationSetting != null) {
+            properties["RevocationSetting"] = this.revocationSetting?.properties(
             );
         }
         if (this.logSetting != null) {

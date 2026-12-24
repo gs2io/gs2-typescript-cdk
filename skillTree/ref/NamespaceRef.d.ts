@@ -9,7 +9,7 @@ export default class NamespaceRef {
     constructor(namespaceName: string);
     nodeModel(nodeModelName: string): NodeModelRef;
     markRelease(propertyId: string, nodeModelNames: string[], revertAcquireActions?: AcquireAction[] | null, userId?: string): MarkReleaseByUserId;
-    markReset(propertyId: string, userId?: string): MarkResetByUserId;
+    markReset(propertyId: string, expectedRevision?: number | null, userId?: string): MarkResetByUserId;
     verifyStatus(propertyId: string, nodeModelName: string, verifyType: StatusVerifyType, userId?: string): VerifyStatusByUserId;
     grn(): string;
 }

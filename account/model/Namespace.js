@@ -22,7 +22,7 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s;
         super("Account_Namespace_" + name);
         this.description = null;
         /** @deprecated */
@@ -40,6 +40,7 @@ class Namespace extends model_1.CdkResource {
         this.requestDeletionScript = null;
         this.cancelDeletionScript = null;
         this.executeDeletionScript = null;
+        this.revocationSetting = null;
         this.logSetting = null;
         this.stack = stack;
         this.name = name;
@@ -58,7 +59,8 @@ class Namespace extends model_1.CdkResource {
         this.requestDeletionScript = (_o = options === null || options === void 0 ? void 0 : options.requestDeletionScript) !== null && _o !== void 0 ? _o : null;
         this.cancelDeletionScript = (_p = options === null || options === void 0 ? void 0 : options.cancelDeletionScript) !== null && _p !== void 0 ? _p : null;
         this.executeDeletionScript = (_q = options === null || options === void 0 ? void 0 : options.executeDeletionScript) !== null && _q !== void 0 ? _q : null;
-        this.logSetting = (_r = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _r !== void 0 ? _r : null;
+        this.revocationSetting = (_r = options === null || options === void 0 ? void 0 : options.revocationSetting) !== null && _r !== void 0 ? _r : null;
+        this.logSetting = (_s = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _s !== void 0 ? _s : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -68,7 +70,7 @@ class Namespace extends model_1.CdkResource {
         return "GS2::Account::Namespace";
     }
     properties() {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p;
         let properties = {};
         if (this.name != null) {
             properties["Name"] = this.name;
@@ -118,8 +120,11 @@ class Namespace extends model_1.CdkResource {
         if (this.executeDeletionScript != null) {
             properties["ExecuteDeletionScript"] = (_m = this.executeDeletionScript) === null || _m === void 0 ? void 0 : _m.properties();
         }
+        if (this.revocationSetting != null) {
+            properties["RevocationSetting"] = (_o = this.revocationSetting) === null || _o === void 0 ? void 0 : _o.properties();
+        }
         if (this.logSetting != null) {
-            properties["LogSetting"] = (_o = this.logSetting) === null || _o === void 0 ? void 0 : _o.properties();
+            properties["LogSetting"] = (_p = this.logSetting) === null || _p === void 0 ? void 0 : _p.properties();
         }
         return properties;
     }

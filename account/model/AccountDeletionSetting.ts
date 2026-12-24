@@ -21,6 +21,7 @@ export default class AccountDeletionSetting {
     private readonly gracePeriodMinutes: number;
     private readonly loginDuringGracePeriod: AccountDeletionSettingLoginDuringGracePeriod;
     private readonly cleanUserDataScope: AccountDeletionSettingCleanUserDataScope;
+    private readonly allowImmediateDeletion: boolean|null = null;
 
     public constructor(
         gracePeriodMinutes: number,
@@ -31,6 +32,7 @@ export default class AccountDeletionSetting {
         this.gracePeriodMinutes = gracePeriodMinutes;
         this.loginDuringGracePeriod = loginDuringGracePeriod;
         this.cleanUserDataScope = cleanUserDataScope;
+        this.allowImmediateDeletion = options?.allowImmediateDeletion ?? null;
     }
 
     public properties(
@@ -45,6 +47,9 @@ export default class AccountDeletionSetting {
         }
         if (this.cleanUserDataScope != null) {
             properties["cleanUserDataScope"] = this.cleanUserDataScope;
+        }
+        if (this.allowImmediateDeletion != null) {
+            properties["allowImmediateDeletion"] = this.allowImmediateDeletion;
         }
 
         return properties;

@@ -2,6 +2,7 @@ import { OpenIdConnectSettingOptions } from "./options/OpenIdConnectSettingOptio
 export default class OpenIdConnectSetting {
     private readonly configurationPath;
     private readonly clientId;
+    private readonly allowedClientIds;
     private readonly clientSecret;
     private readonly appleTeamId;
     private readonly appleKeyId;
