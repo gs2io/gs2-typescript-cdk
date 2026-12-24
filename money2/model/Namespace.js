@@ -22,7 +22,7 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 const CurrentMasterData_1 = tslib_1.__importDefault(require("./CurrentMasterData"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, currencyUsagePriority, sharedFreeCurrency, platformSetting, options = null) {
-        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m;
+        var _a, _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o;
         super("Money2_Namespace_" + name);
         this.description = null;
         /** @deprecated */
@@ -35,6 +35,7 @@ class Namespace extends model_1.CdkResource {
         this.renewScript = null;
         this.unsubscribeScript = null;
         this.takeOverScript = null;
+        this.refundScript = null;
         this.changeSubscriptionStatusNotification = null;
         this.logSetting = null;
         this.stack = stack;
@@ -52,8 +53,9 @@ class Namespace extends model_1.CdkResource {
         this.renewScript = (_h = options === null || options === void 0 ? void 0 : options.renewScript) !== null && _h !== void 0 ? _h : null;
         this.unsubscribeScript = (_j = options === null || options === void 0 ? void 0 : options.unsubscribeScript) !== null && _j !== void 0 ? _j : null;
         this.takeOverScript = (_k = options === null || options === void 0 ? void 0 : options.takeOverScript) !== null && _k !== void 0 ? _k : null;
-        this.changeSubscriptionStatusNotification = (_l = options === null || options === void 0 ? void 0 : options.changeSubscriptionStatusNotification) !== null && _l !== void 0 ? _l : null;
-        this.logSetting = (_m = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _m !== void 0 ? _m : null;
+        this.refundScript = (_l = options === null || options === void 0 ? void 0 : options.refundScript) !== null && _l !== void 0 ? _l : null;
+        this.changeSubscriptionStatusNotification = (_m = options === null || options === void 0 ? void 0 : options.changeSubscriptionStatusNotification) !== null && _m !== void 0 ? _m : null;
+        this.logSetting = (_o = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _o !== void 0 ? _o : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -106,6 +108,9 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.takeOverScript != null) {
             properties["TakeOverScript"] = (_g = this.takeOverScript) === null || _g === void 0 ? void 0 : _g.properties();
+        }
+        if (this.refundScript != null) {
+            properties["RefundScript"] = this.refundScript;
         }
         if (this.changeSubscriptionStatusNotification != null) {
             properties["ChangeSubscriptionStatusNotification"] = (_h = this.changeSubscriptionStatusNotification) === null || _h === void 0 ? void 0 : _h.properties();

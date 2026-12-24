@@ -33,6 +33,7 @@ export interface NamespaceOptions {
     renewScript?: string|null;
     unsubscribeScript?: string|null;
     takeOverScript?: ScriptSetting|null;
+    refundScript?: string|null;
     changeSubscriptionStatusNotification?: NotificationSetting|null;
     logSetting?: LogSetting|null;
 }

@@ -23,6 +23,7 @@ export default class Namespace extends CdkResource {
     private readonly renewScript;
     private readonly unsubscribeScript;
     private readonly takeOverScript;
+    private readonly refundScript;
     private readonly changeSubscriptionStatusNotification;
     private readonly logSetting;
     constructor(stack: Stack, name: string, currencyUsagePriority: NamespaceCurrencyUsagePriority, sharedFreeCurrency: boolean, platformSetting: PlatformSetting, options?: NamespaceOptions | null);

@@ -48,6 +48,7 @@ export default class Namespace extends CdkResource {
     private readonly renewScript: string|null = null;
     private readonly unsubscribeScript: string|null = null;
     private readonly takeOverScript: ScriptSetting|null = null;
+    private readonly refundScript: string|null = null;
     private readonly changeSubscriptionStatusNotification: NotificationSetting|null = null;
     private readonly logSetting: LogSetting|null = null;
 
@@ -78,6 +79,7 @@ export default class Namespace extends CdkResource {
         this.renewScript = options?.renewScript ?? null;
         this.unsubscribeScript = options?.unsubscribeScript ?? null;
         this.takeOverScript = options?.takeOverScript ?? null;
+        this.refundScript = options?.refundScript ?? null;
         this.changeSubscriptionStatusNotification = options?.changeSubscriptionStatusNotification ?? null;
         this.logSetting = options?.logSetting ?? null;
         stack.addResource(
@@ -148,6 +150,9 @@ export default class Namespace extends CdkResource {
         if (this.takeOverScript != null) {
             properties["TakeOverScript"] = this.takeOverScript?.properties(
             );
+        }
+        if (this.refundScript != null) {
+            properties["RefundScript"] = this.refundScript;
         }
         if (this.changeSubscriptionStatusNotification != null) {
             properties["ChangeSubscriptionStatusNotification"] = this.changeSubscriptionStatusNotification?.properties(
