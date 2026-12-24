@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.MasterDataVersionRef = exports.SubscribeRankingModelRef = exports.ClusterRankingModelRef = exports.GlobalRankingModelRef = exports.IgnoreUsersRef = exports.NamespaceRef = void 0;
+exports.MasterDataVersionRef = exports.SubscribeRankingModelRef = exports.ClusterRankingModelRef = exports.GlobalRankingModelRef = exports.RankingResetsRef = exports.IgnoreUsersRef = exports.NamespaceRef = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -21,6 +21,8 @@ const NamespaceRef_1 = tslib_1.__importDefault(require("./NamespaceRef"));
 exports.NamespaceRef = NamespaceRef_1.default;
 const IgnoreUsersRef_1 = tslib_1.__importDefault(require("./IgnoreUsersRef"));
 exports.IgnoreUsersRef = IgnoreUsersRef_1.default;
+const RankingResetsRef_1 = tslib_1.__importDefault(require("./RankingResetsRef"));
+exports.RankingResetsRef = RankingResetsRef_1.default;
 const GlobalRankingModelRef_1 = tslib_1.__importDefault(require("./GlobalRankingModelRef"));
 exports.GlobalRankingModelRef = GlobalRankingModelRef_1.default;
 const ClusterRankingModelRef_1 = tslib_1.__importDefault(require("./ClusterRankingModelRef"));

@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.RankingReward = exports.SubscribeRankingModelOrderDirection = exports.SubscribeRankingModel = exports.ClusterRankingModelRewardCalculationIndex = exports.ClusterRankingModelOrderDirection = exports.ClusterRankingModelClusterType = exports.ClusterRankingModel = exports.GlobalRankingModelRewardCalculationIndex = exports.GlobalRankingModelOrderDirection = exports.GlobalRankingModel = exports.Namespace = void 0;
+exports.CurrentMasterData = exports.TransactionSettingV2 = exports.TransactionResult = exports.AcquireActionResult = exports.ConsumeActionResult = exports.VerifyActionResult = exports.RankingReward = exports.SubscribeRankingModelOrderDirection = exports.SubscribeRankingModel = exports.ClusterRankingModelRewardCalculationIndex = exports.ClusterRankingModelOrderDirection = exports.ClusterRankingModelClusterType = exports.ClusterRankingModel = exports.GlobalRankingModelRewardCalculationIndex = exports.GlobalRankingModelOrderDirection = exports.GlobalRankingModel = exports.RankingResetRankingType = exports.RankingReset = exports.Namespace = void 0;
 const tslib_1 = require("tslib");
 /*
  * Copyright 2016- Game Server Services, Inc. or its affiliates. All Rights
@@ -19,6 +19,10 @@ const tslib_1 = require("tslib");
  */
 const Namespace_1 = tslib_1.__importDefault(require("./Namespace"));
 exports.Namespace = Namespace_1.default;
+const RankingReset_1 = tslib_1.__importDefault(require("./RankingReset"));
+exports.RankingReset = RankingReset_1.default;
+const RankingResetRankingType_1 = require("./enums/RankingResetRankingType");
+Object.defineProperty(exports, "RankingResetRankingType", { enumerable: true, get: function () { return RankingResetRankingType_1.RankingResetRankingType; } });
 const GlobalRankingModel_1 = tslib_1.__importDefault(require("./GlobalRankingModel"));
 exports.GlobalRankingModel = GlobalRankingModel_1.default;
 const GlobalRankingModelOrderDirection_1 = require("./enums/GlobalRankingModelOrderDirection");

@@ -27,6 +27,7 @@ import { StoreContentModelOptions } from "./options/StoreContentModelOptions";
 import StoreSubscriptionContentModel from "./StoreSubscriptionContentModel";
 import { StoreSubscriptionContentModelOptions } from "./options/StoreSubscriptionContentModelOptions";
 import { StoreSubscriptionContentModelTriggerExtendMode } from "./enums/StoreSubscriptionContentModelTriggerExtendMode";
+import { StoreSubscriptionContentModelTriggerStartMode } from "./enums/StoreSubscriptionContentModelTriggerStartMode";
 import { StoreSubscriptionContentModelTriggerExtendModeIsJustOptions } from "./options/StoreSubscriptionContentModelTriggerExtendModeIsJustOptions"
 import { StoreSubscriptionContentModelTriggerExtendModeIsRollupHourOptions } from "./options/StoreSubscriptionContentModelTriggerExtendModeIsRollupHourOptions"
 import Receipt from "./Receipt";
@@ -95,6 +96,7 @@ export {
     StoreSubscriptionContentModel,
     StoreSubscriptionContentModelOptions,
     StoreSubscriptionContentModelTriggerExtendMode,
+    StoreSubscriptionContentModelTriggerStartMode,
     StoreSubscriptionContentModelTriggerExtendModeIsJustOptions,
     StoreSubscriptionContentModelTriggerExtendModeIsRollupHourOptions,
     Receipt,

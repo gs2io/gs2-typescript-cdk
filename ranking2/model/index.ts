@@ -15,6 +15,9 @@
  */
 import Namespace from "./Namespace";
 import { NamespaceOptions } from "./options/NamespaceOptions";
+import RankingReset from "./RankingReset";
+import { RankingResetOptions } from "./options/RankingResetOptions";
+import { RankingResetRankingType } from "./enums/RankingResetRankingType";
 import GlobalRankingModel from "./GlobalRankingModel";
 import { GlobalRankingModelOptions } from "./options/GlobalRankingModelOptions";
 import { GlobalRankingModelOrderDirection } from "./enums/GlobalRankingModelOrderDirection";
@@ -44,6 +47,9 @@ import CurrentMasterData from "./CurrentMasterData";
 export {
     Namespace,
     NamespaceOptions,
+    RankingReset,
+    RankingResetOptions,
+    RankingResetRankingType,
     GlobalRankingModel,
     GlobalRankingModelOptions,
     GlobalRankingModelOrderDirection,

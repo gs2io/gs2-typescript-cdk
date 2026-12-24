@@ -19,12 +19,14 @@ import { StoreSubscriptionContentModelOptions } from "./options/StoreSubscriptio
 import { StoreSubscriptionContentModelTriggerExtendModeIsJustOptions } from "./options/StoreSubscriptionContentModelTriggerExtendModeIsJustOptions";
 import { StoreSubscriptionContentModelTriggerExtendModeIsRollupHourOptions } from "./options/StoreSubscriptionContentModelTriggerExtendModeIsRollupHourOptions";
 import { StoreSubscriptionContentModelTriggerExtendMode } from "./enums/StoreSubscriptionContentModelTriggerExtendMode";
+import { StoreSubscriptionContentModelTriggerStartMode } from "./enums/StoreSubscriptionContentModelTriggerStartMode";
 
 export default class StoreSubscriptionContentModel {
     private readonly name: string;
     private readonly scheduleNamespaceId: string;
     private readonly triggerName: string;
     private readonly triggerExtendMode: StoreSubscriptionContentModelTriggerExtendMode;
+    private readonly triggerStartMode: StoreSubscriptionContentModelTriggerStartMode;
     private readonly reallocateSpanDays: number;
     private readonly metadata: string|null = null;
     private readonly rollupHour: number|null = null;
@@ -36,6 +38,7 @@ export default class StoreSubscriptionContentModel {
         scheduleNamespaceId: string,
         triggerName: string,
         triggerExtendMode: StoreSubscriptionContentModelTriggerExtendMode,
+        triggerStartMode: StoreSubscriptionContentModelTriggerStartMode,
         reallocateSpanDays: number,
         options: StoreSubscriptionContentModelOptions|null = null,
     ) {
@@ -43,6 +46,7 @@ export default class StoreSubscriptionContentModel {
         this.scheduleNamespaceId = scheduleNamespaceId;
         this.triggerName = triggerName;
         this.triggerExtendMode = triggerExtendMode;
+        this.triggerStartMode = triggerStartMode;
         this.reallocateSpanDays = reallocateSpanDays;
         this.metadata = options?.metadata ?? null;
         this.rollupHour = options?.rollupHour ?? null;
@@ -54,6 +58,7 @@ export default class StoreSubscriptionContentModel {
         name: string,
         scheduleNamespaceId: string,
         triggerName: string,
+        triggerStartMode: StoreSubscriptionContentModelTriggerStartMode,
         reallocateSpanDays: number,
         options: StoreSubscriptionContentModelTriggerExtendModeIsJustOptions|null = null,
     ): StoreSubscriptionContentModel {
@@ -62,6 +67,7 @@ export default class StoreSubscriptionContentModel {
             scheduleNamespaceId,
             triggerName,
             StoreSubscriptionContentModelTriggerExtendMode.JUST,
+            triggerStartMode,
             reallocateSpanDays,
             {
                 metadata: options?.metadata,
@@ -75,6 +81,7 @@ export default class StoreSubscriptionContentModel {
         name: string,
         scheduleNamespaceId: string,
         triggerName: string,
+        triggerStartMode: StoreSubscriptionContentModelTriggerStartMode,
         reallocateSpanDays: number,
         rollupHour: number,
         options: StoreSubscriptionContentModelTriggerExtendModeIsRollupHourOptions|null = null,
@@ -84,6 +91,7 @@ export default class StoreSubscriptionContentModel {
             scheduleNamespaceId,
             triggerName,
             StoreSubscriptionContentModelTriggerExtendMode.ROLLUP_HOUR,
+            triggerStartMode,
             reallocateSpanDays,
             {
                 rollupHour: rollupHour,
@@ -115,6 +123,9 @@ export default class StoreSubscriptionContentModel {
         }
         if (this.rollupHour != null) {
             properties["rollupHour"] = this.rollupHour;
+        }
+        if (this.triggerStartMode != null) {
+            properties["triggerStartMode"] = this.triggerStartMode;
         }
         if (this.reallocateSpanDays != null) {
             properties["reallocateSpanDays"] = this.reallocateSpanDays;

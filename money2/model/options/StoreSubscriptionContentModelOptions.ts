@@ -16,6 +16,7 @@
 import AppleAppStoreSubscriptionContent from "../AppleAppStoreSubscriptionContent";
 import GooglePlaySubscriptionContent from "../GooglePlaySubscriptionContent";
 import { StoreSubscriptionContentModelTriggerExtendMode } from "../enums/StoreSubscriptionContentModelTriggerExtendMode";
+import { StoreSubscriptionContentModelTriggerStartMode } from "../enums/StoreSubscriptionContentModelTriggerStartMode";
 
 export interface StoreSubscriptionContentModelOptions {
     metadata?: string|null;
