@@ -21,14 +21,16 @@ const func_1 = require("../../core/func");
 const NamespaceRef_1 = tslib_1.__importDefault(require("../ref/NamespaceRef"));
 class Namespace extends model_1.CdkResource {
     constructor(stack, name, options = null) {
-        var _a, _b;
+        var _a, _b, _c;
         super("News_Namespace_" + name);
         this.description = null;
+        this.maxPatternCount = null;
         this.logSetting = null;
         this.stack = stack;
         this.name = name;
         this.description = (_a = options === null || options === void 0 ? void 0 : options.description) !== null && _a !== void 0 ? _a : null;
-        this.logSetting = (_b = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _b !== void 0 ? _b : null;
+        this.maxPatternCount = (_b = options === null || options === void 0 ? void 0 : options.maxPatternCount) !== null && _b !== void 0 ? _b : null;
+        this.logSetting = (_c = options === null || options === void 0 ? void 0 : options.logSetting) !== null && _c !== void 0 ? _c : null;
         stack.addResource(this);
     }
     alternateKeys() {
@@ -45,6 +47,9 @@ class Namespace extends model_1.CdkResource {
         }
         if (this.description != null) {
             properties["Description"] = this.description;
+        }
+        if (this.maxPatternCount != null) {
+            properties["MaxPatternCount"] = this.maxPatternCount;
         }
         if (this.logSetting != null) {
             properties["LogSetting"] = (_a = this.logSetting) === null || _a === void 0 ? void 0 : _a.properties();
