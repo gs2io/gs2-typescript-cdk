@@ -19,6 +19,7 @@ import BonusModel from "./BonusModel";
 import { BonusModelOptions } from "./options/BonusModelOptions";
 import { BonusModelMode } from "./enums/BonusModelMode";
 import { BonusModelRepeat } from "./enums/BonusModelRepeat";
+import { BonusModelResetOnMissedDay } from "./enums/BonusModelResetOnMissedDay";
 import { BonusModelMissedReceiveRelief } from "./enums/BonusModelMissedReceiveRelief";
 import { BonusModelModeIsScheduleOptions } from "./options/BonusModelModeIsScheduleOptions"
 import { BonusModelModeIsStreamingOptions } from "./options/BonusModelModeIsStreamingOptions"
@@ -45,6 +46,7 @@ export {
     BonusModelOptions,
     BonusModelMode,
     BonusModelRepeat,
+    BonusModelResetOnMissedDay,
     BonusModelMissedReceiveRelief,
     BonusModelModeIsScheduleOptions,
     BonusModelModeIsStreamingOptions,

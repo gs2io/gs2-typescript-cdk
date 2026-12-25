@@ -19,6 +19,7 @@ import { VerifyAction } from "../../../core/model";
 import { ConsumeAction } from "../../../core/model";
 import { BonusModelMode } from "../enums/BonusModelMode";
 import { BonusModelRepeat } from "../enums/BonusModelRepeat";
+import { BonusModelResetOnMissedDay } from "../enums/BonusModelResetOnMissedDay";
 import { BonusModelMissedReceiveRelief } from "../enums/BonusModelMissedReceiveRelief";
 
 export interface BonusModelModeIsStreamingOptions {

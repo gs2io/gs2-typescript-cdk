@@ -24,6 +24,7 @@ import { BonusModelMissedReceiveReliefIsEnabledOptions } from "./options/BonusMo
 import { BonusModelMissedReceiveReliefIsDisabledOptions } from "./options/BonusModelMissedReceiveReliefIsDisabledOptions";
 import { BonusModelMode } from "./enums/BonusModelMode";
 import { BonusModelRepeat } from "./enums/BonusModelRepeat";
+import { BonusModelResetOnMissedDay } from "./enums/BonusModelResetOnMissedDay";
 import { BonusModelMissedReceiveRelief } from "./enums/BonusModelMissedReceiveRelief";
 
 export default class BonusModel {
@@ -34,6 +35,7 @@ export default class BonusModel {
     private readonly periodEventId: string|null = null;
     private readonly resetHour: number|null = null;
     private readonly repeat: BonusModelRepeat|null = null;
+    private readonly resetOnMissedDay: BonusModelResetOnMissedDay|null = null;
     private readonly rewards: Reward[]|null = null;
     private readonly missedReceiveReliefVerifyActions: VerifyAction[]|null = null;
     private readonly missedReceiveReliefConsumeActions: ConsumeAction[]|null = null;
@@ -51,6 +53,7 @@ export default class BonusModel {
         this.periodEventId = options?.periodEventId ?? null;
         this.resetHour = options?.resetHour ?? null;
         this.repeat = options?.repeat ?? null;
+        this.resetOnMissedDay = options?.resetOnMissedDay ?? null;
         this.rewards = options?.rewards ?? null;
         this.missedReceiveReliefVerifyActions = options?.missedReceiveReliefVerifyActions ?? null;
         this.missedReceiveReliefConsumeActions = options?.missedReceiveReliefConsumeActions ?? null;
@@ -79,6 +82,7 @@ export default class BonusModel {
         name: string,
         missedReceiveRelief: BonusModelMissedReceiveRelief,
         repeat: BonusModelRepeat,
+        resetOnMissedDay: BonusModelResetOnMissedDay,
         options: BonusModelModeIsStreamingOptions|null = null,
     ): BonusModel {
         return new BonusModel(
@@ -87,6 +91,7 @@ export default class BonusModel {
             missedReceiveRelief,
             {
                 repeat: repeat,
+                resetOnMissedDay: resetOnMissedDay,
                 metadata: options?.metadata,
                 periodEventId: options?.periodEventId,
                 rewards: options?.rewards,
@@ -155,6 +160,9 @@ export default class BonusModel {
         }
         if (this.repeat != null) {
             properties["repeat"] = this.repeat;
+        }
+        if (this.resetOnMissedDay != null) {
+            properties["resetOnMissedDay"] = this.resetOnMissedDay;
         }
         if (this.rewards != null) {
             properties["rewards"] = this.rewards.map(v => v.properties(
